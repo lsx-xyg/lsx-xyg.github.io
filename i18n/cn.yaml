@@ -1,0 +1,43 @@
+# This should be removed in future, 'cn' is moved to `zh'
+- id: Search
+  translation: 搜索
+
+- id: Edit this page
+  translation: 编辑本页
+
+- id: Last modified by
+  translation: 最后修改者
+  
+- id: Menu
+  translation: 菜单
+
+- id: Table of Contents
+  translation: 目录
+  
+- id: Link
+  translation: 链接
+
+- id: Breadcrumbs
+  translation: 面包屑导航
+
+- id: Thumbnail
+  translation: 缩略图
+
+- id: Logo
+  translation: 标识图案
+  
+- id: Categories
+  translation: 分类
+ 
+- id: Tags
+  translation: 标签
+
+- id: bookSearchConfig
+  translation: |
+    {
+      tokenize: function (text) {
+        const cjk = /[\p{scx=Han}\p{scx=Hiragana}\p{scx=Katakana}]/u;
+        return (text.match(/(?:(?=\p{L})[\p{scx=Han}\p{scx=Hiragana}\p{scx=Katakana}])+|(?:(?![\p{scx=Han}\p{scx=Hiragana}\p{scx=Katakana}])[\p{L}\p{N}])+/gu) || [])
+          .flatMap(run => cjk.test(run) && run.length > 1 ? Array.from(run.slice(1), (_, i) => run.slice(i, i + 2)) : [run]);
+      }
+    }
