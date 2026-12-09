@@ -1,0 +1,24 @@
+baseURL: "https://lsx-xyg.github.io/"   # 站点地址，用户站固定这个，不要加子路径
+title: "林圣轩的笔记"                   # 站点标题，显示在左上角
+theme: "hugo-book"                      # 使用的主题
+locale: "zh-CN"                         # 语言区域，替代已废弃的 languageCode
+enableGitInfo: true                     # 读取 Git 提交信息，用于“最后修改”等
+
+params:                                 # 主题参数
+  BookTheme: "auto"                     # 主题模式：light / dark / auto
+  BookToC: true                         # 右侧显示文章目录
+  BookSection: "docs"                   # 侧边栏根目录，对应 content/docs
+  BookSearch: true                      # 启用内置 MiniSearch 搜索
+  BookBreadcrumbs: true                 # 页面顶部显示面包屑
+  BookPortableLinks: "warning"          # 检查站内链接，找不到时警告
+
+markup:                                 # Markdown 渲染设置
+  goldmark:
+    renderer:
+      unsafe: true                      # 允许在 Markdown 中直接写 HTML
+
+menu:                                   # 顶部菜单
+  home:
+    - name: "笔记"                      # 菜单文字
+      pageRef: "/docs/"                 # 指向的页面
+      weight: 10                        # 排序，越小越靠前
