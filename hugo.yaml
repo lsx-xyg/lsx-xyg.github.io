@@ -1,24 +1,52 @@
-baseURL: "https://lsx-xyg.github.io/"   # 站点地址，用户站固定这个，不要加子路径
-title: "林圣轩的笔记"                   # 站点标题，显示在左上角
-theme: "hugo-book"                      # 使用的主题
-locale: "zh-CN"                         # 语言区域，替代已废弃的 languageCode
-enableGitInfo: true                     # 读取 Git 提交信息，用于“最后修改”等
+baseURL: https://lsx-xyg.github.io/      # 站点地址，GitHub Pages 固定地址
+title: 林圣轩                             # 站点标题，页面左上角显示
+theme: hugo-book                          # 使用的文档主题名称
+locale: cn                                # 站点语言区域，新版 Hugo 推荐
+enableGitInfo: true                       # 开启 Git 信息，用于最后修改时间、提交链接
 
-params:                                 # 主题参数
-  BookTheme: "auto"                     # 主题模式：light / dark / auto
-  BookToC: true                         # 右侧显示文章目录
-  BookSection: "docs"                   # 侧边栏根目录，对应 content/docs
-  BookSearch: true                      # 启用内置 MiniSearch 搜索
-  BookBreadcrumbs: true                 # 页面顶部显示面包屑
-  BookPortableLinks: "warning"          # 检查站内链接，找不到时警告
+defaultContentLanguage: cn                # 默认站点语言
+hasCJKLanguage: true                      # 开启中日韩中文分词，搜索、目录更合适
 
-markup:                                 # Markdown 渲染设置
+params:
+  BookTheme: auto                         # 明暗模式：auto跟随系统 / light亮色 / dark暗色
+  BookToC: true                           # 开启右侧文章目录
+  BookSection: docs                       # 侧边栏读取的文档根目录，对应 content/docs
+  BookSearch: true                        # 开启内置全文搜索功能
+  BookBreadcrumbs: true                   # 开启页面顶部面包屑导航
+  BookPortableLinks: warning              # 站内链接校验，找不到目标时警告，不阻断构建
+  BookRepo: https://github.com/lsx-xyg/lsx-xyg.github.io  # GitHub 仓库地址
+  BookCommitPath: commit                  # GitHub 提交路由前缀，用于最后修改跳转
+  BookEditLink: '{{ .Site.Params.BookRepo }}/edit/main/{{ .Path }}' # 页面显示【编辑此页】按钮，跳转 GitHub 修改
+  BookLastChangeLink: '{{ .Site.Params.BookRepo }}/commit/{{ .GitInfo.Hash }}' # 最后修改时间附带跳转链接，查看提交记录
+  BookPageLinks: true                     # 标记当前页面的入站、出站引用关系
+  BookComments: false                     # 关闭原生评论（默认是 Disqus，有广告收费）
+  BookServiceWorker: false                # 关闭离线缓存 ServiceWorker，避免缓存坑
+  BookDateFormat: '2006 年 01 月 02 日'
+
+outputs:
+  home:
+    - html
+    - rss
+  page:
+    - html
+  section:
+    - html
+
+markup:
   goldmark:
     renderer:
-      unsafe: true                      # 允许在 Markdown 中直接写 HTML
+      unsafe: true                        # 允许 Markdown 直接渲染 HTML、Mermaid 等
 
-menu:                                   # 顶部菜单
+menu:                                     # 顶部主菜单 hugo-book 使用 main
   home:
-    - name: "笔记"                      # 菜单文字
-      pageRef: "/docs/"                 # 指向的页面
-      weight: 10                        # 排序，越小越靠前
+    - pageRef: "/docs/"
+      weight: 1
+    - pageRef: "/posts/"
+      weight: 2
+
+  after:
+    - name: "GitHub"
+      url: "https://github.com/lsx-xyg/lsx-xyg.github.io"
+      weight: 10
+      params:
+        bookNewTab: true                  # 新标签打开
