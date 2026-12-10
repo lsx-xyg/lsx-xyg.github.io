@@ -23,7 +23,7 @@
 - id: Thumbnail
   translation: 缩略图
 
-- id: Logo
+- id: Logo  
   translation: 标识图案
   
 - id: Categories
