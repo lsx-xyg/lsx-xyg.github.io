@@ -1,0 +1,40 @@
+---
+title: "lang.FormatPercent"
+weight: 5
+---
+
+# lang.FormatPercent
+
+按当前语言和区域，返回数字在指定精度下的百分比表示。
+
+语法
+:   lang.FormatPercent PRECISION NUMBER
+
+返回值
+:   string
+
+## 用法
+
+`lang.FormatPercent` 函数返回 `NUMBER` 的百分比表示，四舍五入到 `PRECISION` 位小数，并按当前语言和区域格式化。函数把 `NUMBER` 当作百分数而不是小数，因此 `0.5` 会变成 `0.5%`，而不是 `50%`。
+
+Hugo 使用当前语言的 [`locale`](https://gohugo.io/configuration/all/#locale) 来本地化结果。若 locale 未设置或无法识别，Hugo 依次改用语言键、[`defaultContentLanguage`](https://gohugo.io/configuration/all/#defaultcontentlanguage)，最后是 `en`。回退到其他值时 Hugo 不会给出警告。
+
+Hugo 无法识别某些常见语言标签，例如 `zh-CN` 和 `zh-TW`。请改用带文字子标签的等效标签，例如 `zh-Hans-CN` 或 `zh-Hant-TW`。
+
+## 示例
+
+locale 设为 `en-US` 时：
+
+```
+{{ lang.FormatPercent 2 512.5032 }} → 512.50%
+{{ lang.FormatPercent 0 25 }} → 25%
+{{ lang.FormatPercent 1 0.5 }} → 0.5%
+```
+
+locale 设为 `de-DE` 时：
+
+```
+{{ lang.FormatPercent 2 512.5032 }} → 512,50 %
+{{ lang.FormatPercent 0 25 }} → 25 %
+{{ lang.FormatPercent 1 0.5 }} → 0,5 %
+```
