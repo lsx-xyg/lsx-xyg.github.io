@@ -1,5 +1,6 @@
 ---
 title: "图像函数（images）"
+bookCollapseSection: true
 weight: 4
 ---
 

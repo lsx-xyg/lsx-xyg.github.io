@@ -1,5 +1,6 @@
 ---
 title: "CSS 函数（css）"
+bookCollapseSection: true
 weight: 15
 ---
 

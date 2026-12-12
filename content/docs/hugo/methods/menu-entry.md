@@ -1,5 +1,6 @@
 ---
-title: ""
+title: "菜单项 menu-entry"
+bookCollapseSection: true
 ---
 
 Hugo 文档

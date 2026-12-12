@@ -1,5 +1,6 @@
 ---
 title: "渲染钩子"
+bookCollapseSection: true
 weight: 25
 ---
 

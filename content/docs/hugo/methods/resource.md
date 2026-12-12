@@ -1,5 +1,6 @@
 ---
-title: ""
+title: "资源 resource"
+bookCollapseSection: true
 ---
 
 Hugo 文档

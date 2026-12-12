@@ -1,5 +1,6 @@
 ---
 title: "模板信息（templates）"
+bookCollapseSection: true
 weight: 17
 ---
 

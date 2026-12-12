@@ -1,5 +1,6 @@
 ---
 title: "定制"
+bookCollapseSection: true
 weight: 6
 ---
 

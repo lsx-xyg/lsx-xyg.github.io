@@ -1,5 +1,6 @@
 ---
 title: "关于 Hugo"
+bookCollapseSection: true
 weight: 1
 ---
 

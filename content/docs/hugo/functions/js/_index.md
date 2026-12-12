@@ -1,5 +1,6 @@
 ---
 title: "JavaScript 构建（js）"
+bookCollapseSection: true
 weight: 28
 ---
 

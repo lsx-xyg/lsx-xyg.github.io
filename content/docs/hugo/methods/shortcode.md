@@ -1,5 +1,6 @@
 ---
-title: ""
+title: "短代码 shortcode"
+bookCollapseSection: true
 ---
 
 Hugo 文档

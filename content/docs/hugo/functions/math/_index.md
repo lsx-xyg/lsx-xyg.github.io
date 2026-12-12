@@ -1,5 +1,6 @@
 ---
 title: "数学函数（math）"
+bookCollapseSection: true
 weight: 3
 ---
 

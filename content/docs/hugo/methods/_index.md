@@ -1,5 +1,6 @@
 ---
 title: "方法参考"
+bookCollapseSection: true
 weight: 10
 ---
 

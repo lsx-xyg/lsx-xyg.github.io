@@ -1,5 +1,6 @@
 ---
-title: ""
+title: "时长 duration"
+bookCollapseSection: true
 ---
 
 Hugo 文档

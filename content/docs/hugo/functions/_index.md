@@ -1,5 +1,6 @@
 ---
 title: "函数"
+bookCollapseSection: true
 weight: 45
 ---
 

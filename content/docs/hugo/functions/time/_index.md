@@ -1,5 +1,6 @@
 ---
 title: "时间函数（time）"
+bookCollapseSection: true
 weight: 20
 ---
 

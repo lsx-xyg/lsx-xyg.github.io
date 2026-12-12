@@ -1,5 +1,6 @@
 ---
 title: "调试（debug）"
+bookCollapseSection: true
 weight: 26
 ---
 

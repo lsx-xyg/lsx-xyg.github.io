@@ -1,5 +1,6 @@
 ---
 title: "全局函数（global）"
+bookCollapseSection: true
 weight: 19
 ---
 

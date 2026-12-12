@@ -1,5 +1,6 @@
 ---
 title: "文件系统（os）"
+bookCollapseSection: true
 weight: 27
 ---
 

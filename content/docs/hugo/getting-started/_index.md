@@ -1,5 +1,6 @@
 ---
 title: "入门"
+bookCollapseSection: true
 weight: 2
 ---
 

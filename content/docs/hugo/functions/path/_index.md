@@ -1,5 +1,6 @@
 ---
 title: "路径函数（path）"
+bookCollapseSection: true
 weight: 7
 ---
 

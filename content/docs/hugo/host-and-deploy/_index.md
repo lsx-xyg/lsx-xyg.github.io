@@ -1,5 +1,6 @@
 ---
 title: "托管与部署"
+bookCollapseSection: true
 weight: 60
 ---
 

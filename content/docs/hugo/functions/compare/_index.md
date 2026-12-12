@@ -1,5 +1,6 @@
 ---
 title: "比较函数（compare）"
+bookCollapseSection: true
 weight: 5
 ---
 

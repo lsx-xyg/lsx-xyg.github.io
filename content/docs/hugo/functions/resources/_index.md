@@ -1,5 +1,6 @@
 ---
 title: "资源函数（resources）"
+bookCollapseSection: true
 weight: 10
 ---
 

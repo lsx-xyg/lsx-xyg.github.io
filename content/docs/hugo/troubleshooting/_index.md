@@ -1,5 +1,6 @@
 ---
 title: "故障排查"
+bookCollapseSection: true
 weight: 70
 ---
 

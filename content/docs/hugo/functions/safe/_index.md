@@ -1,5 +1,6 @@
 ---
 title: "安全类型（safe）"
+bookCollapseSection: true
 weight: 21
 ---
 

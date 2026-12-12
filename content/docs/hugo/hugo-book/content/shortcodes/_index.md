@@ -1,5 +1,6 @@
 ---
 title: "短代码"
+bookCollapseSection: true
 weight: 1
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: "Go 模板语法（go-template）"
+bookCollapseSection: true
 weight: 14
 ---
 

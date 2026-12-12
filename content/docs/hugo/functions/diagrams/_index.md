@@ -1,5 +1,6 @@
 ---
 title: "图表函数（diagrams）"
+bookCollapseSection: true
 weight: 29
 ---
 

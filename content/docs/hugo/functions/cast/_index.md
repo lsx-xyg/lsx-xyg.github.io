@@ -1,5 +1,6 @@
 ---
 title: "类型转换（cast）"
+bookCollapseSection: true
 weight: 8
 ---
 

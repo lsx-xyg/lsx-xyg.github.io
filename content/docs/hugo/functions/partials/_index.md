@@ -1,5 +1,6 @@
 ---
 title: "局部模板（partials）"
+bookCollapseSection: true
 weight: 18
 ---
 

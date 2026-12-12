@@ -1,5 +1,6 @@
 ---
-title: ""
+title: "页面 page"
+bookCollapseSection: true
 ---
 
 Hugo 文档

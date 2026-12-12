@@ -1,5 +1,6 @@
 ---
 title: "命令行参考"
+bookCollapseSection: true
 weight: 11
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: "内容管理"
+bookCollapseSection: true
 weight: 30
 ---
 

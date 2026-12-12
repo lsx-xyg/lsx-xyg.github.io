@@ -1,5 +1,6 @@
 ---
 title: "模板"
+bookCollapseSection: true
 weight: 20
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: "配置"
+bookCollapseSection: true
 weight: 10
 ---
 

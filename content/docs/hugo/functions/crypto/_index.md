@@ -1,5 +1,6 @@
 ---
 title: "加密哈希（crypto）"
+bookCollapseSection: true
 weight: 23
 ---
 

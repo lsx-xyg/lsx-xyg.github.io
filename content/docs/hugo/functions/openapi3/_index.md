@@ -1,5 +1,6 @@
 ---
 title: "OpenAPI（openapi3）"
+bookCollapseSection: true
 weight: 30
 ---
 

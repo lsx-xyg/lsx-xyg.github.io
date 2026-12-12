@@ -1,5 +1,6 @@
 ---
 title: "字符串函数（strings）"
+bookCollapseSection: true
 weight: 1
 ---
 

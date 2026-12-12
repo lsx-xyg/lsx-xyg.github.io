@@ -1,5 +1,6 @@
 ---
 title: "Hugo Pipes"
+bookCollapseSection: true
 weight: 55
 ---
 

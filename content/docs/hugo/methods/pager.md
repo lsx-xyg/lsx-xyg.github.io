@@ -1,5 +1,6 @@
 ---
-title: ""
+title: "分页器 pager"
+bookCollapseSection: true
 ---
 
 Hugo 文档

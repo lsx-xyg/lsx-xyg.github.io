@@ -1,5 +1,6 @@
 ---
 title: "格式化与日志（fmt）"
+bookCollapseSection: true
 weight: 6
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: "编码转换（encoding）"
+bookCollapseSection: true
 weight: 22
 ---
 

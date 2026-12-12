@@ -1,5 +1,6 @@
 ---
 title: "集合函数（collections）"
+bookCollapseSection: true
 weight: 2
 ---
 

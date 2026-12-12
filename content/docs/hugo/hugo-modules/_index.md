@@ -1,5 +1,6 @@
 ---
 title: "Hugo 模块"
+bookCollapseSection: true
 weight: 50
 ---
 

@@ -1,5 +1,6 @@
 ---
-title: ""
+title: "输出格式 output-format"
+bookCollapseSection: true
 ---
 
 Hugo 文档

@@ -1,5 +1,6 @@
 ---
 title: "词形变化（inflect）"
+bookCollapseSection: true
 weight: 25
 ---
 

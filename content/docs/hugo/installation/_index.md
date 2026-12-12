@@ -1,5 +1,6 @@
 ---
 title: "安装"
+bookCollapseSection: true
 weight: 3
 ---
 

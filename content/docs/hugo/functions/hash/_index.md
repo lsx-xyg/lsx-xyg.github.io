@@ -1,5 +1,6 @@
 ---
 title: "非加密哈希（hash）"
+bookCollapseSection: true
 weight: 24
 ---
 

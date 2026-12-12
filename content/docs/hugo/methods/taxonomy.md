@@ -1,5 +1,6 @@
 ---
-title: ""
+title: "分类法 taxonomy"
+bookCollapseSection: true
 ---
 
 Hugo 文档

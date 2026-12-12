@@ -1,5 +1,6 @@
 ---
-title: ""
+title: "页面集合 pages"
+bookCollapseSection: true
 ---
 
 Hugo 文档

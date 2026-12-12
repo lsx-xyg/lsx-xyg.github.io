@@ -1,5 +1,6 @@
 ---
-title: ""
+title: "站点 site"
+bookCollapseSection: true
 ---
 
 Hugo 文档

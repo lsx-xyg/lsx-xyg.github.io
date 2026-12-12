@@ -1,5 +1,6 @@
 ---
 title: "语言与本地化（lang）"
+bookCollapseSection: true
 weight: 16
 ---
 

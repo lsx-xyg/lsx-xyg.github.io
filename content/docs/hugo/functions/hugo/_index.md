@@ -1,5 +1,6 @@
 ---
 title: "Hugo 环境（hugo）"
+bookCollapseSection: true
 weight: 13
 ---
 

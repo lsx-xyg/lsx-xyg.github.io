@@ -1,5 +1,6 @@
 ---
 title: "Hugo 中文文档"
+bookCollapseSection: true
 weight: 1
 ---
 

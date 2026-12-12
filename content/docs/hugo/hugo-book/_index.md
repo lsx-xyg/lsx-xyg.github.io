@@ -1,5 +1,6 @@
 ---
 title: "Hugo Book 文档"
+bookCollapseSection: true
 weight: 95
 ---
 
