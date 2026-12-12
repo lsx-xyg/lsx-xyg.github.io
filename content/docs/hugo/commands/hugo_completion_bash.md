@@ -67,4 +67,4 @@ hugo completion bash
 
 ### 另请参见
 
-- [hugo completion](https://gohugo.io/commands/hugo_completion/) - 为指定 shell 生成自动补全脚本
+- [hugo completion](/docs/hugo/commands/hugo_completion/) - 为指定 shell 生成自动补全脚本

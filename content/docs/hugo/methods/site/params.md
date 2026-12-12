@@ -63,7 +63,7 @@ params:
 }
 ```
 
-通过[链式](https://gohugo.io/quick-reference/glossary/#chain)[标识符](https://gohugo.io/quick-reference/glossary/#identifier)访问自定义参数：
+通过[链式](/docs/hugo/quick-reference/05-glossary/#chain)[标识符](/docs/hugo/quick-reference/05-glossary/#identifier)访问自定义参数：
 
 ```
 {{ site.Params.subtitle }} → The Best Widgets on Earth
@@ -73,7 +73,7 @@ params:
 {{ site.Lastmod.Format $layout }} → Tue, 17 Oct 2023 13:21:02 PDT
 ```
 
-在上面的模板示例中，每个键都是有效的标识符。例如，没有任何键包含连字符。要访问不是有效标识符的键，请使用 [`index`](https://gohugo.io/functions/collections/indexfunction/) 函数：
+在上面的模板示例中，每个键都是有效的标识符。例如，没有任何键包含连字符。要访问不是有效标识符的键，请使用 [`index`](/docs/hugo/functions/collections/indexfunction/) 函数：
 
 ```
 {{ index site.Params "copyright-year" }} → 2023

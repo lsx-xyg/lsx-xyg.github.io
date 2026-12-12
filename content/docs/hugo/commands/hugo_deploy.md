@@ -13,7 +13,7 @@ toYAML 把 content 目录中的所有 front matter
 
 把你的项目部署到云服务商
 
-详见 <https://gohugo.io/host-and-deployment/hugo-deploy/> 获取详细文档。
+详见 </docs/hugo/host-and-deploy/08-deploy-to-netlify/> 获取详细文档。
 
 ```
 hugo deploy [flags] [args]
@@ -51,4 +51,4 @@ hugo deploy [flags] [args]
 
 ### 另请参见
 
-- [hugo](https://gohugo.io/commands/hugo/) - 构建你的项目
+- [hugo](/docs/hugo/commands/hugo/) - 构建你的项目

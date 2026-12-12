@@ -52,7 +52,7 @@ weight: 8
 {{ end }}
 ```
 
-先用 [`collections.Where`](https://gohugo.io/functions/collections/where/) 函数过滤页面集合，再返回前五个页面：
+先用 [`collections.Where`](/docs/hugo/functions/collections/where/) 函数过滤页面集合，再返回前五个页面：
 
 ```
 {{ range where .Pages "Section" "articles" | collections.First 5 }}

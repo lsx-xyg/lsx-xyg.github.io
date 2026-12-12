@@ -15,7 +15,7 @@ weight: 10
 
 ## 用法
 
-`not` 函数返回其唯一参数的布尔取反值。与 [`and`](https://gohugo.io/functions/go-template/and/) 和 [`or`](https://gohugo.io/functions/go-template/or/) 函数不同，`not` 函数总是返回布尔值。
+`not` 函数返回其唯一参数的布尔取反值。与 [`and`](/docs/hugo/functions/go-template/and/) 和 [`or`](/docs/hugo/functions/go-template/or/) 函数不同，`not` 函数总是返回布尔值。
 
 假值包括 `false`、`0`、任何 `nil` 指针或接口值、长度为 0 的数组、切片、映射和字符串，以及零值 `time.Time`。
 

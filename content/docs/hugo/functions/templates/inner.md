@@ -18,11 +18,11 @@ weight: 4
 
 ## 用法
 
-`templates.Inner` 函数用给定的上下文执行由[局部模板装饰器](https://gohugo.io/templates/partial-decorators/)调用包裹的模板块，并返回结果。在局部模板中调用该函数，以确定被包裹代码块出现的位置。
+`templates.Inner` 函数用给定的上下文执行由[局部模板装饰器](/docs/hugo/templates/09-partial-decorators/)调用包裹的模板块，并返回结果。在局部模板中调用该函数，以确定被包裹代码块出现的位置。
 
-要把局部模板当作装饰器调用，在调用模板中使用 [`with`](https://gohugo.io/functions/go-template/with/) 语句。Hugo 执行 `with` 语句时不会渲染被包裹的代码块；而是由局部模板在每次调用 `templates.Inner` 时渲染该块。也就是说，局部模板控制外层结构，调用模板控制内层内容。
+要把局部模板当作装饰器调用，在调用模板中使用 [`with`](/docs/hugo/functions/go-template/with/) 语句。Hugo 执行 `with` 语句时不会渲染被包裹的代码块；而是由局部模板在每次调用 `templates.Inner` 时渲染该块。也就是说，局部模板控制外层结构，调用模板控制内层内容。
 
-`CONTEXT` 参数决定被包裹代码块内点（`.`）的值。要使用传给局部模板的上下文，就把点传进去，例如 `{{ templates.Inner . }}`。`with` 语句会创建新的[作用域](https://gohugo.io/quick-reference/glossary/#scope)，因此调用模板在块外定义的变量在块内不可用。
+`CONTEXT` 参数决定被包裹代码块内点（`.`）的值。要使用传给局部模板的上下文，就把点传进去，例如 `{{ templates.Inner . }}`。`with` 语句会创建新的[作用域](/docs/hugo/quick-reference/05-glossary/#scope)，因此调用模板在块外定义的变量在块内不可用。
 
 一个局部模板可以调用 `templates.Inner` 零次或多次。如果局部模板没有调用该函数，Hugo 不会渲染被包裹的代码块。
 

@@ -39,9 +39,9 @@ User-agent: *
 
 ## 覆盖内置模板
 
-要覆盖内置模板，在项目中或在[模块](https://gohugo.io/quick-reference/glossary/#module)中创建一个 `layouts/robots.txt` 文件。
+要覆盖内置模板，在项目中或在[模块](/docs/hugo/quick-reference/05-glossary/#module)中创建一个 `layouts/robots.txt` 文件。
 
-在单主机的多语言项目中，Hugo 在 `public` 目录根部生成一个 robots.txt 文件。在[多主机](https://gohugo.io/configuration/languages/#multihost)项目中，Hugo 为每种语言生成一个 robots.txt 文件。要为某种语言使用不同的模板，可在文件名中包含语言键，如 `layouts/robots.de.txt`。
+在单主机的多语言项目中，Hugo 在 `public` 目录根部生成一个 robots.txt 文件。在[多主机](/docs/hugo/configuration/11-languages/#multihost)项目中，Hugo 为每种语言生成一个 robots.txt 文件。要为某种语言使用不同的模板，可在文件名中包含语言键，如 `layouts/robots.de.txt`。
 
 ## 示例
 

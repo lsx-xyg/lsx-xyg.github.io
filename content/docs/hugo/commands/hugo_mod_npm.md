@@ -41,5 +41,5 @@ hugo mod npm [command] [flags]
 
 ### 另请参见
 
-- [hugo mod](https://gohugo.io/commands/hugo_mod/) - 管理模块
-- [hugo mod npm pack](https://gohugo.io/commands/hugo_mod_npm_pack/) - Merges module Node.js dependencies into an npm workspace
+- [hugo mod](/docs/hugo/commands/hugo_mod/) - 管理模块
+- [hugo mod npm pack](/docs/hugo/commands/hugo_mod_npm_pack/) - Merges module Node.js dependencies into an npm workspace

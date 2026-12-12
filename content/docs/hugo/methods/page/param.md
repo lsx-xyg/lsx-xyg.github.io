@@ -14,7 +14,7 @@ title: "Param"
 
 `Page` 对象上的 `Param` 方法在页面参数中查找给定 `KEY` 并返回相应的值。如果在页面参数中找不到 `KEY`，它会在站点参数中查找 `KEY`。如果两处都找不到，`Param` 方法返回 `nil`。
 
-使用 `Param` 方法访问自定义字段。要访问保留字段，请调用 `Page` 对象上的相应方法，如 [`Description`](https://gohugo.io/methods/page/description/)。要在保留字段为空时回退到站点参数，请使用 [`or`](https://gohugo.io/functions/go-template/or/) 函数：
+使用 `Param` 方法访问自定义字段。要访问保留字段，请调用 `Page` 对象上的相应方法，如 [`Description`](/docs/hugo/methods/page/description/)。要在保留字段为空时回退到站点参数，请使用 [`or`](/docs/hugo/functions/go-template/or/) 函数：
 
 ```
 {{ or .Description site.Params.description }}

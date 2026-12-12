@@ -12,17 +12,17 @@ weight: 12
 
 ## 用法
 
-`range` 语句遍历非空集合，把[上下文](https://gohugo.io/quick-reference/glossary/#context)（点）依次绑定到各元素，并执行该块。集合可以是切片、映射或整数。
+`range` 语句遍历非空集合，把[上下文](/docs/hugo/quick-reference/05-glossary/#context)（点）依次绑定到各元素，并执行该块。集合可以是切片、映射或整数。
 
 - 对切片迭代时，Hugo 按顺序遍历元素。
 - 对映射迭代时，Hugo 按键排序后再遍历元素。
 - 对正整数 `n` 迭代时，Hugo 会执行该块 `n` 次。上下文从 0 开始，每次迭代加 1。若整数为 0 或负数，Hugo 不执行该块。
 
-集合为空时，可用 [`else`](https://gohugo.io/functions/go-template/else/) 语句执行备选分支。在块内，可用 [`continue`](https://gohugo.io/functions/go-template/continue/) 语句停止当前迭代并继续下一次迭代，或用 [`break`](https://gohugo.io/functions/go-template/break/) 语句停止当前迭代并跳过其余迭代。
+集合为空时，可用 [`else`](/docs/hugo/functions/go-template/else/) 语句执行备选分支。在块内，可用 [`continue`](/docs/hugo/functions/go-template/continue/) 语句停止当前迭代并继续下一次迭代，或用 [`break`](/docs/hugo/functions/go-template/break/) 语句停止当前迭代并跳过其余迭代。
 
-在块内，上下文是当前元素，而不是传入模板的上下文。例如，在*页面*模板顶部，上下文是一个 `Page` 对象；但在遍历字符串切片的 `range` 块内，上下文是一个字符串。要在块内访问[模板上下文](https://gohugo.io/templates/introduction/#template-context)，请使用 `$`。
+在块内，上下文是当前元素，而不是传入模板的上下文。例如，在*页面*模板顶部，上下文是一个 `Page` 对象；但在遍历字符串切片的 `range` 块内，上下文是一个字符串。要在块内访问[模板上下文](/docs/hugo/templates/01-introduction/#template-context)，请使用 `$`。
 
-要写出有效的模板，必须理解[上下文](https://gohugo.io/templates/introduction/#context)的工作方式。
+要写出有效的模板，必须理解[上下文](/docs/hugo/templates/01-introduction/#context)的工作方式。
 
 更多信息参见 Go 的 [`text/template`](https://pkg.go.dev/text/template) 文档。
 
@@ -180,7 +180,7 @@ weight: 12
 {{ $s }} → [0]
 ```
 
-循环到满足 `break` 条件为止，并用 [`math.MaxInt64`](https://gohugo.io/functions/math/maxint64/) 函数设置最大迭代次数：
+循环到满足 `break` 条件为止，并用 [`math.MaxInt64`](/docs/hugo/functions/math/maxint64/) 函数设置最大迭代次数：
 
 ```
 {{ $n := 1 }}

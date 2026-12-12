@@ -51,11 +51,11 @@ weight: 10
 
 **参数**
 
-短代码和代码块参数与 `transform.ToMath` 的原始参数相同，见 Hugo [文档](https://gohugo.io/functions/transform/tomath/#options)。
+短代码和代码块参数与 `transform.ToMath` 的原始参数相同，见 Hugo [文档](/docs/hugo/functions/transform/tomath/#options)。
 
 **Passthrough（透传）**
 
-Hugo 提供了一个 hook，可在不使用代码块或短代码的情况下把数学公式作为透传内容渲染，见 Hugo 文档中的[配置示例](https://gohugo.io/functions/transform/tomath/#example)。
+Hugo 提供了一个 hook，可在不使用代码块或短代码的情况下把数学公式作为透传内容渲染，见 Hugo 文档中的[配置示例](/docs/hugo/functions/transform/tomath/#example)。
 
 `hugo.yaml`
 

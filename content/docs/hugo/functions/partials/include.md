@@ -18,16 +18,16 @@ weight: 1
 
 ## 用法
 
-`partials.Include` 函数执行给定的局部模板并返回结果，可选择传入上下文。如果局部模板中含有 [`return`](https://gohugo.io/functions/go-template/return/) 语句，结果就是该语句给出的值；否则结果是渲染输出，其类型依局部模板的输出格式为 `template.HTML` 或 `string`。
+`partials.Include` 函数执行给定的局部模板并返回结果，可选择传入上下文。如果局部模板中含有 [`return`](/docs/hugo/functions/go-template/return/) 语句，结果就是该语句给出的值；否则结果是渲染输出，其类型依局部模板的输出格式为 `template.HTML` 或 `string`。
 
 该函数不会写入页面，只返回结果，由调用它的模板负责输出。如果把结果赋给变量，在你输出该变量之前 Hugo 不会打印任何内容。
 
-有 `return` 语句时，函数可以返回任意数据类型；没有时，局部模板输出格式的 [`isPlainText`](https://gohugo.io/configuration/output-formats/#isplaintext) 设置决定渲染输出的类型：
+有 `return` 语句时，函数可以返回任意数据类型；没有时，局部模板输出格式的 [`isPlainText`](/docs/hugo/configuration/17-output-formats/#isplaintext) 设置决定渲染输出的类型：
 
-- 若 `isPlainText` 为 `false`，Hugo 用 Go 的 [`html/template`](https://pkg.go.dev/html/template) 包解析模板，函数返回 `template.HTML` 值。该类型把输出标记为安全 HTML，调用模板输出时不再转义。细节见[安全类型](https://gohugo.io/quick-reference/data-types/#safe-types)。
+- 若 `isPlainText` 为 `false`，Hugo 用 Go 的 [`html/template`](https://pkg.go.dev/html/template) 包解析模板，函数返回 `template.HTML` 值。该类型把输出标记为安全 HTML，调用模板输出时不再转义。细节见[安全类型](/docs/hugo/quick-reference/01-data-types/#safe-types)。
 - 若 `isPlainText` 为 `true`，Hugo 用 Go 的 [`text/template`](https://pkg.go.dev/text/template) 包解析模板，函数返回 `string` 值。若你在 HTML 模板中调用该局部模板，Hugo 会转义其输出。
 
-默认情况下，`json`、`csv`、`css` 等输出格式的 `isPlainText` 为 `true`，`html`、`rss`、`sitemap` 为 `false`。任何输出格式都可以修改这一设置，包括你[自行创建](https://gohugo.io/configuration/output-formats/#create-an-output-format)的格式。
+默认情况下，`json`、`csv`、`css` 等输出格式的 `isPlainText` 为 `true`，`html`、`rss`、`sitemap` 为 `false`。任何输出格式都可以修改这一设置，包括你[自行创建](/docs/hugo/configuration/17-output-formats/#create-an-output-format)的格式。
 
 局部模板不感知上下文：Hugo 会忽略当前页面的输出格式，改用局部模板的文件扩展名判断其输出格式。如果扩展名不对应任何输出格式，Hugo 把该局部模板按 HTML 处理。例如在默认输出格式配置下，即使从 JSON 模板中调用，`partials.Include "foo.json"` 返回 `string`，而 `partials.Include "foo.html"` 返回 `template.HTML` 值。
 

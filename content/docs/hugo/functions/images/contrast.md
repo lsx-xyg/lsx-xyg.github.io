@@ -15,7 +15,7 @@ weight: 6
 
 ## 用法
 
-`images.Contrast` 函数返回一个改变图像对比度的图像滤镜。若要在改变对比度的同时保留高光和阴影细节，请改用 [`images.Sigmoid`](https://gohugo.io/functions/images/sigmoid/) 函数。
+`images.Contrast` 函数返回一个改变图像对比度的图像滤镜。若要在改变对比度的同时保留高光和阴影细节，请改用 [`images.Sigmoid`](/docs/hugo/functions/images/sigmoid/) 函数。
 
 ## 参数
 
@@ -28,7 +28,7 @@ weight: 6
 {{ $filter := images.Contrast -20 }}
 ```
 
-通过 [`images.Filter`](https://gohugo.io/functions/images/filter/) 函数应用滤镜：
+通过 [`images.Filter`](/docs/hugo/functions/images/filter/) 函数应用滤镜：
 
 ```
 {{ with resources.Get "images/original.jpg" }}
@@ -38,7 +38,7 @@ weight: 6
 {{ end }}
 ```
 
-通过 `Resource` 对象的 [`Filter`](https://gohugo.io/methods/resource/filter/) 方法应用滤镜：
+通过 `Resource` 对象的 [`Filter`](/docs/hugo/methods/resource/filter/) 方法应用滤镜：
 
 ```
 {{ with resources.Get "images/original.jpg" }}

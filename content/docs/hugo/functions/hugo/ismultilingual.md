@@ -15,7 +15,7 @@ weight: 12
 
 ## 用法
 
-`hugo.IsMultilingual` 函数报告已配置的[语言](https://gohugo.io/quick-reference/glossary/#language)是否为两个或更多。
+`hugo.IsMultilingual` 函数报告已配置的[语言](/docs/hugo/quick-reference/05-glossary/#language)是否为两个或更多。
 
 ## 示例
 

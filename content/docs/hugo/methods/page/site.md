@@ -12,7 +12,7 @@ title: "Site"
 返回值
 :   page.siteWrapper
 
-`Page` 对象上的 `Site` 方法返回该页面所属的站点。参见[Site 方法](https://gohugo.io/methods/site/)。
+`Page` 对象上的 `Site` 方法返回该页面所属的站点。参见[Site 方法](/docs/hugo/methods/site/)。
 
 ```
 {{ .Site.Title }}
@@ -26,4 +26,4 @@ title: "Site"
 {{ end }}
 ```
 
-为简化模板，可使用全局 [`site`](https://gohugo.io/functions/global/site/) 函数访问正在渲染的站点。与 `Site` 方法不同，`site` 函数在任何上下文中都可用。
+为简化模板，可使用全局 [`site`](/docs/hugo/functions/global/site/) 函数访问正在渲染的站点。与 `Site` 方法不同，`site` 函数在任何上下文中都可用。

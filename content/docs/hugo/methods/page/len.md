@@ -16,4 +16,4 @@ title: "Len"
 {{ .Len }} → 42
 ```
 
-要在命名作用域中渲染内容，请在 `Page` 对象上调用 [`Markup.Render.Len`](https://gohugo.io/methods/page/markup/#len)。
+要在命名作用域中渲染内容，请在 `Page` 对象上调用 [`Markup.Render.Len`](/docs/hugo/methods/page/markup/#len)。

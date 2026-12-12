@@ -14,4 +14,4 @@ title: "IsNode"
 
 自 [v0.163.0](https://github.com/gohugoio/hugo/releases/tag/v0.163.0) 起已弃用
 
-请改用 [`IsBranch`](https://gohugo.io/methods/page/isbranch/) 方法。
+请改用 [`IsBranch`](/docs/hugo/methods/page/isbranch/) 方法。

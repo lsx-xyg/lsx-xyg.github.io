@@ -18,7 +18,7 @@ weight: 17
 
 ## 用法
 
-`collections.NewScratch` 函数返回局部作用域的持久化数据结构，用于存储和操作键值。要创建具有其他[作用域](https://gohugo.io/functions/collections/newscratch/#scope)的数据结构，请使用其他函数或方法。
+`collections.NewScratch` 函数返回局部作用域的持久化数据结构，用于存储和操作键值。要创建具有其他[作用域](/docs/hugo/functions/collections/newscratch/#scope)的数据结构，请使用其他函数或方法。
 
 ### 方法
 
@@ -50,15 +50,15 @@ weight: 17
 
 ### 作用域
 
-创建数据结构所用的方法或函数决定其[作用域](https://gohugo.io/quick-reference/glossary/#scope)。例如，可以在 `Page` 对象上使用 `Store` 方法创建页面作用域的数据结构。
+创建数据结构所用的方法或函数决定其[作用域](/docs/hugo/quick-reference/05-glossary/#scope)。例如，可以在 `Page` 对象上使用 `Store` 方法创建页面作用域的数据结构。
 
 | 作用域 | 方法或函数 |
 | --- | --- |
-| 页面 | [`PAGE.Store`](https://gohugo.io/methods/page/store/) |
-| 站点 | [`SITE.Store`](https://gohugo.io/methods/site/store/) |
-| 全局 | [`hugo.Store`](https://gohugo.io/functions/hugo/store/) |
-| 局部 | [`collections.NewScratch`](https://gohugo.io/functions/collections/newscratch/) |
-| 短代码 | [`SHORTCODE.Store`](https://gohugo.io/methods/shortcode/store/) |
+| 页面 | [`PAGE.Store`](/docs/hugo/methods/page/store/) |
+| 站点 | [`SITE.Store`](/docs/hugo/methods/site/store/) |
+| 全局 | [`hugo.Store`](/docs/hugo/functions/hugo/store/) |
+| 局部 | [`collections.NewScratch`](/docs/hugo/functions/collections/newscratch/) |
+| 短代码 | [`SHORTCODE.Store`](/docs/hugo/methods/shortcode/store/) |
 
 ## 示例
 

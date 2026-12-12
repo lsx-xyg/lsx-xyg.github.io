@@ -15,7 +15,7 @@ weight: 4
 
 ## 用法
 
-`encoding.HexEncode` 函数返回给定内容的十六进制编码结果。编码前函数会先把输入转换为字符串。反向操作用 [`encoding.HexDecode`](https://gohugo.io/functions/encoding/hexdecode/) 函数。
+`encoding.HexEncode` 函数返回给定内容的十六进制编码结果。编码前函数会先把输入转换为字符串。反向操作用 [`encoding.HexDecode`](/docs/hugo/functions/encoding/hexdecode/) 函数。
 
 ## 示例
 

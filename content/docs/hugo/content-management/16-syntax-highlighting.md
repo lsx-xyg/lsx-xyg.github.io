@@ -9,8 +9,8 @@ weight: 16
 
 Hugo 提供几种为代码示例添加语法高亮的方法：
 
-- 在模板中使用 [`transform.Highlight`](https://gohugo.io/functions/transform/highlight/) 函数
-- 对任何[内容格式](https://gohugo.io/quick-reference/glossary/#content-format)使用 [`highlight`](https://gohugo.io/shortcodes/highlight/) 短代码
+- 在模板中使用 [`transform.Highlight`](/docs/hugo/functions/transform/highlight/) 函数
+- 对任何[内容格式](/docs/hugo/quick-reference/05-glossary/#content-format)使用 [`highlight`](/docs/hugo/shortcodes/03-highlight/) 短代码
 - 对 Markdown 内容格式使用围栏代码块
 
 ## 围栏代码块
@@ -29,10 +29,10 @@ CODE
 :   要高亮的代码。
 
 `LANG`
-:   要高亮的代码的语言。从[支持的语言](https://gohugo.io/content-management/syntax-highlighting/#languages)中选择一个。此值不区分大小写。如果省略或不受支持，Hugo 会把文本渲染为不带语法高亮的纯文本块。与 [CommonMark](https://spec.commonmark.org/current/#indented-code-blocks) 规范一致，围栏代码块需要已知的语言标识符才能触发语义语法高亮。
+:   要高亮的代码的语言。从[支持的语言](/docs/hugo/content-management/16-syntax-highlighting/#languages)中选择一个。此值不区分大小写。如果省略或不受支持，Hugo 会把文本渲染为不带语法高亮的纯文本块。与 [CommonMark](https://spec.commonmark.org/current/#indented-code-blocks) 规范一致，围栏代码块需要已知的语言标识符才能触发语义语法高亮。
 
 `OPTIONS`
-:   一个或多个用大括号包裹的、以空格或逗号分隔的键值对。在[项目配置](https://gohugo.io/configuration/markup/#highlight)中为每个选项设置默认值。键名不区分大小写。
+:   一个或多个用大括号包裹的、以空格或逗号分隔的键值对。在[项目配置](/docs/hugo/configuration/12-markup/#highlight)中为每个选项设置默认值。键名不区分大小写。
 
 例如，给定如下 Markdown：
 
@@ -75,7 +75,7 @@ Hugo 渲染为：
 :   （`bool`）是否高亮围栏代码块。默认为 `true`。
 
 `guessSyntax`
-:   （`bool`）当 `LANG` 参数为空或设置为没有对应 [lexer](https://gohugo.io/quick-reference/glossary/#lexer) 的语言时，是否自动检测语言。如果无法自动检测语言，则回退到纯文本 lexer。默认为 `false`。
+:   （`bool`）当 `LANG` 参数为空或设置为没有对应 [lexer](/docs/hugo/quick-reference/05-glossary/#lexer) 的语言时，是否自动检测语言。如果无法自动检测语言，则回退到纯文本 lexer。默认为 `false`。
 
     语法高亮器包含约 300 种语言的 lexer，但其中只有 5 种实现了自动语言检测。
 
@@ -103,7 +103,7 @@ Hugo 渲染为：
 :   （`bool`）是否把高亮代码渲染为具有两个单元格的 HTML 表格。左侧单元格包含行号，右侧单元格包含代码。如果 `lineNos` 为 `false` 则无关。默认为 `true`。
 
 `noClasses`
-:   （`bool`）是否使用行内 CSS 样式而不是外部 CSS 文件。默认为 `true`。要使用外部 CSS 文件，把此值设为 `false`，并用 [`hugo gen chromastyles`](https://gohugo.io/commands/hugo_gen_chromastyles/) 命令生成 CSS 文件：
+:   （`bool`）是否使用行内 CSS 样式而不是外部 CSS 文件。默认为 `true`。要使用外部 CSS 文件，把此值设为 `false`，并用 [`hugo gen chromastyles`](/docs/hugo/commands/hugo_gen_chromastyles/) 命令生成 CSS 文件：
 
 ```
 hugo gen chromastyles --style=github > assets/css/highlight.css
@@ -120,10 +120,10 @@ hugo gen chromastyles --style=monokai --mode=dark --modeSelector > assets/css/hi
 
     通过在根元素上添加或移除 `dark` 类来切换深色模式。如果省略 `--mode`，Hugo 会使用样式的默认模式生成样式表。
 
-    或者，使用 [`css.ChromaStyles`](https://gohugo.io/functions/css/chromastyles/) 函数在模板中生成样式表。
+    或者，使用 [`css.ChromaStyles`](/docs/hugo/functions/css/chromastyles/) 函数在模板中生成样式表。
 
 `style`
-:   （`string`）应用于高亮代码的 CSS 样式。此值不区分大小写。默认为 `monokai`。参见[语法高亮样式](https://gohugo.io/quick-reference/syntax-highlighting-styles/)。
+:   （`string`）应用于高亮代码的 CSS 样式。此值不区分大小写。默认为 `monokai`。参见[语法高亮样式](/docs/hugo/quick-reference/08-syntax-highlighting-styles/)。
 
 `tabWidth`
 :   （`int`）用此数量的空格替换高亮代码中的每个制表符。如果 `noClasses` 为 `false` 则无关。默认为 `4`。
@@ -157,8 +157,8 @@ Hugo 渲染为：
 
 以下是支持的语言。在为下列对象指定语言时，使用标识符之一，而不是语言名称：
 
-- [`transform.Highlight`](https://gohugo.io/functions/transform/highlight/) 函数
-- [`highlight`](https://gohugo.io/shortcodes/highlight/) 短代码
+- [`transform.Highlight`](/docs/hugo/functions/transform/highlight/) 函数
+- [`highlight`](/docs/hugo/shortcodes/03-highlight/) 短代码
 - 围栏代码块
 
 > 说明：下表为语言名与对应标识符的对照表，语言名为国际标准名称，保留原文不译，便于你直接查用。

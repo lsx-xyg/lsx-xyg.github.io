@@ -15,9 +15,9 @@ weight: 9
 
 ## 用法
 
-`len` 函数返回字符串、切片、映射或[集合](https://gohugo.io/quick-reference/glossary/#collection)的长度。对字符串而言，返回的是字节数而不是字符数。要统计字符串中的字符数，请使用 [`strings.RuneCount`](https://gohugo.io/functions/strings/runecount/) 函数。
+`len` 函数返回字符串、切片、映射或[集合](/docs/hugo/quick-reference/05-glossary/#collection)的长度。对字符串而言，返回的是字节数而不是字符数。要统计字符串中的字符数，请使用 [`strings.RuneCount`](/docs/hugo/functions/strings/runecount/) 函数。
 
-要统计页面集合中的页面数，也可以使用 `Pages` 对象的 [`Len`](https://gohugo.io/methods/pages/len/) 方法。
+要统计页面集合中的页面数，也可以使用 `Pages` 对象的 [`Len`](/docs/hugo/methods/pages/len/) 方法。
 
 更多信息参见 Go 的 [`text/template`](https://pkg.go.dev/text/template) 文档。
 

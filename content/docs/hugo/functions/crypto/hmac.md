@@ -18,7 +18,7 @@ weight: 2
 
 ## 用法
 
-`crypto.HMAC` 函数返回使用密钥对消息签名的密码学哈希。默认返回十六进制字符串；把 `ENCODING` 设为 `binary` 可返回原始字节，再传给 [`encoding.Base64Encode`](https://gohugo.io/functions/encoding/base64encode/) 等编码函数。
+`crypto.HMAC` 函数返回使用密钥对消息签名的密码学哈希。默认返回十六进制字符串；把 `ENCODING` 设为 `binary` 可返回原始字节，再传给 [`encoding.Base64Encode`](/docs/hugo/functions/encoding/base64encode/) 等编码函数。
 
 ## 参数
 

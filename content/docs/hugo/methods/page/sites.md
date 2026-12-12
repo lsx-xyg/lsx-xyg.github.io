@@ -14,4 +14,4 @@ title: "Sites"
 
 自 [v0.156.0](https://github.com/gohugoio/hugo/releases/tag/v0.156.0) 起已弃用
 
-请改用 [`hugo.Sites`](https://gohugo.io/functions/hugo/sites/) 函数。
+请改用 [`hugo.Sites`](/docs/hugo/functions/hugo/sites/) 函数。

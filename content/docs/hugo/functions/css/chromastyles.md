@@ -15,36 +15,36 @@ weight: 2
 
 ## 用法
 
-`css.ChromaStyles` 函数把语法高亮器所需的 CSS 样式表作为[资源](https://gohugo.io/quick-reference/glossary/#resource)返回。当 `noClasses` 选项为 `false` 时需要这份样式表——无论是项目配置中的[全局默认值](https://gohugo.io/configuration/markup/#noclasses)，还是在以下场景中覆盖该设置：
+`css.ChromaStyles` 函数把语法高亮器所需的 CSS 样式表作为[资源](/docs/hugo/quick-reference/05-glossary/#resource)返回。当 `noClasses` 选项为 `false` 时需要这份样式表——无论是项目配置中的[全局默认值](/docs/hugo/configuration/12-markup/#noclasses)，还是在以下场景中覆盖该设置：
 
-- [`highlight`](https://gohugo.io/shortcodes/highlight/) 短代码
-- [`transform.Highlight`](https://gohugo.io/functions/transform/highlight/) 函数
-- [`transform.HighlightCodeBlock`](https://gohugo.io/functions/transform/highlightcodeblock/) 函数
-- Markdown 围栏代码块[信息串](https://gohugo.io/quick-reference/glossary/#info-string)中的高亮选项
+- [`highlight`](/docs/hugo/shortcodes/03-highlight/) 短代码
+- [`transform.Highlight`](/docs/hugo/functions/transform/highlight/) 函数
+- [`transform.HighlightCodeBlock`](/docs/hugo/functions/transform/highlightcodeblock/) 函数
+- Markdown 围栏代码块[信息串](/docs/hugo/quick-reference/05-glossary/#info-string)中的高亮选项
 
 Hugo 会把结果缓存在内存中，从而降低同一次构建中用相同选项多次调用该函数的开销。
 
 ## 选项
 
-`css.ChromaStyles` 函数需要一个选项映射，其中 [`targetPath`](https://gohugo.io/functions/css/chromastyles/#targetpath) 是必填项，其余选项均可选。
+`css.ChromaStyles` 函数需要一个选项映射，其中 [`targetPath`](/docs/hugo/functions/css/chromastyles/#targetpath) 是必填项，其余选项均可选。
 
 `classDark`
-:   （`string`）当 [`modeSelector`](https://gohugo.io/functions/css/chromastyles/#modeselector) 为 `true` 且 [`mode`](https://gohugo.io/functions/css/chromastyles/#mode) 为 `dark` 时，用于限定选择器范围的 CSS 类名。默认是 `dark`。
+:   （`string`）当 [`modeSelector`](/docs/hugo/functions/css/chromastyles/#modeselector) 为 `true` 且 [`mode`](/docs/hugo/functions/css/chromastyles/#mode) 为 `dark` 时，用于限定选择器范围的 CSS 类名。默认是 `dark`。
 
 `classLight`
-:   （`string`）当 [`modeSelector`](https://gohugo.io/functions/css/chromastyles/#modeselector) 为 `true` 且 [`mode`](https://gohugo.io/functions/css/chromastyles/#mode) 为 `light` 时，用于限定选择器范围的 CSS 类名。默认是 `light`。
+:   （`string`）当 [`modeSelector`](/docs/hugo/functions/css/chromastyles/#modeselector) 为 `true` 且 [`mode`](/docs/hugo/functions/css/chromastyles/#mode) 为 `light` 时，用于限定选择器范围的 CSS 类名。默认是 `light`。
 
 `highlightStyle`
-:   （`string`）高亮行的前景色与背景色，例如 `#fff000 bg:#000fff`。默认使用所选 [`style`](https://gohugo.io/functions/css/chromastyles/#style) 定义的颜色。
+:   （`string`）高亮行的前景色与背景色，例如 `#fff000 bg:#000fff`。默认使用所选 [`style`](/docs/hugo/functions/css/chromastyles/#style) 定义的颜色。
 
 `lineNumbersInlineStyle`
-:   （`string`）内联行号的前景色与背景色，例如 `#fff000 bg:#000fff`。默认使用所选 [`style`](https://gohugo.io/functions/css/chromastyles/#style) 定义的颜色。
+:   （`string`）内联行号的前景色与背景色，例如 `#fff000 bg:#000fff`。默认使用所选 [`style`](/docs/hugo/functions/css/chromastyles/#style) 定义的颜色。
 
 `lineNumbersTableStyle`
-:   （`string`）表格行号的前景色与背景色，例如 `#fff000 bg:#000fff`。默认使用所选 [`style`](https://gohugo.io/functions/css/chromastyles/#style) 定义的颜色。
+:   （`string`）表格行号的前景色与背景色，例如 `#fff000 bg:#000fff`。默认使用所选 [`style`](/docs/hugo/functions/css/chromastyles/#style) 定义的颜色。
 
 `mode`
-:   （`string`）颜色[模式](https://gohugo.io/quick-reference/syntax-highlighting-styles/#modes)，取值为 `light` 或 `dark`。所选样式必须支持该模式。若省略此选项，Hugo 使用该样式的默认模式。
+:   （`string`）颜色[模式](/docs/hugo/quick-reference/08-syntax-highlighting-styles/#modes)，取值为 `light` 或 `dark`。所选样式必须支持该模式。若省略此选项，Hugo 使用该样式的默认模式。
 
 `modeSelector`
 :   （`bool`）是否把 CSS 选择器限定在顶层的模式类之下。例如 `light` 模式样式表会把选择器限定在 `.light` 下，生成 `.light .chroma` 而不是 `.chroma`。生成成对的浅色与深色样式表时，把此选项设为 `true`。默认是 `false`。
@@ -53,7 +53,7 @@ Hugo 会把结果缓存在内存中，从而降低同一次构建中用相同选
 :   （`bool`）是否省略生成样式表中的 CSS 类注释前缀。默认是 `false`。
 
 `style`
-:   （`string`）语法高亮样式。默认使用项目配置中的 [`style`](https://gohugo.io/configuration/markup/#style) 值。可用样式列表见[语法高亮样式](https://gohugo.io/quick-reference/syntax-highlighting-styles/)。
+:   （`string`）语法高亮样式。默认使用项目配置中的 [`style`](/docs/hugo/configuration/12-markup/#style) 值。可用样式列表见[语法高亮样式](/docs/hugo/quick-reference/08-syntax-highlighting-styles/)。
 
 `targetPath`
 :   （`string`）资源的目标路径，相对 `public` 目录。必填。
@@ -62,7 +62,7 @@ Hugo 会把结果缓存在内存中，从而降低同一次构建中用相同选
 
 以下示例分别生成单份样式表、成对的浅色与深色样式表，以及为站点添加主题切换器。
 
-前两个示例在*基础*模板中用 [`partials.IncludeCached`](https://gohugo.io/functions/partials/includecached/) 函数调用该*局部*模板。两个示例都使用这份项目配置：
+前两个示例在*基础*模板中用 [`partials.IncludeCached`](/docs/hugo/functions/partials/includecached/) 函数调用该*局部*模板。两个示例都使用这份项目配置：
 
 ```
 markup:
@@ -91,7 +91,7 @@ markup:
 
 ### 单份样式表
 
-使用项目配置中的 [`style`](https://gohugo.io/configuration/markup/#style) 值生成并引入样式表：
+使用项目配置中的 [`style`](/docs/hugo/configuration/12-markup/#style) 值生成并引入样式表：
 
 layouts/_partials/highlight.html
 
@@ -131,7 +131,7 @@ layouts/_partials/highlight.html
 
 ### 主题切换器
 
-本示例为站点添加带浅色、深色和跟随系统三个选项的主题切换器，并用 [`css.Build`](https://gohugo.io/functions/css/build/) 函数把生成的样式表打包进主 CSS 文件。
+本示例为站点添加带浅色、深色和跟随系统三个选项的主题切换器，并用 [`css.Build`](/docs/hugo/functions/css/build/) 函数把生成的样式表打包进主 CSS 文件。
 
 步骤 1
 :   把以下内容加入项目配置：

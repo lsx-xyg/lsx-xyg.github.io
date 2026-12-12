@@ -7,4 +7,4 @@ weight: 2
 
 把任意数量的资源捆绑为一个资源。
 
-参见 [`resources.Concat`](https://gohugo.io/functions/resources/concat/) 函数。
+参见 [`resources.Concat`](/docs/hugo/functions/resources/concat/) 函数。

@@ -8,7 +8,7 @@ weight: 23
 
 MD5、SHA1、SHA256 校验和与 HMAC 签名。
 
-本组共 5 个函数。官方同组函数另见 [Hugo 文档 functions/crypto](https://gohugo.io/functions/crypto/)。
+本组共 5 个函数。官方同组函数另见 [Hugo 文档 functions/crypto](/docs/hugo/functions/crypto/)。
 
 | 函数 |
 | --- |

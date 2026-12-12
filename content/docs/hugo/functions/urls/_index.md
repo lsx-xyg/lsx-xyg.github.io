@@ -8,7 +8,7 @@ weight: 11
 
 构造绝对/相对 URL、生成锚点与 slug、解析 URL、跨语言引用。
 
-本组共 12 个函数。官方同组函数另见 [Hugo 文档 functions/urls](https://gohugo.io/functions/urls/)。
+本组共 12 个函数。官方同组函数另见 [Hugo 文档 functions/urls](/docs/hugo/functions/urls/)。
 
 | 函数 |
 | --- |

@@ -154,9 +154,9 @@ maximum duration（最大耗时）
 :   执行该模板所花费的最长时间。
 
 cache potential（缓存潜力）
-:   产生与第一次执行相同输出的执行所占的百分比。对于缓存潜力为 100% 的 *partial* 模板，应改用 [`partials.IncludeCached`](https://gohugo.io/functions/partials/includecached/) 函数而不是 [`partials.Include`](https://gohugo.io/functions/partials/include/) 函数来调用，详见[缓存](#缓存)。
+:   产生与第一次执行相同输出的执行所占的百分比。对于缓存潜力为 100% 的 *partial* 模板，应改用 [`partials.IncludeCached`](/docs/hugo/functions/partials/includecached/) 函数而不是 [`partials.Include`](/docs/hugo/functions/partials/include/) 函数来调用，详见[缓存](#缓存)。
 
-    Hugo 通过把每次执行的渲染输出与第一次执行的输出相比较来计算缓存潜力。它无法检测副作用（例如对 [`fmt.Warnf`](https://gohugo.io/functions/fmt/warnf/) 或 [`fmt.Errorf`](https://gohugo.io/functions/fmt/errorf/) 函数的调用），也无法检测对执行顺序的依赖（例如基于 [`IsHome`](https://gohugo.io/methods/page/ishome/) 方法的条件判断）。一个执行校验、日志记录或基于上下文的条件逻辑的 *partial* 模板，可能显示 100% 缓存潜力，但缓存它会把该行为对除第一次调用之外的所有调用都抑制掉。在用 `partials.IncludeCached` 函数调用该模板之前，请先审查模板的逻辑。
+    Hugo 通过把每次执行的渲染输出与第一次执行的输出相比较来计算缓存潜力。它无法检测副作用（例如对 [`fmt.Warnf`](/docs/hugo/functions/fmt/warnf/) 或 [`fmt.Errorf`](/docs/hugo/functions/fmt/errorf/) 函数的调用），也无法检测对执行顺序的依赖（例如基于 [`IsHome`](/docs/hugo/methods/page/ishome/) 方法的条件判断）。一个执行校验、日志记录或基于上下文的条件逻辑的 *partial* 模板，可能显示 100% 缓存潜力，但缓存它会把该行为对除第一次调用之外的所有调用都抑制掉。在用 `partials.IncludeCached` 函数调用该模板之前，请先审查模板的逻辑。
 
 percent cached（缓存比例）
 :   Hugo 缓存渲染结果的次数除以 Hugo 执行该模板的次数。
@@ -180,6 +180,6 @@ Hugo 会同时构建多个页面。由于这种并行性，"cumulative duration"
 
 ## 定时器
 
-用 [`debug.Timer`](https://gohugo.io/functions/debug/timer/) 函数测量一段代码的执行时间，找出模板中的性能瓶颈。
+用 [`debug.Timer`](/docs/hugo/functions/debug/timer/) 函数测量一段代码的执行时间，找出模板中的性能瓶颈。
 
 ---

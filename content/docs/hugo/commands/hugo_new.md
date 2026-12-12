@@ -44,7 +44,7 @@ title: "hugo new"
 
 ### 另请参见
 
-- [hugo](https://gohugo.io/commands/hugo/) - 构建你的项目
-- [hugo new content](https://gohugo.io/commands/hugo_new_content/) - 创建新内容
-- [hugo new project](https://gohugo.io/commands/hugo_new_project/) - Create a new project
-- [hugo new theme](https://gohugo.io/commands/hugo_new_theme/) - 创建新主题
+- [hugo](/docs/hugo/commands/hugo/) - 构建你的项目
+- [hugo new content](/docs/hugo/commands/hugo_new_content/) - 创建新内容
+- [hugo new project](/docs/hugo/commands/hugo_new_project/) - Create a new project
+- [hugo new theme](/docs/hugo/commands/hugo_new_theme/) - 创建新主题

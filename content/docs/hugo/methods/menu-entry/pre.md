@@ -12,7 +12,7 @@ title: "Pre"
 返回值
 :   template.HTML
 
-在这份项目配置中，我们启用了 [emoji 短代码](https://gohugo.io/quick-reference/emojis/)的渲染，并在每个菜单条目前（pre）和后（post）添加 emoji 短代码：
+在这份项目配置中，我们启用了 [emoji 短代码](/docs/hugo/quick-reference/02-emojis/)的渲染，并在每个菜单条目前（pre）和后（post）添加 emoji 短代码：
 
 hugo.
 
@@ -93,4 +93,4 @@ enableEmoji = true
 </ul>
 ```
 
-在 front matter 中定义的菜单条目的 `pre` 和 `post` 值会进行 HTML 转义，除非 [`allowContent`](https://gohugo.io/configuration/security/) 安全策略允许 `text/html`。在项目配置中定义的菜单条目不会转义。
+在 front matter 中定义的菜单条目的 `pre` 和 `post` 值会进行 HTML 转义，除非 [`allowContent`](/docs/hugo/configuration/27-security/) 安全策略允许 `text/html`。在项目配置中定义的菜单条目不会转义。

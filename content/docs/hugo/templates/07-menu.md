@@ -9,13 +9,13 @@ weight: 7
 
 ## 概述
 
-在[定义菜单条目](https://gohugo.io/content-management/menus/)之后，使用[菜单方法](https://gohugo.io/methods/menu/)来渲染菜单。
+在[定义菜单条目](/docs/hugo/content-management/11-menus/)之后，使用[菜单方法](/docs/hugo/methods/menu/)来渲染菜单。
 
 有三个因素决定如何渲染菜单：
 
-1. 定义菜单条目的方法：[自动定义](https://gohugo.io/content-management/menus/#define-automatically)、在 [front matter 中定义](https://gohugo.io/content-management/menus/#define-in-front-matter)，或在[项目配置中定义](https://gohugo.io/content-management/menus/#define-in-project-configuration)
+1. 定义菜单条目的方法：[自动定义](/docs/hugo/content-management/11-menus/#define-automatically)、在 [front matter 中定义](/docs/hugo/content-management/11-menus/#define-in-front-matter)，或在[项目配置中定义](/docs/hugo/content-management/11-menus/#define-in-project-configuration)
 2. 菜单结构：扁平或嵌套
-3. [本地化菜单条目](https://gohugo.io/content-management/multilingual/#menus)的方法：项目配置或翻译表
+3. [本地化菜单条目](/docs/hugo/content-management/12-multilingual/#menus)的方法：项目配置或翻译表
 
 下面的例子处理每一种组合。
 
@@ -81,7 +81,7 @@ layouts/page.html
 
 ## 页面引用
 
-无论你如何[定义菜单条目](https://gohugo.io/content-management/menus/)，与页面关联的条目都可以访问页面上下文。
+无论你如何[定义菜单条目](/docs/hugo/content-management/11-menus/)，与页面关联的条目都可以访问页面上下文。
 
 这个简单的例子在每个条目的 `name` 旁边渲染一个名为 `version` 的页面参数。要防御性地编写代码，使用 `with` 或 `if` 来处理以下情况的条目：(a) 条目指向外部资源，或 (b) `version` 参数未定义。
 
@@ -102,10 +102,10 @@ layouts/page.html
 
 ## 菜单条目参数
 
-当你在[项目配置](https://gohugo.io/content-management/menus/#define-in-project-configuration)或 [front matter](https://gohugo.io/content-management/menus/#define-in-front-matter) 中定义菜单条目时，可以包含一个 `params` 键，如下面这些例子所示：
+当你在[项目配置](/docs/hugo/content-management/11-menus/#define-in-project-configuration)或 [front matter](/docs/hugo/content-management/11-menus/#define-in-front-matter) 中定义菜单条目时，可以包含一个 `params` 键，如下面这些例子所示：
 
-- [在项目配置中定义的菜单条目](https://gohugo.io/configuration/menus/)
-- [在 front matter 中定义的菜单条目](https://gohugo.io/content-management/menus/#example)
+- [在项目配置中定义的菜单条目](/docs/hugo/configuration/14-menus/)
+- [在 front matter 中定义的菜单条目](/docs/hugo/content-management/11-menus/#example)
 
 这个简单的例子为每个锚点元素渲染一个 `class` 属性。要防御性地编写代码，使用 `with` 或 `if` 来处理 `params.class` 未定义的条目。
 
@@ -121,4 +121,4 @@ layouts/\_partials/menu.html
 
 ## 本地化
 
-Hugo 提供两种本地化菜单条目的方法。参见[多语言](https://gohugo.io/content-management/multilingual/#menus)。
+Hugo 提供两种本地化菜单条目的方法。参见[多语言](/docs/hugo/content-management/12-multilingual/#menus)。

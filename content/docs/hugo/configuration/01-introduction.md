@@ -145,7 +145,7 @@ Hugo 按列出顺序加载文件，每个文件都会递归覆盖它前面文件
 
 ## 配置目录
 
-除了单个项目配置文件，你还可以按[环境](https://gohugo.io/quick-reference/glossary/#environment)、配置分类和语言拆分配置。Hugo 先加载 `_default` 目录，再加载当前环境对应的目录，所以对于冲突的键，环境专属的值生效。例如：
+除了单个项目配置文件，你还可以按[环境](/docs/hugo/quick-reference/05-glossary/#environment)、配置分类和语言拆分配置。Hugo 先加载 `_default` 目录，再加载当前环境对应的目录，所以对于冲突的键，环境专属的值生效。例如：
 
 ```text
 my-project/
@@ -315,7 +315,7 @@ services:
 
 ## 合并配置设置
 
-Hugo 会合并来自[模块](https://gohugo.io/quick-reference/glossary/#module)（包括[主题](https://gohugo.io/quick-reference/glossary/#theme)）的配置设置，并优先使用项目自身的设置。这与用 `--config` 标志组合配置文件、或把配置拆分到[配置目录](#配置目录)不同——后两者总是覆盖同名键。给定下面这个包含两个主题的简化项目结构：
+Hugo 会合并来自[模块](/docs/hugo/quick-reference/05-glossary/#module)（包括[主题](/docs/hugo/quick-reference/05-glossary/#theme)）的配置设置，并优先使用项目自身的设置。这与用 `--config` 标志组合配置文件、或把配置拆分到[配置目录](#配置目录)不同——后两者总是覆盖同名键。给定下面这个包含两个主题的简化项目结构：
 
 ```text
 project/
@@ -480,7 +480,7 @@ hugo
 
 环境变量会覆盖项目配置中的同名设置，而命令行标志又会覆盖两者，详见[优先级顺序](#优先级顺序)。
 
-环境变量简化了 [CI/CD](https://gohugo.io/quick-reference/glossary/#cicd) 平台的配置，让你可以直接在各自的配置和工作流文件中设置值。
+环境变量简化了 [CI/CD](/docs/hugo/quick-reference/05-glossary/#cicd) 平台的配置，让你可以直接在各自的配置和工作流文件中设置值。
 
 环境变量名必须以 `HUGO_` 为前缀。
 

@@ -14,7 +14,7 @@ title: "Language"
 
 `Site` 对象上的 `Language` 方法返回给定站点的 `Language` 对象，它源自项目配置中的语言定义。
 
-你也可以在 `Page` 对象上使用 `Language` 方法。参见[详情](https://gohugo.io/methods/page/language/)。
+你也可以在 `Page` 对象上使用 `Language` 方法。参见[详情](/docs/hugo/methods/page/language/)。
 
 ## 方法
 
@@ -63,7 +63,7 @@ languages:
 
 `Direction`
 :   [v0.158.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.158.0)
-:   (`string`) 返回语言定义中的 [`direction`](https://gohugo.io/configuration/languages/#direction)。
+:   (`string`) 返回语言定义中的 [`direction`](/docs/hugo/configuration/11-languages/#direction)。
 
     ```
     {{ site.Language.Direction }} → ltr
@@ -71,7 +71,7 @@ languages:
 
 `FormatAccounting`
 :   [v0.168.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.168.0)
-:   (`string`) 按此语言把数字格式化为会计记法的货币。参见 [`lang.FormatAccounting`](https://gohugo.io/functions/lang/formataccounting/)。
+:   (`string`) 按此语言把数字格式化为会计记法的货币。参见 [`lang.FormatAccounting`](/docs/hugo/functions/lang/formataccounting/)。
 
     ```
     {{ site.Language.FormatAccounting 2 "EUR" -12.3 }} → -12,30 €
@@ -79,7 +79,7 @@ languages:
 
 `FormatCurrency`
 :   [v0.168.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.168.0)
-:   (`string`) 按此语言把数字格式化为货币。参见 [`lang.FormatCurrency`](https://gohugo.io/functions/lang/formatcurrency/)。
+:   (`string`) 按此语言把数字格式化为货币。参见 [`lang.FormatCurrency`](/docs/hugo/functions/lang/formatcurrency/)。
 
     ```
     {{ site.Language.FormatCurrency 2 "EUR" 12.3 }} → 12,30 €
@@ -87,7 +87,7 @@ languages:
 
 `FormatNumber`
 :   [v0.168.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.168.0)
-:   (`string`) 按此语言格式化数字。参见 [`lang.FormatNumber`](https://gohugo.io/functions/lang/formatnumber/)。
+:   (`string`) 按此语言格式化数字。参见 [`lang.FormatNumber`](/docs/hugo/functions/lang/formatnumber/)。
 
     ```
     {{ site.Language.FormatNumber 2 1234.5 }} → 1.234,50
@@ -95,7 +95,7 @@ languages:
 
 `FormatPercent`
 :   [v0.168.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.168.0)
-:   (`string`) 按此语言把数字格式化为百分比。参见 [`lang.FormatPercent`](https://gohugo.io/functions/lang/formatpercent/)。
+:   (`string`) 按此语言把数字格式化为百分比。参见 [`lang.FormatPercent`](/docs/hugo/functions/lang/formatpercent/)。
 
     ```
     {{ site.Language.FormatPercent 1 12.3 }} → 12,3 %
@@ -103,7 +103,7 @@ languages:
 
 `IsDefault`
 :   [v0.153.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.153.0)
-:   (`bool`) 报告这是否为[默认语言](https://gohugo.io/quick-reference/glossary/#default-language)。
+:   (`bool`) 报告这是否为[默认语言](/docs/hugo/quick-reference/05-glossary/#default-language)。
 
     ```
     {{ site.Language.IsDefault }} → true
@@ -111,7 +111,7 @@ languages:
 
 `Label`
 :   [v0.158.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.158.0)
-:   (`string`) 返回语言定义中的[`label`](https://gohugo.io/configuration/languages/#label)。
+:   (`string`) 返回语言定义中的[`label`](/docs/hugo/configuration/11-languages/#label)。
 
     ```
     {{ .Language.Label }} → Deutsch
@@ -119,15 +119,15 @@ languages:
 
 `Lang`
 :   [自 v0.158.0 起已弃用](https://github.com/gohugoio/hugo/releases/tag/v0.158.0)
-:   改用 [`Name`](https://gohugo.io/methods/site/language/#name)。
+:   改用 [`Name`](/docs/hugo/methods/site/language/#name)。
 
 `LanguageCode`
 :   [自 v0.158.0 起已弃用](https://github.com/gohugoio/hugo/releases/tag/v0.158.0)
-:   改用 [`Locale`](https://gohugo.io/methods/site/language/#locale)。
+:   改用 [`Locale`](/docs/hugo/methods/site/language/#locale)。
 
 `LanguageDirection`
 :   [自 v0.158.0 起已弃用](https://github.com/gohugoio/hugo/releases/tag/v0.158.0)
-:   改用 [`Direction`](https://gohugo.io/methods/site/language/#direction)。
+:   改用 [`Direction`](/docs/hugo/methods/site/language/#direction)。
 
     ```
     {{ site.Language.Direction }} → ltr
@@ -135,7 +135,7 @@ languages:
 
 `Locale`
 :   [v0.158.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.158.0)
-:   (`string`) 返回语言定义中的 [`locale`](https://gohugo.io/configuration/languages/#locale)，若未定义则回退到 [`Name`](https://gohugo.io/methods/site/language/#name)。
+:   (`string`) 返回语言定义中的 [`locale`](/docs/hugo/configuration/11-languages/#locale)，若未定义则回退到 [`Name`](/docs/hugo/methods/site/language/#name)。
 
     ```
     {{ site.Language.Locale }} → de-DE
@@ -151,7 +151,7 @@ languages:
 
 `Translate`
 :   [v0.168.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.168.0)
-:   (`string`) 使用此语言的翻译表翻译字符串。参见 [`lang.Translate`](https://gohugo.io/functions/lang/translate/)。
+:   (`string`) 使用此语言的翻译表翻译字符串。参见 [`lang.Translate`](/docs/hugo/functions/lang/translate/)。
 
     ```
     {{ site.Language.Translate "hello" }} → Hallo

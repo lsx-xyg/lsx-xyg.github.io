@@ -20,7 +20,7 @@ weight: 21
 
 `collections.Shuffle` 函数随机排列给定切片中的元素顺序，返回新切片。每次构建的结果都可能不同。
 
-要从页面集合中随机选择页面，[`collections.D`](https://gohugo.io/functions/collections/d/) 函数更快，并且可以用种子值控制结果。
+要从页面集合中随机选择页面，[`collections.D`](/docs/hugo/functions/collections/d/) 函数更快，并且可以用种子值控制结果。
 
 ## 示例
 

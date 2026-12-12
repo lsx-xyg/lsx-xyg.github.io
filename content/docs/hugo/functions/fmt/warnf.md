@@ -22,9 +22,9 @@ weight: 6
 
 Go [`fmt`](https://pkg.go.dev/fmt) 包的文档说明了格式串的结构与内容。
 
-为避免日志被重复的警告刷满，Hugo 对每条唯一的消息只记录一次。用 `fmt.Warnf` 函数调试时，可借助 [`math.Counter`](https://gohugo.io/functions/math/counter/) 函数让每条消息都各不相同，从而每条都能记录。
+为避免日志被重复的警告刷满，Hugo 对每条唯一的消息只记录一次。用 `fmt.Warnf` 函数调试时，可借助 [`math.Counter`](/docs/hugo/functions/math/counter/) 函数让每条消息都各不相同，从而每条都能记录。
 
-若希望某些警告可以被屏蔽，请改用 [`fmt.Warnidf`](https://gohugo.io/functions/fmt/warnidf/) 函数。
+若希望某些警告可以被屏蔽，请改用 [`fmt.Warnidf`](/docs/hugo/functions/fmt/warnidf/) 函数。
 
 ## 示例
 

@@ -12,11 +12,11 @@ weight: 5
 
 ## 用法
 
-`define` 语句用给定名称定义模板。可用它填充[基础](https://gohugo.io/templates/types/#base)模板中的 [`block`](https://gohugo.io/functions/go-template/block/)，创建由 [`partials.Include`](https://gohugo.io/functions/partials/include/) 函数调用的内联*局部*模板，或创建由 [`template`](https://gohugo.io/functions/go-template/template/) 语句调用的模板。
+`define` 语句用给定名称定义模板。可用它填充[基础](/docs/hugo/templates/03-types/#base)模板中的 [`block`](/docs/hugo/functions/go-template/block/)，创建由 [`partials.Include`](/docs/hugo/functions/partials/include/) 函数调用的内联*局部*模板，或创建由 [`template`](/docs/hugo/functions/go-template/template/) 语句调用的模板。
 
 要创建内联*局部*模板，名称需以 `_partials/` 开头。
 
-创建供 `template` 语句调用的模板时，请给它一个其他模板都没用过的名称。如果两个未使用基础模板的文件定义了相同名称，且它们的输出格式具有相同的 [`isPlainText`](https://gohugo.io/configuration/output-formats/#isplaintext) 设置，Hugo 会在两个文件中都使用其中一份定义，且不会给出警告。
+创建供 `template` 语句调用的模板时，请给它一个其他模板都没用过的名称。如果两个未使用基础模板的文件定义了相同名称，且它们的输出格式具有相同的 [`isPlainText`](/docs/hugo/configuration/17-output-formats/#isplaintext) 设置，Hugo 会在两个文件中都使用其中一份定义，且不会给出警告。
 
 更多信息参见 Go 的 [`text/template`](https://pkg.go.dev/text/template) 文档。
 

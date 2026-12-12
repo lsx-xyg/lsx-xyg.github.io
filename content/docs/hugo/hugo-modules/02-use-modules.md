@@ -11,12 +11,12 @@ weight: 2
 
 ## 简介
 
-*模块*（module）是一个打包好的[*组件*](https://gohugo.io/quick-reference/glossary/#component)组合，其中可以包含[*原型*](https://gohugo.io/quick-reference/glossary/#archetype)、资源、内容、数据、模板、[翻译表](https://gohugo.io/quick-reference/glossary/#translation-table)和静态文件。模块可以是一个[*主题*](https://gohugo.io/quick-reference/glossary/#theme)、一个完整的项目，或者是一个或多个组件的较小集合。
+*模块*（module）是一个打包好的[*组件*](/docs/hugo/quick-reference/05-glossary/#component)组合，其中可以包含[*原型*](/docs/hugo/quick-reference/05-glossary/#archetype)、资源、内容、数据、模板、[翻译表](/docs/hugo/quick-reference/05-glossary/#translation-table)和静态文件。模块可以是一个[*主题*](/docs/hugo/quick-reference/05-glossary/#theme)、一个完整的项目，或者是一个或多个组件的较小集合。
 
 - 模块可以按任意组合或顺序导入。
 - 模块导入是递归的：导入模块 A 可能触发模块 B 的导入，依此类推。
-- 模块可以提供配置文件和目录，但需遵守文档[合并配置设置](https://gohugo.io/configuration/introduction/#merge-configuration-settings)一节中描述的约束。
-- 可以挂载外部目录（包括来自非 Hugo 项目的目录），以创建[统一文件系统](https://gohugo.io/quick-reference/glossary/#unified-file-system)。
+- 模块可以提供配置文件和目录，但需遵守文档[合并配置设置](/docs/hugo/configuration/01-introduction/#merge-configuration-settings)一节中描述的约束。
+- 可以挂载外部目录（包括来自非 Hugo 项目的目录），以创建[统一文件系统](/docs/hugo/quick-reference/05-glossary/#unified-file-system)。
 
 ## 导入
 
@@ -78,7 +78,7 @@ module:
 
 导入优先级是从上到下。例如，如果 `shortcodes-a`、`shortcodes-b` 和 `shortcodes-c` 各自定义了一个 `image` 短代码，那么 `shortcodes-a` 中的 `image` 短代码会生效。
 
-如果多个模块包含路径相同的数据文件或[翻译表](https://gohugo.io/quick-reference/glossary/#translation-table)，数据会按从上到下的优先级深度合并。
+如果多个模块包含路径相同的数据文件或[翻译表](/docs/hugo/quick-reference/05-glossary/#translation-table)，数据会按从上到下的优先级深度合并。
 
 当你构建项目时，Hugo 会：
 
@@ -86,7 +86,7 @@ module:
 2. 缓存它们以供将来使用
 3. 在项目根目录生成 [`go.sum`](https://go.dev/ref/mod#go-sum-files) 文件
 
-详情参见[配置模块导入](https://gohugo.io/configuration/module/#imports)。
+详情参见[配置模块导入](/docs/hugo/configuration/16-module/#imports)。
 
 ## 更新
 
@@ -118,7 +118,7 @@ hugo mod get -u ./...
 
 ## 锁定
 
-要把某个导入锁定到指定版本，请在项目配置中设置其 [`version`](https://gohugo.io/configuration/module/#version)。例如：
+要把某个导入锁定到指定版本，请在项目配置中设置其 [`version`](/docs/hugo/configuration/16-module/#version)。例如：
 
 hugo.
 
@@ -276,7 +276,7 @@ hugo mod tidy
 
 ## 缓存
 
-Hugo 会缓存模块，以避免构建期间重复下载。默认情况下，这些模块存储在 [`cacheDir`](https://gohugo.io/configuration/all/#cachedir) 内的 `modules` 目录中。
+Hugo 会缓存模块，以避免构建期间重复下载。默认情况下，这些模块存储在 [`cacheDir`](/docs/hugo/configuration/02-all/#cachedir) 内的 `modules` 目录中。
 
 要清理当前项目的模块缓存：
 
@@ -290,7 +290,7 @@ hugo mod clean
 hugo mod clean --all
 ```
 
-关于缓存位置和清除的详情，参见[配置文件缓存](https://gohugo.io/configuration/caches/)。
+关于缓存位置和清除的详情，参见[配置文件缓存](/docs/hugo/configuration/04-caches/)。
 
 ## Vendor
 
@@ -298,7 +298,7 @@ hugo mod clean --all
 
 当你 vendor 依赖时，你会把它们从临时缓存复制到你提交到版本控制系统的专用目录中。
 
-vendor 一个模块会带来上述好处，并允许你本地检查它的[组件](https://gohugo.io/quick-reference/glossary/#component)。
+vendor 一个模块会带来上述好处，并允许你本地检查它的[组件](/docs/hugo/quick-reference/05-glossary/#component)。
 
 ```
 hugo mod vendor
@@ -308,8 +308,8 @@ hugo mod vendor
 
 - `hugo mod vendor` 命令可以在任意模块树层级运行。
 - `themes` 目录中的模块不会被 vendor。
-- 该命令不会复制[符号链接](https://gohugo.io/getting-started/directory-structure/#symbolic-links)。
-- `--ignoreVendorPaths` 标志允许你从特定命令中排除匹配某种[glob 模式](https://gohugo.io/quick-reference/glossary/#glob-pattern)的已 vendor 模块。
+- 该命令不会复制[符号链接](/docs/hugo/getting-started/02-directory-structure/#symbolic-links)。
+- `--ignoreVendorPaths` 标志允许你从特定命令中排除匹配某种[glob 模式](/docs/hugo/quick-reference/05-glossary/#glob-pattern)的已 vendor 模块。
 
 不要直接修改 `_vendor` 目录中的文件，而是在项目根目录中创建一个具有相同相对路径的对应文件来覆盖它们。
 
@@ -323,13 +323,13 @@ hugo mod vendor
 replace github.com/user/module => /home/user/projects/module
 ```
 
-在 `hugo serve` 运行时，此更改会触发配置重新加载，并把本地目录加入监视列表。或者，通过项目配置中的 [`replacements`](https://gohugo.io/configuration/module/#replacements) 参数来配置替换。
+在 `hugo serve` 运行时，此更改会触发配置重新加载，并把本地目录加入监视列表。或者，通过项目配置中的 [`replacements`](/docs/hugo/configuration/16-module/#replacements) 参数来配置替换。
 
 ## Workspace
 
-*工作区*（workspace）是磁盘上一组[*模块*](https://gohugo.io/quick-reference/glossary/#module)的集合。
+*工作区*（workspace）是磁盘上一组[*模块*](/docs/hugo/quick-reference/05-glossary/#module)的集合。
 
-工作区简化了带模块的站点的本地开发。创建一个 `.work` 文件来定义工作区，并通过 [`workspace`](https://gohugo.io/configuration/module/#workspace) 配置设置或 `HUGO_MODULE_WORKSPACE` 环境变量来激活它。
+工作区简化了带模块的站点的本地开发。创建一个 `.work` 文件来定义工作区，并通过 [`workspace`](/docs/hugo/configuration/16-module/#workspace) 配置设置或 `HUGO_MODULE_WORKSPACE` 环境变量来激活它。
 
 `.work` 文件示例：
 
@@ -350,7 +350,7 @@ HUGO_MODULE_WORKSPACE=hugo.work hugo server --ignoreVendorPaths "**"
 
 ## Graph
 
-要生成[依赖图](https://gohugo.io/quick-reference/glossary/#dependency-graph)（包括 vendor、模块替换和禁用模块信息），在目标模块目录中执行 `hugo mod graph`。例如：
+要生成[依赖图](/docs/hugo/quick-reference/05-glossary/#dependency-graph)（包括 vendor、模块替换和禁用模块信息），在目标模块目录中执行 `hugo mod graph`。例如：
 
 ```
 $ hugo mod graph
@@ -366,6 +366,6 @@ github.com/bep/my-modular-site in-themesdir
 
 ## Mounts
 
-导入的模块会自动把它们的组件目录挂载到 Hugo 的[统一文件系统](https://gohugo.io/quick-reference/glossary/#unified-file-system)。你也可以手动把任意目录（包括来自非 Hugo 项目的目录）挂载到组件目录。
+导入的模块会自动把它们的组件目录挂载到 Hugo 的[统一文件系统](/docs/hugo/quick-reference/05-glossary/#unified-file-system)。你也可以手动把任意目录（包括来自非 Hugo 项目的目录）挂载到组件目录。
 
-详情参见[配置模块挂载](https://gohugo.io/configuration/module/#mounts)。
+详情参见[配置模块挂载](/docs/hugo/configuration/16-module/#mounts)。

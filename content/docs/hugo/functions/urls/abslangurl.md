@@ -18,7 +18,7 @@ weight: 1
 
 ## 用法
 
-`urls.AbsLangURL` 函数返回带语言前缀（如果有）的绝对 URL。函数根据给定输入、当前站点的语言前缀以及项目配置中的 [`baseURL`](https://gohugo.io/configuration/all/#baseurl) 构造 URL：
+`urls.AbsLangURL` 函数返回带语言前缀（如果有）的绝对 URL。函数根据给定输入、当前站点的语言前缀以及项目配置中的 [`baseURL`](/docs/hugo/configuration/02-all/#baseurl) 构造 URL：
 
 - 如果输入不以斜杠（`/`）开头，函数把语言前缀和输入追加到 `baseURL` 之后。
 - 如果输入以斜杠开头，函数把语言前缀和输入追加到 `baseURL` 的协议与主机之后，忽略 `baseURL` 的路径部分。
@@ -26,7 +26,7 @@ weight: 1
 
 多数情况下应省略开头的斜杠，这样结果中才会包含 `baseURL` 的路径部分。
 
-语言前缀就是当前站点的语言键。除非在项目配置中把 [`defaultContentLanguageInSubdir`](https://gohugo.io/configuration/all/#defaultcontentlanguageinsubdir) 设为 `true`，否则函数会为[默认语言](https://gohugo.io/quick-reference/glossary/#default-language)省略前缀。如果输入已经以语言前缀开头，函数不会重复添加。在单语言项目或 [multihost](https://gohugo.io/configuration/languages/#multihost) 项目中，本函数的行为与 [`urls.AbsURL`](https://gohugo.io/functions/urls/absurl/) 相同。
+语言前缀就是当前站点的语言键。除非在项目配置中把 [`defaultContentLanguageInSubdir`](/docs/hugo/configuration/02-all/#defaultcontentlanguageinsubdir) 设为 `true`，否则函数会为[默认语言](/docs/hugo/quick-reference/05-glossary/#default-language)省略前缀。如果输入已经以语言前缀开头，函数不会重复添加。在单语言项目或 [multihost](/docs/hugo/configuration/11-languages/#multihost) 项目中，本函数的行为与 [`urls.AbsURL`](/docs/hugo/functions/urls/absurl/) 相同。
 
 ## 示例
 

@@ -7,13 +7,13 @@ weight: 22
 
 配置永久链接（permalinks）。
 
-用 `permalinks` 配置为页面定义自定义 URL 模式。Hugo 支持两种形式：用于简单的基于 section 的模式的映射（map）形式，以及支持[页面匹配器](https://gohugo.io/quick-reference/glossary/#page-matcher)以进行更精确定位的数组（array）形式。
+用 `permalinks` 配置为页面定义自定义 URL 模式。Hugo 支持两种形式：用于简单的基于 section 的模式的映射（map）形式，以及支持[页面匹配器](/docs/hugo/quick-reference/05-glossary/#page-matcher)以进行更精确定位的数组（array）形式。
 
-[`url`](https://gohugo.io/content-management/front-matter/#url) front matter 字段会覆盖任何匹配的永久链接模式。
+[`url`](/docs/hugo/content-management/03-front-matter/#url) front matter 字段会覆盖任何匹配的永久链接模式。
 
 ## 映射形式
 
-为每个顶层[section](https://gohugo.io/quick-reference/glossary/#section)定义 URL 模式，以[页面类型](https://gohugo.io/quick-reference/glossary/#page-kind)为键。例如，此配置为 `articles` section 页面及其后代定义 URL 模式：
+为每个顶层[section](/docs/hugo/quick-reference/05-glossary/#section)定义 URL 模式，以[页面类型](/docs/hugo/quick-reference/05-glossary/#page-kind)为键。例如，此配置为 `articles` section 页面及其后代定义 URL 模式：
 
 hugo.
 
@@ -141,7 +141,7 @@ languages:
 }
 ```
 
-映射形式不支持 `target` 键。要用[页面匹配器](https://gohugo.io/quick-reference/glossary/#page-matcher)应用 URL 模式，请使用[数组形式](https://gohugo.io/configuration/permalinks/#array-form)。
+映射形式不支持 `target` 键。要用[页面匹配器](/docs/hugo/quick-reference/05-glossary/#page-matcher)应用 URL 模式，请使用[数组形式](/docs/hugo/configuration/22-permalinks/#array-form)。
 
 ## 数组形式
 
@@ -150,10 +150,10 @@ languages:
 定义一个永久链接条目数组，对不同页面子集应用不同的 URL 模式。Hugo 应用第一个匹配的条目。每个条目支持以下键：
 
 `pattern`
-:   （`string`）URL 模式，用[标记](https://gohugo.io/configuration/permalinks/#tokens)构造。必需。
+:   （`string`）URL 模式，用[标记](/docs/hugo/configuration/22-permalinks/#tokens)构造。必需。
 
 `target`
-:   （`map`）一个[页面匹配器](https://gohugo.io/configuration/permalinks/#target)，把 URL 模式限制到页面子集。可选。
+:   （`map`）一个[页面匹配器](/docs/hugo/configuration/22-permalinks/#target)，把 URL 模式限制到页面子集。可选。
 
 例如，此配置为 `articles` section 页面及其后代定义 URL 模式：
 
@@ -207,26 +207,26 @@ permalinks:
 
 ## 目标
 
-在数组形式中，可选的 `target` 键接受一个[页面匹配器](https://gohugo.io/quick-reference/glossary/#page-matcher)，把 URL 模式限制到页面子集。如果省略 `target`，URL 模式适用于所有页面。
+在数组形式中，可选的 `target` 键接受一个[页面匹配器](/docs/hugo/quick-reference/05-glossary/#page-matcher)，把 URL 模式限制到页面子集。如果省略 `target`，URL 模式适用于所有页面。
 
 *页面匹配器*按逻辑路径、页面类型、环境或站点筛选页面。可以用下列任意关键字的组合来指定筛选条件。
 
 `environment`
-:   （`string`）匹配构建[环境](https://gohugo.io/quick-reference/glossary/#environment)的[glob 模式](https://gohugo.io/quick-reference/glossary/#glob-pattern)。例如 `{staging,production}`。
+:   （`string`）匹配构建[环境](/docs/hugo/quick-reference/05-glossary/#environment)的[glob 模式](/docs/hugo/quick-reference/05-glossary/#glob-pattern)。例如 `{staging,production}`。
 
 `kind`
-:   （`string`）匹配[页面类型](https://gohugo.io/quick-reference/glossary/#page-kind)的[glob 模式](https://gohugo.io/quick-reference/glossary/#glob-pattern)。例如 `{taxonomy,term}`。
+:   （`string`）匹配[页面类型](/docs/hugo/quick-reference/05-glossary/#page-kind)的[glob 模式](/docs/hugo/quick-reference/05-glossary/#glob-pattern)。例如 `{taxonomy,term}`。
 
 `lang`
 :   [v0.153.0 弃用](https://github.com/gohugoio/hugo/releases/tag/v0.153.0)
-:   改用 [`sites`](https://gohugo.io/configuration/permalinks/#sites) 设置。
+:   改用 [`sites`](/docs/hugo/configuration/22-permalinks/#sites) 设置。
 
 `path`
-:   （`string`）匹配页面[逻辑路径](https://gohugo.io/quick-reference/glossary/#logical-path)的[glob 模式](https://gohugo.io/quick-reference/glossary/#glob-pattern)。例如 `{/books,/books/**}`。
+:   （`string`）匹配页面[逻辑路径](/docs/hugo/quick-reference/05-glossary/#logical-path)的[glob 模式](/docs/hugo/quick-reference/05-glossary/#glob-pattern)。例如 `{/books,/books/**}`。
 
 `sites`
 :   [v0.153.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.153.0)
-:   （`map`）匹配任意[内容维度](https://gohugo.io/quick-reference/glossary/#content-dimension)（包括语言、版本和角色）组合的[站点矩阵](https://gohugo.io/quick-reference/glossary/#sites-matrix)。
+:   （`map`）匹配任意[内容维度](/docs/hugo/quick-reference/05-glossary/#content-dimension)（包括语言、版本和角色）组合的[站点矩阵](/docs/hugo/quick-reference/05-glossary/#sites-matrix)。
 
 例如，此配置为 `articles` section 页面及其后代定义特定于语言的 URL 模式：
 
@@ -425,19 +425,19 @@ permalinks:
 
 `:filename`
 :   [v0.144.0 弃用](https://github.com/gohugoio/hugo/releases/tag/v0.144.0)
-:   改用 [`:contentbasename`](https://gohugo.io/configuration/permalinks/#contentbasename) 标记。
+:   改用 [`:contentbasename`](/docs/hugo/configuration/22-permalinks/#contentbasename) 标记。
 
 `:slugorfilename`
 :   [v0.144.0 弃用](https://github.com/gohugoio/hugo/releases/tag/v0.144.0)
-:   改用 [`:slugorcontentbasename`](https://gohugo.io/configuration/permalinks/#slugorcontentbasename) 标记。
+:   改用 [`:slugorcontentbasename`](/docs/hugo/configuration/22-permalinks/#slugorcontentbasename) 标记。
 
 `:contentbasename`
 :   [v0.144.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.144.0)
-:   [内容基本名称](https://gohugo.io/methods/page/file/#contentbasename)。
+:   [内容基本名称](/docs/hugo/methods/page/file/#contentbasename)。
 
 `:slugorcontentbasename`
 :   [v0.144.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.144.0)
-:   front matter 中定义的 `slug`，否则是[内容基本名称](https://gohugo.io/methods/page/file/#contentbasename)。
+:   front matter 中定义的 `slug`，否则是[内容基本名称](/docs/hugo/methods/page/file/#contentbasename)。
 
 对于时间相关的值，你还可以使用 Go [`time`](https://pkg.go.dev/time#pkg-constants) 包中定义的布局字符串组件。例如：
 

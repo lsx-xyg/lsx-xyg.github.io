@@ -6,7 +6,7 @@ weight: 10
 
 # 方法参考
 
-方法在[*模板动作*](https://gohugo.io/quick-reference/glossary/#template-action)中关联到一个[*对象*](https://gohugo.io/quick-reference/glossary/#object)，接受零个或多个参数并返回值或执行动作。本分类逐页列出 Hugo 全部对象方法。
+方法在[*模板动作*](/docs/hugo/quick-reference/05-glossary/#template-action)中关联到一个[*对象*](/docs/hugo/quick-reference/05-glossary/#object)，接受零个或多个参数并返回值或执行动作。本分类逐页列出 Hugo 全部对象方法。
 
 | 对象 | 说明 | 方法数 |
 | --- | --- | --- |
@@ -23,4 +23,4 @@ weight: 10
 | [taxonomy](taxonomy/) | 分类法 | 5 |
 | [time](time/) | 时间 | 26 |
 
-> 完整的方法一览表另见[快速参考 · 方法索引](https://gohugo.io/quick-reference/methods/)。
+> 完整的方法一览表另见[快速参考 · 方法索引](/docs/hugo/quick-reference/06-methods/)。

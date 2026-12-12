@@ -7,9 +7,9 @@ weight: 18
 
 配置每种页面类型要渲染的输出格式。
 
-*输出格式*（output format）是一组设置，定义 Hugo 在构建期间如何渲染文件。例如，`html`、`json` 和 `rss` 是内置输出格式。你可以创建多个输出格式，并基于[*页面类型*](https://gohugo.io/quick-reference/glossary/#page-kind)控制它们的生成，或者为特定页面启用一个或多个输出格式。
+*输出格式*（output format）是一组设置，定义 Hugo 在构建期间如何渲染文件。例如，`html`、`json` 和 `rss` 是内置输出格式。你可以创建多个输出格式，并基于[*页面类型*](/docs/hugo/quick-reference/05-glossary/#page-kind)控制它们的生成，或者为特定页面启用一个或多个输出格式。
 
-在[配置输出格式](https://gohugo.io/configuration/output-formats/)一节了解更多关于创建和配置输出格式的内容。
+在[配置输出格式](/docs/hugo/configuration/17-output-formats/)一节了解更多关于创建和配置输出格式的内容。
 
 ## 每种页面类型的输出
 
@@ -119,11 +119,11 @@ outputs:
 
 注意，本例中我们只指定了 `home` 页面类型。除非你打算修改其他页面类型的默认输出格式，否则不需要为它们添加条目。
 
-上面数组中输出格式的顺序很重要。第一个元素将成为该页面类型的[主输出格式](https://gohugo.io/quick-reference/glossary/#primary-output-format)，在大多数情况下应该是如图所示的 `html`。
+上面数组中输出格式的顺序很重要。第一个元素将成为该页面类型的[主输出格式](/docs/hugo/quick-reference/05-glossary/#primary-output-format)，在大多数情况下应该是如图所示的 `html`。
 
-主输出格式决定 `Page` 对象上 [`Permalink`](https://gohugo.io/methods/page/permalink/) 和 [`RelPermalink`](https://gohugo.io/methods/page/relpermalink/) 方法的返回值。对于 [`permalinkable`](https://gohugo.io/configuration/output-formats/#permalinkable) 设为 `true` 的输出格式（如 `html` 和 `amp`），无论其在列表中的位置如何，这些方法都返回该格式自己的 URL。
+主输出格式决定 `Page` 对象上 [`Permalink`](/docs/hugo/methods/page/permalink/) 和 [`RelPermalink`](/docs/hugo/methods/page/relpermalink/) 方法的返回值。对于 [`permalinkable`](/docs/hugo/configuration/17-output-formats/#permalinkable) 设为 `true` 的输出格式（如 `html` 和 `amp`），无论其在列表中的位置如何，这些方法都返回该格式自己的 URL。
 
-详情参见[链接到输出格式](https://gohugo.io/configuration/output-formats/#link-to-output-formats)一节。
+详情参见[链接到输出格式](/docs/hugo/configuration/17-output-formats/#link-to-output-formats)一节。
 
 ## 每页的输出
 

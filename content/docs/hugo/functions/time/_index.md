@@ -8,7 +8,7 @@ weight: 20
 
 解析与格式化日期时间、指定时区、构造时长、取当前时间。
 
-本组共 6 个函数。官方同组函数另见 [Hugo 文档 functions/time](https://gohugo.io/functions/time/)。
+本组共 6 个函数。官方同组函数另见 [Hugo 文档 functions/time](/docs/hugo/functions/time/)。
 
 | 函数 |
 | --- |

@@ -19,7 +19,7 @@ weight: 2
 
 ## 用法
 
-`collections.Append` 函数把一个或多个元素或另一个切片的元素追加到给定切片末尾，返回新切片。给定切片 `SLICE` 始终是最后一个参数，因此函数可以用于[链式管道](https://gohugo.io/quick-reference/glossary/#chained-pipeline)。
+`collections.Append` 函数把一个或多个元素或另一个切片的元素追加到给定切片末尾，返回新切片。给定切片 `SLICE` 始终是最后一个参数，因此函数可以用于[链式管道](/docs/hugo/quick-reference/05-glossary/#chained-pipeline)。
 
 若 `SLICE` 之前唯一的参数是切片 `ELEMENTS`，函数会把 `ELEMENTS` 的每个元素追加到 `SLICE` 末尾。追加空切片时 `SLICE` 保持不变。在下列情况下，函数把整个切片作为单个元素追加：
 

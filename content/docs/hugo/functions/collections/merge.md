@@ -20,7 +20,7 @@ weight: 16
 
 `collections.Merge` 函数合并两个或更多给定映射，返回新映射。函数从左到右合并映射。若键已存在，函数更新其值；若键不存在，函数插入该键及其值。
 
-函数会在每一层合并嵌套映射，但不合并切片。后一个映射中的切片会替换前一个映射中的切片。要合并切片，请使用 [`collections.Append`](https://gohugo.io/functions/collections/append/) 函数。
+函数会在每一层合并嵌套映射，但不合并切片。后一个映射中的切片会替换前一个映射中的切片。要合并切片，请使用 [`collections.Append`](/docs/hugo/functions/collections/append/) 函数。
 
 函数匹配键时不区分大小写。
 

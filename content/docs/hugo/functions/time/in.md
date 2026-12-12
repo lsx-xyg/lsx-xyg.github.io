@@ -17,15 +17,15 @@ weight: 4
 
 ## 用法
 
-`time.In` 函数把给定的日期时间返回为指定 [IANA](https://gohugo.io/quick-reference/glossary/#iana) 时区中的表示。
+`time.In` 函数把给定的日期时间返回为指定 [IANA](/docs/hugo/quick-reference/05-glossary/#iana) 时区中的表示。
 
 ## 参数
 
 `TIMEZONE`
-:   （`string`）[时区](https://gohugo.io/quick-reference/glossary/#time-zone)。要表示 [UTC](https://gohugo.io/quick-reference/glossary/#utc)，传空字符串或 `UTC`；要表示系统本地时区，传 `Local`；也可以传任意合法的 IANA [时区名](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones#List)。
+:   （`string`）[时区](/docs/hugo/quick-reference/05-glossary/#time-zone)。要表示 [UTC](/docs/hugo/quick-reference/05-glossary/#utc)，传空字符串或 `UTC`；要表示系统本地时区，传 `Local`；也可以传任意合法的 IANA [时区名](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones#List)。
 
 `INPUT`
-:   （`time.Time`）日期时间值。如果手上是日期时间值的字符串表示，例如 front matter 中的[自定义日期参数](https://gohugo.io/content-management/front-matter/#parameters)，请先用 [`time.AsTime`](https://gohugo.io/functions/time/astime/) 函数转换。
+:   （`time.Time`）日期时间值。如果手上是日期时间值的字符串表示，例如 front matter 中的[自定义日期参数](/docs/hugo/content-management/03-front-matter/#parameters)，请先用 [`time.AsTime`](/docs/hugo/functions/time/astime/) 函数转换。
 
 ## 示例
 

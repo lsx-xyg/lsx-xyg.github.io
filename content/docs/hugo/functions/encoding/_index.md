@@ -8,7 +8,7 @@ weight: 22
 
 base64 与十六进制的编解码、对象转 JSON。
 
-本组共 5 个函数。官方同组函数另见 [Hugo 文档 functions/encoding](https://gohugo.io/functions/encoding/)。
+本组共 5 个函数。官方同组函数另见 [Hugo 文档 functions/encoding](/docs/hugo/functions/encoding/)。
 
 | 函数 |
 | --- |

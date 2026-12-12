@@ -19,7 +19,7 @@ weight: 2
 
 为简化模板，无论当前上下文中是否已有 `Site` 对象，都可以统一使用全局 `site` 函数。
 
-[局部模板](https://gohugo.io/quick-reference/glossary/#partial-template)只能拿到传给它的数据。有了全局 `site` 函数，你不必传入 `Page` 对象也能在局部模板中访问 `Site` 对象：
+[局部模板](/docs/hugo/quick-reference/05-glossary/#partial-template)只能拿到传给它的数据。有了全局 `site` 函数，你不必传入 `Page` 对象也能在局部模板中访问 `Site` 对象：
 
 layouts/page.html
 

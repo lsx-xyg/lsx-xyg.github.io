@@ -15,11 +15,11 @@ weight: 6
 
 ## 用法
 
-`path.Join` 函数把各路径元素拼接成一个路径，返回等价的最短路径名。函数在需要处为元素之间补上斜杠，然后按 [`path.Clean`](https://gohugo.io/functions/path/clean/) 函数所述清理结果。函数忽略空元素；若所有元素都为空，返回空字符串。
+`path.Join` 函数把各路径元素拼接成一个路径，返回等价的最短路径名。函数在需要处为元素之间补上斜杠，然后按 [`path.Clean`](/docs/hugo/functions/path/clean/) 函数所述清理结果。函数忽略空元素；若所有元素都为空，返回空字符串。
 
 在 Windows 上，函数先把参数中的每个反斜杠（`\`）替换为正斜杠（`/`）。
 
-与 [`urls.JoinPath`](https://gohugo.io/functions/urls/joinpath/) 函数不同，`path.Join` 会去掉开头连续出现的斜杠。
+与 [`urls.JoinPath`](/docs/hugo/functions/urls/joinpath/) 函数不同，`path.Join` 会去掉开头连续出现的斜杠。
 
 ## 参数
 

@@ -78,4 +78,4 @@ my-project/
 {{ end }}
 ```
 
-把此方法与 [`resources.GetRemote`](https://gohugo.io/functions/resources/getremote/) 结合使用，可通过查询 Git 提供方的 API 获取姓名和头像。
+把此方法与 [`resources.GetRemote`](/docs/hugo/functions/resources/getremote/) 结合使用，可通过查询 Git 提供方的 API 获取姓名和头像。

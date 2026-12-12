@@ -77,4 +77,4 @@ menus:
 </ul>
 ```
 
-在上面的示例中，我们需要把 `.KeyName` 返回的值传给 [`strings.ToLower`](https://gohugo.io/functions/strings/tolower/) 函数，因为翻译表中的键是小写的。
+在上面的示例中，我们需要把 `.KeyName` 返回的值传给 [`strings.ToLower`](/docs/hugo/functions/strings/tolower/) 函数，因为翻译表中的键是小写的。

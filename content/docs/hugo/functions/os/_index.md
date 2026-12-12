@@ -8,7 +8,7 @@ weight: 27
 
 读取文件、列目录、取文件信息、判断存在性、读环境变量。
 
-本组共 5 个函数。官方同组函数另见 [Hugo 文档 functions/os](https://gohugo.io/functions/os/)。
+本组共 5 个函数。官方同组函数另见 [Hugo 文档 functions/os](/docs/hugo/functions/os/)。
 
 | 函数 |
 | --- |

@@ -15,7 +15,7 @@ weight: 17
 
 ## 用法
 
-`hugo.Version` 函数返回 Hugo 二进制的当前版本。把返回值交给 [`compare.Ge`](https://gohugo.io/functions/compare/ge/)、[`compare.Lt`](https://gohugo.io/functions/compare/lt/) 等比较函数，即可按语义版本的优先级而不是字符串顺序比较版本。
+`hugo.Version` 函数返回 Hugo 二进制的当前版本。把返回值交给 [`compare.Ge`](/docs/hugo/functions/compare/ge/)、[`compare.Lt`](/docs/hugo/functions/compare/lt/) 等比较函数，即可按语义版本的优先级而不是字符串顺序比较版本。
 
 ## 示例
 

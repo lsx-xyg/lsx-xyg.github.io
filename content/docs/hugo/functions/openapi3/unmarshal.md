@@ -17,7 +17,7 @@ weight: 1
 
 `openapi3.Unmarshal` 函数把给定的 `RESOURCE` 反序列化为 [OpenAPI Description](https://swagger.io/specification/#openapi-description)。该资源必须包含一份 [OpenAPI Document](https://swagger.io/specification/#openapi-document)，通常是 JSON 或 YAML 格式。
 
-函数会解析所有外部引用（本地与远程），并把其内容并入返回值。对于全局资源，以斜杠（`/`）开头的本地引用路径相对于 `assets` 目录解析，其他本地引用路径相对于该全局资源所在目录解析；对于页面资源或远程资源，所有本地引用路径都相对于 `assets` 目录解析。解析远程引用时，函数会调用 [`resources.GetRemote`](https://gohugo.io/functions/resources/getremote/) 函数，并传入你提供的 [`getremote`](https://gohugo.io/functions/openapi3/unmarshal/#getremote) 选项（如果有）。
+函数会解析所有外部引用（本地与远程），并把其内容并入返回值。对于全局资源，以斜杠（`/`）开头的本地引用路径相对于 `assets` 目录解析，其他本地引用路径相对于该全局资源所在目录解析；对于页面资源或远程资源，所有本地引用路径都相对于 `assets` 目录解析。解析远程引用时，函数会调用 [`resources.GetRemote`](/docs/hugo/functions/resources/getremote/) 函数，并传入你提供的 [`getremote`](/docs/hugo/functions/openapi3/unmarshal/#getremote) 选项（如果有）。
 
 函数用 [`getkin/kin-openapi`](https://pkg.go.dev/github.com/getkin/kin-openapi/openapi3) 包构造返回值。返回值中很多字段是结构体或指针而非映射，因此必须用访问器或其他方法来索引、遍历。例如 `Paths` 字段是指针，要遍历 API 路径需使用它的 `Map` 方法。
 

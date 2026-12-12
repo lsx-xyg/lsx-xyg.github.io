@@ -44,4 +44,4 @@ hugo import jekyll [flags] [args]
 
 ### 另请参见
 
-- [hugo import](https://gohugo.io/commands/hugo_import/) - 从其他系统导入项目
+- [hugo import](/docs/hugo/commands/hugo_import/) - 从其他系统导入项目

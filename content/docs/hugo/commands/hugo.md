@@ -69,16 +69,16 @@ hugo [flags]
 
 ### 另请参见
 
-- [hugo build](https://gohugo.io/commands/hugo_build/) - 构建你的项目
-- [hugo completion](https://gohugo.io/commands/hugo_completion/) - 为指定 shell 生成自动补全脚本
-- [hugo config](https://gohugo.io/commands/hugo_config/) - 显示项目配置
-- [hugo convert](https://gohugo.io/commands/hugo_convert/) - 把 front matter 转换为另一种格式
-- [hugo deploy](https://gohugo.io/commands/hugo_deploy/) - 把你的项目部署到云服务商
-- [hugo env](https://gohugo.io/commands/hugo_env/) - 显示版本和环境信息
-- [hugo gen](https://gohugo.io/commands/hugo_gen/) - 生成文档与语法高亮样式
-- [hugo import](https://gohugo.io/commands/hugo_import/) - 从其他系统导入项目
-- [hugo list](https://gohugo.io/commands/hugo_list/) - 列出内容
-- [hugo mod](https://gohugo.io/commands/hugo_mod/) - 管理模块
-- [hugo new](https://gohugo.io/commands/hugo_new/) - 创建新内容
-- [hugo server](https://gohugo.io/commands/hugo_server/) - 启动内置 Web 服务器
-- [hugo version](https://gohugo.io/commands/hugo_version/) - 显示版本
+- [hugo build](/docs/hugo/commands/hugo_build/) - 构建你的项目
+- [hugo completion](/docs/hugo/commands/hugo_completion/) - 为指定 shell 生成自动补全脚本
+- [hugo config](/docs/hugo/commands/hugo_config/) - 显示项目配置
+- [hugo convert](/docs/hugo/commands/hugo_convert/) - 把 front matter 转换为另一种格式
+- [hugo deploy](/docs/hugo/commands/hugo_deploy/) - 把你的项目部署到云服务商
+- [hugo env](/docs/hugo/commands/hugo_env/) - 显示版本和环境信息
+- [hugo gen](/docs/hugo/commands/hugo_gen/) - 生成文档与语法高亮样式
+- [hugo import](/docs/hugo/commands/hugo_import/) - 从其他系统导入项目
+- [hugo list](/docs/hugo/commands/hugo_list/) - 列出内容
+- [hugo mod](/docs/hugo/commands/hugo_mod/) - 管理模块
+- [hugo new](/docs/hugo/commands/hugo_new/) - 创建新内容
+- [hugo server](/docs/hugo/commands/hugo_server/) - 启动内置 Web 服务器
+- [hugo version](/docs/hugo/commands/hugo_version/) - 显示版本

@@ -14,7 +14,7 @@ title: "ReadingTime"
 
 Hugo 通过以下方式计算预计阅读时间：把 `.WordCount` 转为浮点数，除以阅读速度后向上取整到最接近的整数。
 
-对于 [CJK](https://gohugo.io/quick-reference/glossary/#cjk) 语言的内容，请在项目配置中把 [`hasCJKLanguage`](https://gohugo.io/configuration/all/#hascjklanguage) 设为 `true`。启用后，Hugo 会对包含 CJK 字符的页面应用 CJK 词数规则和每分钟 500 词的阅读速度。要在特定页面上覆盖此行为，请在其 front matter 中设置 [`isCJKLanguage`](https://gohugo.io/content-management/front-matter/#iscjklanguage) 字段。
+对于 [CJK](/docs/hugo/quick-reference/05-glossary/#cjk) 语言的内容，请在项目配置中把 [`hasCJKLanguage`](/docs/hugo/configuration/02-all/#hascjklanguage) 设为 `true`。启用后，Hugo 会对包含 CJK 字符的页面应用 CJK 词数规则和每分钟 500 词的阅读速度。要在特定页面上覆盖此行为，请在其 front matter 中设置 [`isCJKLanguage`](/docs/hugo/content-management/03-front-matter/#iscjklanguage) 字段。
 
 ```
 {{ printf "Estimated reading time: %d minutes" .ReadingTime }}
@@ -100,4 +100,4 @@ languages:
 
 我们把 `.WordCount` 转换为浮点数，这样除以阅读速度时得到浮点数，然后向上取整到最接近的整数。
 
-要在命名作用域中渲染内容，请在 `Page` 对象上调用 [`Markup.Render.ReadingTime`](https://gohugo.io/methods/page/markup/#readingtime)。
+要在命名作用域中渲染内容，请在 `Page` 对象上调用 [`Markup.Render.ReadingTime`](/docs/hugo/methods/page/markup/#readingtime)。

@@ -21,7 +21,7 @@ weight: 13
 
 在此前的版本中，`return` 语句只支持在局部模板内使用，每个模板限一条，且无论位于哪个逻辑块中都会被执行。现在 `return` 遵循正常的流程控制：可以在任何模板、任何位置使用任意多次，Hugo 只在执行到它时才执行。
 
-在*局部*模板中，`return` 语句可以返回任意数据类型的值，例如 [`bool`](https://gohugo.io/quick-reference/glossary/#bool)、[`float`](https://gohugo.io/quick-reference/glossary/#float)、[`int`](https://gohugo.io/quick-reference/glossary/#int)、[`map`](https://gohugo.io/quick-reference/glossary/#map)、[`resource`](https://gohugo.io/quick-reference/glossary/#resource)、[`slice`](https://gohugo.io/quick-reference/glossary/#slice) 或 [`string`](https://gohugo.io/quick-reference/glossary/#string)。返回值时，Hugo 会丢弃 `return` 语句之前渲染的所有输出。在其他类型的模板中使用带值的 `return` 语句会导致构建失败。
+在*局部*模板中，`return` 语句可以返回任意数据类型的值，例如 [`bool`](/docs/hugo/quick-reference/05-glossary/#bool)、[`float`](/docs/hugo/quick-reference/05-glossary/#float)、[`int`](/docs/hugo/quick-reference/05-glossary/#int)、[`map`](/docs/hugo/quick-reference/05-glossary/#map)、[`resource`](/docs/hugo/quick-reference/05-glossary/#resource)、[`slice`](/docs/hugo/quick-reference/05-glossary/#slice) 或 [`string`](/docs/hugo/quick-reference/05-glossary/#string)。返回值时，Hugo 会丢弃 `return` 语句之前渲染的所有输出。在其他类型的模板中使用带值的 `return` 语句会导致构建失败。
 
 使用不带值的 `return` 语句，可在任意类型的模板中停止当前模板的执行，例如页面是草稿或某项校验未通过时。
 

@@ -11,7 +11,7 @@ weight: 20
 
 内容适配器是在构建站点时动态创建页面的模板。例如，使用内容适配器从远程数据源（如 JSON、TOML、YAML 或 XML）创建页面。
 
-与位于 `layouts` 目录的模板不同，内容适配器位于 `content` 目录中，每种语言每个目录最多一个。当内容适配器创建页面时，页面的[逻辑路径](https://gohugo.io/quick-reference/glossary/#logical-path)将相对于该内容适配器。
+与位于 `layouts` 目录的模板不同，内容适配器位于 `content` 目录中，每种语言每个目录最多一个。当内容适配器创建页面时，页面的[逻辑路径](/docs/hugo/quick-reference/05-glossary/#logical-path)将相对于该内容适配器。
 
 ```
 content/
@@ -27,7 +27,7 @@ content/
     └── _index.md
 ```
 
-每个内容适配器命名为 `_content.gotmpl`，使用与 `layouts` 目录中模板相同的[语法](https://gohugo.io/templates/introduction/)。你可以在内容适配器中使用任何[模板函数](https://gohugo.io/functions/)，以及下面描述的方法。
+每个内容适配器命名为 `_content.gotmpl`，使用与 `layouts` 目录中模板相同的[语法](/docs/hugo/templates/01-introduction/)。你可以在内容适配器中使用任何[模板函数](/docs/hugo/functions/)，以及下面描述的方法。
 
 ## 方法
 
@@ -93,7 +93,7 @@ content/
     当 Hugo 执行内容适配器时，`Site` 对象尚未完全初始化。依赖已构建页面的方法（如 `Site.Pages`）在此阶段不可用，会返回错误。
 
 `Store`
-:   （`maps.Scratch`）返回一个持久化的数据结构，用于存储和操作带键的值。其主要用途是在设置了 [EnableAllLanguages](https://gohugo.io/content-management/content-adapters/#enablealllanguages) 时，在各次执行之间传递值。参见[示例](https://gohugo.io/methods/page/store/)。
+:   （`maps.Scratch`）返回一个持久化的数据结构，用于存储和操作带键的值。其主要用途是在设置了 [EnableAllLanguages](/docs/hugo/content-management/20-content-adapters/#enablealllanguages) 时，在各次执行之间传递值。参见[示例](/docs/hugo/methods/page/store/)。
 
     content/books/\_content.gotmpl
 
@@ -103,7 +103,7 @@ content/
 ```
 
 `EnableAllLanguages`
-:   默认情况下，Hugo 只对[站点矩阵](https://gohugo.io/quick-reference/glossary/#sites-matrix)中第一个匹配的站点执行一次内容适配器。使用此方法把执行扩展到所有语言，同时保持当前角色和版本。
+:   默认情况下，Hugo 只对[站点矩阵](/docs/hugo/quick-reference/05-glossary/#sites-matrix)中第一个匹配的站点执行一次内容适配器。使用此方法把执行扩展到所有语言，同时保持当前角色和版本。
 
     要更精细地控制，可在 front matter 或内容挂载中定义 `sites.matrix`。
 
@@ -125,13 +125,13 @@ content/
 ```
 
 `EnableAllDimensions`
-:   默认情况下，Hugo 只对[站点矩阵](https://gohugo.io/quick-reference/glossary/#sites-matrix)中第一个匹配的站点执行一次内容适配器。使用此方法把执行扩展到语言、版本和角色的每一种可能组合。
+:   默认情况下，Hugo 只对[站点矩阵](/docs/hugo/quick-reference/05-glossary/#sites-matrix)中第一个匹配的站点执行一次内容适配器。使用此方法把执行扩展到语言、版本和角色的每一种可能组合。
 
     要更精细地控制，可在 front matter 或内容挂载中定义 `sites.matrix`。
 
 ## Page 映射
 
-你可以在传给 [`AddPage`](https://gohugo.io/content-management/content-adapters/#addpage) 方法的映射中设置任意 [front matter 字段](https://gohugo.io/content-management/front-matter/#fields)，但有以下例外：
+你可以在传给 [`AddPage`](/docs/hugo/content-management/20-content-adapters/#addpage) 方法的映射中设置任意 [front matter 字段](/docs/hugo/content-management/03-front-matter/#fields)，但有以下例外：
 
 - 不设置 `markup` 字段，而是按下述指定 `content.mediaType`。
 - 不在顶层设置分类法键（如 `tags` 和 `categories`），而是把它们放在 `params` 映射内。
@@ -140,14 +140,14 @@ content/
 
 | 键 | 描述 | 必需 |
 | --- | --- | --- |
-| `content.mediaType` | 内容的[媒体类型](https://en.wikipedia.org/wiki/Media_type)。默认为 `text/markdown`。参见[内容格式](https://gohugo.io/content-management/formats/#classification)的示例。 |  |
+| `content.mediaType` | 内容的[媒体类型](https://en.wikipedia.org/wiki/Media_type)。默认为 `text/markdown`。参见[内容格式](/docs/hugo/content-management/02-formats/#classification)的示例。 |  |
 | `content.value` | 字符串形式的内容值。 |  |
 | `dates.date` | 以 `time.Time` 值表示的页面创建日期。 |  |
 | `dates.expiryDate` | 以 `time.Time` 值表示的页面过期日期。 |  |
 | `dates.lastmod` | 以 `time.Time` 值表示的页面最后修改日期。 |  |
 | `dates.publishDate` | 以 `time.Time` 值表示的页面发布日期。 |  |
 | `params` | 页面参数的映射。 |  |
-| `path` | 页面相对于内容适配器的[逻辑路径](https://gohugo.io/quick-reference/glossary/#logical-path)。不要包含开头斜杠或文件扩展名。 | ✔️ |
+| `path` | 页面相对于内容适配器的[逻辑路径](/docs/hugo/quick-reference/05-glossary/#logical-path)。不要包含开头斜杠或文件扩展名。 | ✔️ |
 | `title` | 页面标题。 |  |
 
 虽然 `path` 是唯一必需的字段，但我们建议同时设置 `title`。
@@ -156,7 +156,7 @@ content/
 
 ## Resource 映射
 
-用下面的字段构造传给 [`AddResource`](https://gohugo.io/content-management/content-adapters/#addresource) 方法的映射。
+用下面的字段构造传给 [`AddResource`](/docs/hugo/content-management/20-content-adapters/#addresource) 方法的映射。
 
 | 键 | 描述 | 必需 |
 | --- | --- | --- |
@@ -164,10 +164,10 @@ content/
 | `content.value` | 字符串或资源形式的内容值。 | ✔️ |
 | `name` | 资源名称。 |  |
 | `params` | 资源参数的映射。 |  |
-| `path` | 资源相对于内容适配器的[逻辑路径](https://gohugo.io/quick-reference/glossary/#logical-path)。不要包含开头斜杠。 | ✔️ |
+| `path` | 资源相对于内容适配器的[逻辑路径](/docs/hugo/quick-reference/05-glossary/#logical-path)。不要包含开头斜杠。 | ✔️ |
 | `title` | 资源标题。 |  |
 
-当 `content.value` 是字符串时，Hugo 会生成一个相对于页面的[发布路径](https://gohugo.io/quick-reference/glossary/#publication-path)的新资源。但是，如果 `content.value` 已经是资源，Hugo 会直接使用它的值，并相对于站点根目录发布它。后一种方法更高效。
+当 `content.value` 是字符串时，Hugo 会生成一个相对于页面的[发布路径](/docs/hugo/quick-reference/05-glossary/#publication-path)的新资源。但是，如果 `content.value` 已经是资源，Hugo 会直接使用它的值，并相对于站点根目录发布它。后一种方法更高效。
 
 设置 `path` 时，Hugo 会把给定字符串转换为逻辑路径。例如，把 `path` 设为 `A B C/cover.jpg` 会产生逻辑路径 `/section/a-b-c/cover.jpg`。
 
@@ -287,7 +287,7 @@ content/
 
 对于多语言项目，你可以：
 
-1. 使用上面所述的 [`EnableAllLanguages`](https://gohugo.io/content-management/content-adapters/#enablealllanguages) 方法，为所有语言创建一个内容适配器。
+1. 使用上面所述的 [`EnableAllLanguages`](/docs/hugo/content-management/20-content-adapters/#enablealllanguages) 方法，为所有语言创建一个内容适配器。
 2. 为每种语言创建独立的内容适配器。参见下面的示例。
 
 ### 按文件名翻译

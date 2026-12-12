@@ -17,7 +17,7 @@ weight: 2
 
 `js.Batch` 函数返回一个批处理器，它可以从任意数量的模板中收集 JavaScript 资源，然后用 [`evanw/esbuild`](https://github.com/evanw/esbuild) 包为每个分组构建一个包。Hugo 会把分组之间共享的代码抽到称为 chunk 的独立文件中，让浏览器只需下载一次共享代码。在任何模板中用相同的 `ID` 调用该函数，得到的都是同一个批处理器。
 
-当多个模板（例如不同页面上的短代码模板）各自添加脚本、而这些脚本又共享依赖时，就该用它。只打包一个入口时，请改用 [`js.Build`](https://gohugo.io/functions/js/build/) 函数。
+当多个模板（例如不同页面上的短代码模板）各自添加脚本、而这些脚本又共享依赖时，就该用它。只打包一个入口时，请改用 [`js.Build`](/docs/hugo/functions/js/build/) 函数。
 
 ### 结构
 
@@ -32,17 +32,17 @@ Instance
 Runner
 :   一个 JavaScript 资源，接收分组中的每个脚本和实例并运行它们。例如，runner 可以把每个实例渲染到页面上的某个元素中。
 
-Hugo 会把每个分组的包发布到 `public` 目录下的 `ID/GROUP_ID.js`。如果脚本导入了 CSS 文件，Hugo 还会发布 `ID/GROUP_ID.css`。chunk、runner 等其他文件也发布在同一目录。每个分组需要加载哪些文件，由 [`Groups`](https://gohugo.io/functions/js/batch/#groups) 方法返回。
+Hugo 会把每个分组的包发布到 `public` 目录下的 `ID/GROUP_ID.js`。如果脚本导入了 CSS 文件，Hugo 还会发布 `ID/GROUP_ID.css`。chunk、runner 等其他文件也发布在同一目录。每个分组需要加载哪些文件，由 [`Groups`](/docs/hugo/functions/js/batch/#groups) 方法返回。
 
 ### 方法
 
 `Batcher` 对象上有下列方法：
 
 `Build`
-:   （`js.BatchPackage`）返回构建完成的批次。见[渲染包](https://gohugo.io/functions/js/batch/#rendering-the-bundles)。
+:   （`js.BatchPackage`）返回构建完成的批次。见[渲染包](/docs/hugo/functions/js/batch/#rendering-the-bundles)。
 
 `Config`
-:   （`js.OptionsSetter`）返回用于设置[配置选项](https://gohugo.io/functions/js/batch/#config-options)的选项设置器。
+:   （`js.OptionsSetter`）返回用于设置[配置选项](/docs/hugo/functions/js/batch/#config-options)的选项设置器。
 
 `Group`
 :   （`js.BatcherGroup`）返回指定 ID 的分组，必要时创建它。ID 中不能含斜杠。
@@ -50,13 +50,13 @@ Hugo 会把每个分组的包发布到 `public` 目录下的 `ID/GROUP_ID.js`。
 `BatcherGroup` 对象上有下列方法。每个 ID 都不能含斜杠：
 
 `Instance`
-:   （`js.OptionsSetter`）给定脚本 ID 和实例 ID，返回用于设置[实例选项](https://gohugo.io/functions/js/batch/#instance-options)的选项设置器。
+:   （`js.OptionsSetter`）给定脚本 ID 和实例 ID，返回用于设置[实例选项](/docs/hugo/functions/js/batch/#instance-options)的选项设置器。
 
 `Runner`
-:   （`js.OptionsSetter`）返回用于设置指定 ID 的 runner 的[脚本与 runner 选项](https://gohugo.io/functions/js/batch/#script-and-runner-options)的选项设置器。
+:   （`js.OptionsSetter`）返回用于设置指定 ID 的 runner 的[脚本与 runner 选项](/docs/hugo/functions/js/batch/#script-and-runner-options)的选项设置器。
 
 `Script`
-:   （`js.OptionsSetter`）返回用于设置指定 ID 的脚本的[脚本与 runner 选项](https://gohugo.io/functions/js/batch/#script-and-runner-options)的选项设置器。
+:   （`js.OptionsSetter`）返回用于设置指定 ID 的脚本的[脚本与 runner 选项](/docs/hugo/functions/js/batch/#script-and-runner-options)的选项设置器。
 
 `BatchPackage` 对象上有下列方法：
 
@@ -67,7 +67,7 @@ Hugo 会把每个分组的包发布到 `public` 目录下的 `ID/GROUP_ID.js`。
 
 把选项映射传给选项设置器的 `SetOptions` 方法。该方法返回空字符串，因此不会输出任何内容。
 
-对每个组件，Hugo 只在一次构建的首次调用时返回选项设置器，之后的调用返回 nil。请用 [`with`](https://gohugo.io/functions/go-template/with/) 语句包裹每次调用，这样最先设置选项的模板生效，其余的会被跳过：
+对每个组件，Hugo 只在一次构建的首次调用时返回选项设置器，之后的调用返回 nil。请用 [`with`](/docs/hugo/functions/go-template/with/) 语句包裹每次调用，这样最先设置选项的模板生效，其余的会被跳过：
 
 ```
 {{ with .Script "greeting" }}
@@ -77,7 +77,7 @@ Hugo 会把每个分组的包发布到 `public` 目录下的 `ID/GROUP_ID.js`。
 
 ### Runner
 
-runner 脚本导出一个函数，该函数只接收一个参数，即分组对象。导出的名称必须与 runner 的 [`export`](https://gohugo.io/functions/js/batch/#export) 选项一致，该选项默认为 `default`。分组对象的结构如下，其中 `binding` 是指向脚本导出的实时绑定：
+runner 脚本导出一个函数，该函数只接收一个参数，即分组对象。导出的名称必须与 runner 的 [`export`](/docs/hugo/functions/js/batch/#export) 选项一致，该选项默认为 `default`。分组对象的结构如下，其中 `binding` 是指向脚本导出的实时绑定：
 
 ```
 {
@@ -99,7 +99,7 @@ runner 脚本导出一个函数，该函数只接收一个参数，即分组对�
 
 ### 渲染包
 
-由于 Hugo 并发渲染模板，`Build` 方法运行时可能还有其他模板在添加脚本。请把 `Build` 方法放在 [`templates.Defer`](https://gohugo.io/functions/templates/defer/) 代码块中调用，该代码块会在 Hugo 渲染完所有页面后执行。如果整个批次都由同一个模板创建，就不需要 `templates.Defer`。
+由于 Hugo 并发渲染模板，`Build` 方法运行时可能还有其他模板在添加脚本。请把 `Build` 方法放在 [`templates.Defer`](/docs/hugo/functions/templates/defer/) 代码块中调用，该代码块会在 Hugo 渲染完所有页面后执行。如果整个批次都由同一个模板创建，就不需要 `templates.Defer`。
 
 ### 代码分割的限制
 
@@ -110,7 +110,7 @@ esbuild 的[代码分割](https://esbuild.github.io/api/#splitting)功能有两�
 
 ### 文件系统访问
 
-该函数从 `assets` 目录之外可导入的文件，受限于 [`security.node.permissions.allowRead`](https://gohugo.io/configuration/security/#nodepermissionsallowread) 中的路径。默认是项目目录（含其 `node_modules` 目录）。要从其他位置导入文件，例如 monorepo 中上级目录的 `node_modules`，请把这些路径加入列表。
+该函数从 `assets` 目录之外可导入的文件，受限于 [`security.node.permissions.allowRead`](/docs/hugo/configuration/27-security/#nodepermissionsallowread) 中的路径。默认是项目目录（含其 `node_modules` 目录）。要从其他位置导入文件，例如 monorepo 中上级目录的 `node_modules`，请把这些路径加入列表。
 
 ## 参数
 
@@ -123,7 +123,7 @@ esbuild 的[代码分割](https://esbuild.github.io/api/#splitting)功能有两�
 
 ### 配置选项
 
-把下列选项传给 `Config` 方法返回的选项设置器。它们与 [`js.Build`](https://gohugo.io/functions/js/build/) 的选项相同，只有以下几点差异：
+把下列选项传给 `Config` 方法返回的选项设置器。它们与 [`js.Build`](/docs/hugo/functions/js/build/) 的选项相同，只有以下几点差异：
 
 - 每个包的目标路径由 Hugo 设定，因此 `targetPath` 选项不适用。
 - `format` 选项必须为 `esm`，这也是默认值。
@@ -284,7 +284,7 @@ import * as ReactDOM from 'react-dom/client';
 :   （`string`）传给 runner 的导出。设为 `*` 时传递[整个命名空间](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import#namespace_import)。脚本默认 `*`，runner 默认 `default`。
 
 `importContext`
-:   （`resource.ResourceGetter` 或 `slice`）解析 `import` 语句时优先搜索的[资源获取器](https://gohugo.io/quick-reference/glossary/#resource-getter)，或其切片。例如传入当前页面，以便从[页面包](https://gohugo.io/content-management/organization/#page-bundles)中解析导入。
+:   （`resource.ResourceGetter` 或 `slice`）解析 `import` 语句时优先搜索的[资源获取器](/docs/hugo/quick-reference/05-glossary/#resource-getter)，或其切片。例如传入当前页面，以便从[页面包](/docs/hugo/content-management/04-organization/#page-bundles)中解析导入。
 
 `params`
 :   （`map`）以 JSON 形式传给脚本的参数，从 `@params` 命名空间导入。

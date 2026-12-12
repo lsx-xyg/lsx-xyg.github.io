@@ -9,7 +9,7 @@ weight: 6
 
 [v0.144.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.144.0)
 
-Hugo 支持六种[内容格式](https://gohugo.io/quick-reference/glossary/#content-format)：
+Hugo 支持六种[内容格式](/docs/hugo/quick-reference/05-glossary/#content-format)：
 
 | 内容格式 | 媒体类型 | 标识符 | 文件扩展名 |
 | --- | --- | --- | --- |
@@ -20,9 +20,9 @@ Hugo 支持六种[内容格式](https://gohugo.io/quick-reference/glossary/#cont
 | Pandoc | `text/pandoc` | `pandoc` | `pandoc`、`pdc` |
 | reStructuredText | `text/rst` | `rst` | `rst` |
 
-这些既可用作页面内容，也可用作[页面资源](https://gohugo.io/quick-reference/glossary/#page-resource)。用作页面资源时，其[资源类型](https://gohugo.io/quick-reference/glossary/#resource-type)为 `page`。
+这些既可用作页面内容，也可用作[页面资源](/docs/hugo/quick-reference/05-glossary/#page-resource)。用作页面资源时，其[资源类型](/docs/hugo/quick-reference/05-glossary/#resource-type)为 `page`。
 
-考虑下面这个[页面包](https://gohugo.io/quick-reference/glossary/#page-bundle)的例子：
+考虑下面这个[页面包](/docs/hugo/quick-reference/05-glossary/#page-bundle)的例子：
 
 ```
 content/

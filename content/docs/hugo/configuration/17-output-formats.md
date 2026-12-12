@@ -707,7 +707,7 @@ outputFormats:
 :   （`string`）已发布文件的基本名。默认为 `index`。
 
 `isHTML`
-:   （`bool`）是否把该输出格式归类为 HTML。该值决定 Hugo 何时注入 LiveReload 脚本，并与 [`permalinkable`](#permalinkable) 一起决定 Hugo 是否生成[别名重定向](https://gohugo.io/content-management/urls/#aliases)。默认为 `false`。
+:   （`bool`）是否把该输出格式归类为 HTML。该值决定 Hugo 何时注入 LiveReload 脚本，并与 [`permalinkable`](#permalinkable) 一起决定 Hugo 是否生成[别名重定向](/docs/hugo/content-management/13-urls/#aliases)。默认为 `false`。
 
 `isPlainText`
 :   （`bool`）是否把该输出格式的模板输出当作纯文本而不是 HTML 处理。对于 HTML 转义会破坏输出的格式（例如 JSON 或 CSV），应设为 `true`。默认为 `false`。下表显示了该设置如何影响模板。
@@ -718,34 +718,34 @@ outputFormats:
 | `partials.Include` 和 `partials.IncludeCached` 的返回类型 | `template.HTML` | `string` |
 | 用于解析模板的 Go 包 | [`html/template`](https://pkg.go.dev/html/template) | [`text/template`](https://pkg.go.dev/text/template) |
 
-要从可信来源输出值而不转义，请把它声明为 safe。详见 [safe 类型](https://gohugo.io/quick-reference/data-types/#safe-types)。
+要从可信来源输出值而不转义，请把它声明为 safe。详见 [safe 类型](/docs/hugo/quick-reference/01-data-types/#safe-types)。
 
 `mediaType`
-:   （`string`）已发布文件的[媒体类型](https://gohugo.io/quick-reference/glossary/#media-type)。必须与某个[已配置的媒体类型](https://gohugo.io/configuration/media-types/)匹配。
+:   （`string`）已发布文件的[媒体类型](/docs/hugo/quick-reference/05-glossary/#media-type)。必须与某个[已配置的媒体类型](/docs/hugo/configuration/13-media-types/)匹配。
 
 `notAlternative`
 :   （`bool`）是否从 `Page` 对象上 `AlternativeOutputFormats` 方法返回的值中排除此输出格式。默认为 `false`。
 
 `noUgly`
-:   （`bool`）当项目配置中启用了 [`uglyURLs`](https://gohugo.io/configuration/ugly-urls/) 时，是否为此输出格式禁用丑陋 URL。默认为 `false`。
+:   （`bool`）当项目配置中启用了 [`uglyURLs`](/docs/hugo/configuration/33-ugly-urls/) 时，是否为此输出格式禁用丑陋 URL。默认为 `false`。
 
 `path`
-:   （`string`）此输出格式的[发布路径](https://gohugo.io/quick-reference/glossary/#publication-path)和 URL 路径的第一段。例如，如果把 `path` 设为 `feeds`，Hugo 会把 URL 路径为 `/posts/post-1/` 的页面在此输出格式下发布到 `feeds/posts/post-1/index.html`。如果省略，Hugo 会使用与该页面其它输出格式相同的发布路径。
+:   （`string`）此输出格式的[发布路径](/docs/hugo/quick-reference/05-glossary/#publication-path)和 URL 路径的第一段。例如，如果把 `path` 设为 `feeds`，Hugo 会把 URL 路径为 `/posts/post-1/` 的页面在此输出格式下发布到 `feeds/posts/post-1/index.html`。如果省略，Hugo 会使用与该页面其它输出格式相同的发布路径。
 
 `permalinkable`
-:   （`bool`）在调用 `Page` 对象上的 `Permalink` 和 `RelPermalink` 方法时，是否返回渲染此输出格式的结果而不是主输出格式。与 [`isHTML`](#ishtml) 一起，必须为 `true` 才能创建[别名重定向](https://gohugo.io/content-management/urls/#aliases)。默认为 `false`，但 `html`、`amp` 和 `404` 输出格式默认为 `true`。
+:   （`bool`）在调用 `Page` 对象上的 `Permalink` 和 `RelPermalink` 方法时，是否返回渲染此输出格式的结果而不是主输出格式。与 [`isHTML`](#ishtml) 一起，必须为 `true` 才能创建[别名重定向](/docs/hugo/content-management/13-urls/#aliases)。默认为 `false`，但 `html`、`amp` 和 `404` 输出格式默认为 `true`。
 
 `protocol`
 :   （`string`）此输出格式 URL 的协议（scheme）。例如 `https://` 或 `webcal://`。默认为项目配置中 `baseURL` 参数的 scheme，通常是 `https://`。
 
 `rel`
-:   （`string`）此输出格式与当前页面的关系。Hugo 用该属性来确定当前页面的[规范输出格式](https://gohugo.io/quick-reference/glossary/#canonical-output-format)。对于预定义的 `html` 输出格式，默认值为 `canonical`。对于所有其它预定义输出格式，默认值为 `alternate`。
+:   （`string`）此输出格式与当前页面的关系。Hugo 用该属性来确定当前页面的[规范输出格式](/docs/hugo/quick-reference/05-glossary/#canonical-output-format)。对于预定义的 `html` 输出格式，默认值为 `canonical`。对于所有其它预定义输出格式，默认值为 `alternate`。
 
 `root`
 :   （`bool`）是否把文件发布到 `public` 目录的根目录。默认为 `false`。
 
 `ugly`
-:   （`bool`）当项目配置中 [`uglyURLs`](https://gohugo.io/configuration/ugly-urls/) 为 `false` 时，是否为此输出格式启用丑陋 URL。默认为 `false`。
+:   （`bool`）当项目配置中 [`uglyURLs`](/docs/hugo/configuration/33-ugly-urls/) 为 `false` 时，是否为此输出格式启用丑陋 URL。默认为 `false`。
 
 `weight`
 :   （`int`）当设为非零值时，Hugo 会把 `weight` 作为排序输出格式的第一判据，否则回退到输出格式的名称。较轻的项浮到顶部，较重的项沉到底部。Hugo 按排序顺序依次渲染输出格式。默认为 `0`，但 `html` 输出格式的默认权重为 `10`。
@@ -798,7 +798,7 @@ outputFormats:
 你可以按需创建新的输出格式。例如，按以下步骤为 Atom feed 创建一个输出格式。
 
 Step 1
-:   每个输出格式都需要一个媒体类型。Atom feed 使用 `application/atom+xml`，它不在[默认媒体类型](https://gohugo.io/configuration/media-types/)之中，因此请先创建它。
+:   每个输出格式都需要一个媒体类型。Atom feed 使用 `application/atom+xml`，它不在[默认媒体类型](/docs/hugo/configuration/13-media-types/)之中，因此请先创建它。
 
     hugo.
 
@@ -833,7 +833,7 @@ mediaTypes:
 }
 ```
 
-    更多信息参见[配置媒体类型](https://gohugo.io/configuration/media-types/)。
+    更多信息参见[配置媒体类型](/docs/hugo/configuration/13-media-types/)。
 
 Step 2
 :   创建新的输出格式：
@@ -874,7 +874,7 @@ outputFormats:
     新输出格式的所有其它属性都使用默认设置。
 
 Step 3
-:   指定要为此输出格式渲染的页面 [kind](https://gohugo.io/quick-reference/glossary/#kind)：
+:   指定要为此输出格式渲染的页面 [kind](/docs/hugo/quick-reference/05-glossary/#kind)：
 
     hugo.
 
@@ -939,10 +939,10 @@ outputs:
 }
 ```
 
-    更多信息参见[配置输出](https://gohugo.io/configuration/outputs/)。
+    更多信息参见[配置输出](/docs/hugo/configuration/18-outputs/)。
 
 Step 4
-:   创建模板来渲染该输出格式。Atom feed 是列表，因此请创建列表模板。使用[模板查找顺序](https://gohugo.io/templates/lookup-order/)找到正确的模板路径：
+:   创建模板来渲染该输出格式。Atom feed 是列表，因此请创建列表模板。使用[模板查找顺序](/docs/hugo/templates/02-lookup-order/)找到正确的模板路径：
 
 ```
 layouts/list.atom.atom
@@ -952,7 +952,7 @@ layouts/list.atom.atom
 
 ## 列出输出格式
 
-每个 `Page` 对象提供两个访问输出格式的方法。[`OutputFormats`](https://gohugo.io/methods/page/outputformats/) 方法返回所有输出格式（包括当前格式），[`AlternativeOutputFormats`](https://gohugo.io/methods/page/alternativeoutputformats/) 方法返回除当前格式之外的所有输出格式。例如，用 `AlternativeOutputFormats` 方法在 `head` 元素中为每个替代输出格式创建一个 `link` 元素：
+每个 `Page` 对象提供两个访问输出格式的方法。[`OutputFormats`](/docs/hugo/methods/page/outputformats/) 方法返回所有输出格式（包括当前格式），[`AlternativeOutputFormats`](/docs/hugo/methods/page/alternativeoutputformats/) 方法返回除当前格式之外的所有输出格式。例如，用 `AlternativeOutputFormats` 方法在 `head` 元素中为每个替代输出格式创建一个 `link` 元素：
 
 ```
 {{ range .AlternativeOutputFormats }}
@@ -962,7 +962,7 @@ layouts/list.atom.atom
 
 ## 链接到输出格式
 
-`Page` 对象的 [`Permalink`](https://gohugo.io/methods/page/permalink/) 和 [`RelPermalink`](https://gohugo.io/methods/page/relpermalink/) 方法返回的 URL 取决于当前输出格式。对于 [`permalinkable`](#permalinkable) 设为 `true` 的输出格式（如 `html` 和 `amp`），这些方法返回该格式自身的 URL。对于所有其它输出格式，方法返回页面的[主输出格式](https://gohugo.io/quick-reference/glossary/#primary-output-format) URL。
+`Page` 对象的 [`Permalink`](/docs/hugo/methods/page/permalink/) 和 [`RelPermalink`](/docs/hugo/methods/page/relpermalink/) 方法返回的 URL 取决于当前输出格式。对于 [`permalinkable`](#permalinkable) 设为 `true` 的输出格式（如 `html` 和 `amp`），这些方法返回该格式自身的 URL。对于所有其它输出格式，方法返回页面的[主输出格式](/docs/hugo/quick-reference/05-glossary/#primary-output-format) URL。
 
 例如，在 `page.json` 模板中，这些方法返回以下值：
 
@@ -986,4 +986,4 @@ layouts/list.atom.atom
 
 ## 模板选择
 
-每个输出格式都需要一个模板。在模板文件名中包含输出格式名，例如 `layouts/section.rss.xml`，Hugo 会使用[模板查找顺序](https://gohugo.io/templates/lookup-order/)来选择模板。
+每个输出格式都需要一个模板。在模板文件名中包含输出格式名，例如 `layouts/section.rss.xml`，Hugo 会使用[模板查找顺序](/docs/hugo/templates/02-lookup-order/)来选择模板。

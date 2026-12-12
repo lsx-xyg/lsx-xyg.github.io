@@ -49,7 +49,7 @@ markup:
 | `pandoc` | [Pandoc](https://pandoc.org/) |
 | `rst` | [reStructuredText](https://docutils.sourceforge.io/rst.html) |
 
-要使用 AsciiDoc、Pandoc 或 reStructuredText，你必须安装相应的渲染器并更新[安全策略](https://gohugo.io/configuration/security/)。
+要使用 AsciiDoc、Pandoc 或 reStructuredText，你必须安装相应的渲染器并更新[安全策略](/docs/hugo/configuration/27-security/)。
 
 除非你需要某个替代 Markdown 处理器提供的独特能力，否则我们强烈建议使用默认设置。Goldmark 快速、维护良好、符合 [CommonMark](https://spec.commonmark.org/current/) 规范，并且兼容 [GitHub Flavored Markdown](https://github.github.com/gfm/)（GFM）。
 
@@ -428,11 +428,11 @@ markup:
 
 `enableAutoIDPrefix`
 :   **v0.151.0 新增**
-:   （`bool`）是否给脚注 ID 加一个唯一前缀，以防止多个文档一起渲染时发生冲突。该前缀对每个[逻辑路径](https://gohugo.io/quick-reference/glossary/#logical-path)唯一，这意味着该前缀在语言等内容维度之间并不唯一。默认为 `false`。
+:   （`bool`）是否给脚注 ID 加一个唯一前缀，以防止多个文档一起渲染时发生冲突。该前缀对每个[逻辑路径](/docs/hugo/quick-reference/05-glossary/#logical-path)唯一，这意味着该前缀在语言等内容维度之间并不唯一。默认为 `false`。
 
 #### Passthrough
 
-启用 Passthrough 扩展，可以用 LaTeX 标记在 Markdown 中包含数学公式和表达式。详见 [Markdown 中的数学](https://gohugo.io/content-management/mathematics/)。
+启用 Passthrough 扩展，可以用 LaTeX 标记在 Markdown 中包含数学公式和表达式。详见 [Markdown 中的数学](/docs/hugo/content-management/18-mathematics/)。
 
 #### Typographer
 
@@ -456,14 +456,14 @@ Typographer 扩展会按下表把某些字符组合替换为 HTML 实体：
 上面这些 Goldmark 设置大多不言自明，但有些需要解释。
 
 `duplicateResourceFiles`
-:   （`bool`）在多语言单主机项目中，是否为每种语言复制共享的页面资源。详见[多语言页面资源](https://gohugo.io/content-management/page-resources/#multilingual)。默认为 `false`。
+:   （`bool`）在多语言单主机项目中，是否为每种语言复制共享的页面资源。详见[多语言页面资源](/docs/hugo/content-management/05-page-resources/#multilingual)。默认为 `false`。
 
 `parser.wrapStandAloneImageWithinParagraph`
-:   （`bool`）渲染时，是否把周围没有相邻内容的图片元素包裹在 `p` 元素中。这是 Markdown 的默认行为。使用[图片渲染钩子](https://gohugo.io/render-hooks/images/)把独立图片渲染为 `figure` 元素时，请设为 `false`。默认为 `true`。
+:   （`bool`）渲染时，是否把周围没有相邻内容的图片元素包裹在 `p` 元素中。这是 Markdown 的默认行为。使用[图片渲染钩子](/docs/hugo/render-hooks/05-images/)把独立图片渲染为 `figure` 元素时，请设为 `false`。默认为 `true`。
 
 `parser.autoDefinitionTermID`
 :   **v0.144.0 新增**
-:   （`bool`）是否自动为描述列表项（即 `dt` 元素）添加 `id` 属性。为 `true` 时，每个 `dt` 元素的 `id` 属性可通过 `Page` 对象上的 [`Fragments.Identifiers`](https://gohugo.io/methods/page/fragments/#identifiers) 方法访问。
+:   （`bool`）是否自动为描述列表项（即 `dt` 元素）添加 `id` 属性。为 `true` 时，每个 `dt` 元素的 `id` 属性可通过 `Page` 对象上的 [`Fragments.Identifiers`](/docs/hugo/methods/page/fragments/#identifiers) 方法访问。
 
 `parser.autoHeadingID`
 :   （`bool`）是否自动为标题（即 `h1`、`h2`、`h3`、`h4`、`h5`、`h6` 元素）添加 `id` 属性。
@@ -475,13 +475,13 @@ Typographer 扩展会按下表把某些字符组合替换为 HTML 实体：
     - `github-ascii`：在重音规范化之后丢弃任何非 ASCII 字符
     - `blackfriday`：生成与 Blackfriday Markdown 渲染器兼容的 `id` 属性
 
-    这也是 [`urls.Anchorize`](https://gohugo.io/functions/urls/anchorize/) 函数使用的策略。
+    这也是 [`urls.Anchorize`](/docs/hugo/functions/urls/anchorize/) 函数使用的策略。
 
 `parser.attribute.block`
-:   （`bool`）是否为块级元素启用 [Markdown 属性](https://gohugo.io/content-management/markdown-attributes/)。默认为 `false`。
+:   （`bool`）是否为块级元素启用 [Markdown 属性](/docs/hugo/content-management/15-markdown-attributes/)。默认为 `false`。
 
 `parser.attribute.title`
-:   （`bool`）是否为标题启用 [Markdown 属性](https://gohugo.io/content-management/markdown-attributes/)。默认为 `true`。
+:   （`bool`）是否为标题启用 [Markdown 属性](/docs/hugo/content-management/15-markdown-attributes/)。默认为 `true`。
 
 `renderHooks.image.enableDefault`
 :   **v0.148.0 已废弃**
@@ -489,7 +489,7 @@ Typographer 扩展会按下表把某些字符组合替换为 HTML 实体：
 
 `renderHooks.image.useEmbedded`
 :   **v0.148.0 新增**
-:   （`string`）何时使用[内嵌图片渲染钩子](https://gohugo.io/render-hooks/images/#embedded-render-hook)。取 `fallback`、`always` 或 `never` 之一。默认为 `fallback`。
+:   （`string`）何时使用[内嵌图片渲染钩子](/docs/hugo/render-hooks/05-images/#embedded-render-hook)。取 `fallback`、`always` 或 `never` 之一。默认为 `fallback`。
 
     **v0.171.0 新增**
 
@@ -504,7 +504,7 @@ Typographer 扩展会按下表把某些字符组合替换为 HTML 实体：
 :   请改用 `renderHooks.link.useEmbedded` 设置。
 
 `renderHooks.link.useEmbedded`
-:   （`string`）何时使用[内嵌链接渲染钩子](https://gohugo.io/render-hooks/links/#embedded-render-hook)。取 `fallback`、`always` 或 `never` 之一。默认为 `fallback`。
+:   （`string`）何时使用[内嵌链接渲染钩子](/docs/hugo/render-hooks/06-links/#embedded-render-hook)。取 `fallback`、`always` 或 `never` 之一。默认为 `fallback`。
 
     **v0.171.0 新增**
 
@@ -604,7 +604,7 @@ markup:
 :   （`bool`）是否输出可嵌入的文档，即排除页眉、页脚以及文档正文之外的一切内容。默认为 `true`。
 
 `preserveTOC`
-:   （`bool`）是否保留 Asciidoctor 渲染的目录（TOC）。默认情况下，为使 TOC 与现有主题兼容，Hugo 会移除 Asciidoctor 渲染的 TOC。要渲染 TOC，请在模板中使用 `Page` 对象上的 [`TableOfContents`](https://gohugo.io/methods/page/tableofcontents/) 方法。默认为 `false`。
+:   （`bool`）是否保留 Asciidoctor 渲染的目录（TOC）。默认情况下，为使 TOC 与现有主题兼容，Hugo 会移除 Asciidoctor 渲染的 TOC。要渲染 TOC，请在模板中使用 `Page` 对象上的 [`TableOfContents`](/docs/hugo/methods/page/tableofcontents/) 方法。默认为 `false`。
 
 `safeMode`
 :   （`string`）安全模式级别，取 `unsafe`、`safe`、`server` 或 `secure` 之一。默认为 `unsafe`。
@@ -872,7 +872,7 @@ Step 4
 
 ## 高亮
 
-这些设置适用于 Markdown 中的围栏代码块、内嵌的 [`highlight`](https://gohugo.io/shortcodes/highlight/) 短代码、[`transform.Highlight`](https://gohugo.io/functions/transform/highlight/) 函数以及 [`transform.HighlightCodeBlock`](https://gohugo.io/functions/transform/highlightcodeblock/) 函数。默认配置如下所示。
+这些设置适用于 Markdown 中的围栏代码块、内嵌的 [`highlight`](/docs/hugo/shortcodes/03-highlight/) 短代码、[`transform.Highlight`](/docs/hugo/functions/transform/highlight/) 函数以及 [`transform.HighlightCodeBlock`](/docs/hugo/functions/transform/highlightcodeblock/) 函数。默认配置如下所示。
 
 hugo.
 
@@ -947,7 +947,7 @@ markup:
 :   （`bool`）是否高亮围栏代码块。默认为 `true`。
 
 `guessSyntax`
-:   （`bool`）当 `LANG` 参数为空，或设为一个没有对应[词法分析器](https://gohugo.io/quick-reference/glossary/#lexer)的语言时，是否自动检测语言。如果无法自动检测语言，则回退到纯文本词法分析器。默认为 `false`。
+:   （`bool`）当 `LANG` 参数为空，或设为一个没有对应[词法分析器](/docs/hugo/quick-reference/05-glossary/#lexer)的语言时，是否自动检测语言。如果无法自动检测语言，则回退到纯文本词法分析器。默认为 `false`。
 
     语法高亮器包含约 300 种语言的词法分析器，但其中只有 5 种实现了自动语言检测。
 
@@ -975,7 +975,7 @@ markup:
 :   （`bool`）是否把高亮代码渲染到含两个单元格的 HTML 表格中。左侧单元格包含行号，右侧单元格包含代码。若 `lineNos` 为 `false` 则不相关。默认为 `true`。
 
 `noClasses`
-:   （`bool`）是否使用内联 CSS 样式而不是外部 CSS 文件。默认为 `true`。要使用外部 CSS 文件，请把该值设为 `false`，并用 [`hugo gen chromastyles`](https://gohugo.io/commands/hugo_gen_chromastyles/) 命令生成 CSS 文件：
+:   （`bool`）是否使用内联 CSS 样式而不是外部 CSS 文件。默认为 `true`。要使用外部 CSS 文件，请把该值设为 `false`，并用 [`hugo gen chromastyles`](/docs/hugo/commands/hugo_gen_chromastyles/) 命令生成 CSS 文件：
 
 ```
 hugo gen chromastyles --style=github > assets/css/highlight.css
@@ -992,10 +992,10 @@ hugo gen chromastyles --style=monokai --mode=dark --modeSelector > assets/css/hi
 
     通过在根元素上添加或移除 `dark` 类来切换深色模式。如果省略 `--mode`，Hugo 会使用该样式的默认模式生成样式表。
 
-    或者，在模板中使用 [`css.ChromaStyles`](https://gohugo.io/functions/css/chromastyles/) 函数生成样式表。
+    或者，在模板中使用 [`css.ChromaStyles`](/docs/hugo/functions/css/chromastyles/) 函数生成样式表。
 
 `style`
-:   （`string`）应用于高亮代码的 CSS 样式。该值不区分大小写。默认为 `monokai`。参见[语法高亮样式](https://gohugo.io/quick-reference/syntax-highlighting-styles/)。
+:   （`string`）应用于高亮代码的 CSS 样式。该值不区分大小写。默认为 `monokai`。参见[语法高亮样式](/docs/hugo/quick-reference/08-syntax-highlighting-styles/)。
 
 `tabWidth`
 :   （`int`）在高亮代码中，用这个数量的空格替换每个制表符。若 `noClasses` 为 `false` 则不相关。默认为 `4`。

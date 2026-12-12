@@ -44,4 +44,4 @@ Template:
 
 几乎没有正当理由在模板中使用此方法。由于配置不当，它的用法往往很脆弱。
 
-请改用 [`absURL`](https://gohugo.io/functions/urls/absurl/)、[`absLangURL`](https://gohugo.io/functions/urls/abslangurl/)、[`relURL`](https://gohugo.io/functions/urls/relurl/) 或 [`relLangURL`](https://gohugo.io/functions/urls/rellangurl/) 函数。
+请改用 [`absURL`](/docs/hugo/functions/urls/absurl/)、[`absLangURL`](/docs/hugo/functions/urls/abslangurl/)、[`relURL`](/docs/hugo/functions/urls/relurl/) 或 [`relLangURL`](/docs/hugo/functions/urls/rellangurl/) 函数。

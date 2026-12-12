@@ -5,7 +5,7 @@ weight: 5
 
 # 多语言支持
 
-Hugo Book 支持 Hugo 的[多语言模式](https://gohugo.io/content-management/multilingual/)，按目录区分内容翻译。
+Hugo Book 支持 Hugo 的[多语言模式](/docs/hugo/content-management/12-multilingual/)，按目录区分内容翻译。
 
 
 ### 配置

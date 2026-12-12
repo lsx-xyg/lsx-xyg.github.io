@@ -12,7 +12,7 @@ title: "IsPage"
 返回值
 :   bool
 
-如果[页面类型](https://gohugo.io/quick-reference/glossary/#page-kind)是 `page`，`Page` 对象上的 `IsPage` 方法返回 `true`。
+如果[页面类型](/docs/hugo/quick-reference/05-glossary/#page-kind)是 `page`，`Page` 对象上的 `IsPage` 方法返回 `true`。
 
 ```
 content/

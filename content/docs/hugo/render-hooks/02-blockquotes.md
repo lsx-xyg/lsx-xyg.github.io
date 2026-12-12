@@ -9,9 +9,9 @@ weight: 2
 
 ## 用途
 
-块引用渲染钩子是一种 [Markdown 渲染钩子](https://gohugo.io/render-hooks/introduction/)，用于覆盖 Markdown 块引用到 HTML 的转换。可用它改变块引用的标记，或渲染警告（alerts）。
+块引用渲染钩子是一种 [Markdown 渲染钩子](/docs/hugo/render-hooks/01-introduction/)，用于覆盖 Markdown 块引用到 HTML 的转换。可用它改变块引用的标记，或渲染警告（alerts）。
 
-警告（也称为 *callouts* 或 *admonitions*）是用于强调关键信息的块引用。当块引用的第一行是警告指示符时，Hugo 会把块引用的 [`Type`](https://gohugo.io/render-hooks/blockquotes/#type) 设为 `alert`，否则设为 `regular`。
+警告（也称为 *callouts* 或 *admonitions*）是用于强调关键信息的块引用。当块引用的第一行是警告指示符时，Hugo 会把块引用的 [`Type`](/docs/hugo/render-hooks/02-blockquotes/#type) 设为 `alert`，否则设为 `regular`。
 
 ### 基本警告语法
 
@@ -55,19 +55,19 @@ content/example.md
 
 ## 上下文
 
-块引用渲染钩子模板接收以下[上下文](https://gohugo.io/quick-reference/glossary/#context)：
+块引用渲染钩子模板接收以下[上下文](/docs/hugo/quick-reference/05-glossary/#context)：
 
 `AlertSign`
-:   （`string`）当 [`Type`](https://gohugo.io/render-hooks/blockquotes/#type) 为 `alert` 时适用，表示警告符号。通常用于指示警告在图形上是否可折叠，为 `+`、`-` 或空字符串之一。
+:   （`string`）当 [`Type`](/docs/hugo/render-hooks/02-blockquotes/#type) 为 `alert` 时适用，表示警告符号。通常用于指示警告在图形上是否可折叠，为 `+`、`-` 或空字符串之一。
 
 `AlertTitle`
-:   （`template.HTML`）当 [`Type`](https://gohugo.io/render-hooks/blockquotes/#type) 为 `alert` 时适用，表示警告标题。
+:   （`template.HTML`）当 [`Type`](/docs/hugo/render-hooks/02-blockquotes/#type) 为 `alert` 时适用，表示警告标题。
 
 `AlertType`
-:   （`string`）当 [`Type`](https://gohugo.io/render-hooks/blockquotes/#type) 为 `alert` 时适用，表示转换为小写的警告类型。
+:   （`string`）当 [`Type`](/docs/hugo/render-hooks/02-blockquotes/#type) 为 `alert` 时适用，表示转换为小写的警告类型。
 
 `Attributes`
-:   （`map`）[Markdown 属性](https://gohugo.io/content-management/markdown-attributes/)，在按如下方式配置项目时可用：
+:   （`map`）[Markdown 属性](/docs/hugo/content-management/15-markdown-attributes/)，在按如下方式配置项目时可用：
 
     hugo.yaml
 
@@ -112,22 +112,22 @@ markup:
 :   （`page`）对当前页面的引用。
 
 `PageInner`
-:   （`page`）当渲染由 [`RenderShortcodes`](https://gohugo.io/methods/page/rendershortcodes/) 方法插入的内容时，对[嵌套页面](https://gohugo.io/render-hooks/introduction/#nested-pages)的引用。否则，对当前页面的引用。
+:   （`page`）当渲染由 [`RenderShortcodes`](/docs/hugo/methods/page/rendershortcodes/) 方法插入的内容时，对[嵌套页面](/docs/hugo/render-hooks/01-introduction/#nested-pages)的引用。否则，对当前页面的引用。
 
 `Position`
-:   （[`text.Position`](https://gohugo.io/quick-reference/data-types/#source-position)）块引用在页面内容中的位置。计算位置可能开销较大，因此只在记录错误或警告时调用此方法。
+:   （[`text.Position`](/docs/hugo/quick-reference/01-data-types/#source-position)）块引用在页面内容中的位置。计算位置可能开销较大，因此只在记录错误或警告时调用此方法。
 
 `Text`
-:   （`template.HTML`）块引用文本，如果 [`Type`](https://gohugo.io/render-hooks/blockquotes/#type) 为 `alert`，则不包括第一行。
+:   （`template.HTML`）块引用文本，如果 [`Type`](/docs/hugo/render-hooks/02-blockquotes/#type) 为 `alert`，则不包括第一行。
 
 `Type`
 :   （`string`）块引用类型，如果块引用有警告指示符则为 `alert`，否则为 `regular`。
 
 ## 模板选择
 
-Hugo 使用[模板查找顺序](https://gohugo.io/templates/lookup-order/)从 `_markup` 目录中选择块引用渲染钩子模板。把模板命名为 `render-blockquote.html`，可选择在文件名中包含页面种类、自定义布局、输出格式和语言标识符，如 `render-blockquote.rss.xml`。把 `_markup` 目录放在 `layouts` 目录的任意层级，可以把模板限制在给定章节的页面上。
+Hugo 使用[模板查找顺序](/docs/hugo/templates/02-lookup-order/)从 `_markup` 目录中选择块引用渲染钩子模板。把模板命名为 `render-blockquote.html`，可选择在文件名中包含页面种类、自定义布局、输出格式和语言标识符，如 `render-blockquote.rss.xml`。把 `_markup` 目录放在 `layouts` 目录的任意层级，可以把模板限制在给定章节的页面上。
 
-要为给定的块引用 [`Type`](https://gohugo.io/render-hooks/blockquotes/#type) 使用不同的模板，可把类型附加到基本名称后。Hugo 对其它所有类型使用 `render-blockquote.html`：
+要为给定的块引用 [`Type`](/docs/hugo/render-hooks/02-blockquotes/#type) 使用不同的模板，可把类型附加到基本名称后。Hugo 对其它所有类型使用 `render-blockquote.html`：
 
 ```
 layouts/

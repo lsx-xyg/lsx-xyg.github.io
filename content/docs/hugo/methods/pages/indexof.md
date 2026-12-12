@@ -44,7 +44,7 @@ layouts/posts/page.html
 <p>This is post 2 of 3 in Posts.</p>
 ```
 
-你也可以使用 `IndexOf` 方法构建上一页和下一页导航链接。结合 [`index`](https://gohugo.io/functions/collections/indexfunction/) 和 [`add`](https://gohugo.io/functions/math/add/)/[`sub`](https://gohugo.io/functions/math/sub/) 函数，可用它获取同一页面集合中的上一页和下一页：
+你也可以使用 `IndexOf` 方法构建上一页和下一页导航链接。结合 [`index`](/docs/hugo/functions/collections/indexfunction/) 和 [`add`](/docs/hugo/functions/math/add/)/[`sub`](/docs/hugo/functions/math/sub/) 函数，可用它获取同一页面集合中的上一页和下一页：
 
 ```
 {{ $pages := .CurrentSection.Pages.ByWeight }}
@@ -61,7 +61,7 @@ layouts/posts/page.html
 {{ end }}
 ```
 
-这等同于使用 [`Prev`](https://gohugo.io/methods/pages/prev/) 和 [`Next`](https://gohugo.io/methods/pages/next/) 方法：
+这等同于使用 [`Prev`](/docs/hugo/methods/pages/prev/) 和 [`Next`](/docs/hugo/methods/pages/next/) 方法：
 
 ```
 {{ $pages := .CurrentSection.Pages.ByWeight }}

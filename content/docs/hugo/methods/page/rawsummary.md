@@ -18,7 +18,7 @@ title: "RawSummary"
 
 `Page` 对象上的 `RawSummary` 方法返回 front matter 中定义的给定页面摘要，不渲染 Markdown。
 
-你可以手动、在 front matter 中或自动定义[摘要](https://gohugo.io/content-management/summaries/)。`RawSummary` 方法只返回 front matter 摘要。如果摘要是手动或自动定义的，该方法返回空字符串。无论摘要如何定义都要渲染它，请使用 `Page` 对象上的 [`Summary`](https://gohugo.io/methods/page/summary/) 方法。
+你可以手动、在 front matter 中或自动定义[摘要](/docs/hugo/content-management/09-summaries/)。`RawSummary` 方法只返回 front matter 摘要。如果摘要是手动或自动定义的，该方法返回空字符串。无论摘要如何定义都要渲染它，请使用 `Page` 对象上的 [`Summary`](/docs/hugo/methods/page/summary/) 方法。
 
 ## 示例
 
@@ -57,7 +57,7 @@ title = 'Example'
 {{ .RawSummary }} → A **bold** word.
 ```
 
-用 [`transform.Markdownify`](https://gohugo.io/functions/transform/markdownify/) 函数渲染 Markdown，显示原始 HTML 输出：
+用 [`transform.Markdownify`](/docs/hugo/functions/transform/markdownify/) 函数渲染 Markdown，显示原始 HTML 输出：
 
 ```
 {{ .RawSummary | markdownify }} → A <strong>bold</strong> word.

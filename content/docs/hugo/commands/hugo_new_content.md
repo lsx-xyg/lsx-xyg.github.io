@@ -56,4 +56,4 @@ hugo new content [path] [flags]
 
 ### 另请参见
 
-- [hugo new](https://gohugo.io/commands/hugo_new/) - 创建新内容
+- [hugo new](/docs/hugo/commands/hugo_new/) - 创建新内容

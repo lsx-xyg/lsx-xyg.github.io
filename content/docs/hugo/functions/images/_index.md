@@ -8,7 +8,7 @@ weight: 4
 
 图像滤镜、变换、元数据、文本与二维码生成。
 
-本组共 26 个函数。官方同组函数另见 [Hugo 文档 functions/images](https://gohugo.io/functions/images/)。
+本组共 26 个函数。官方同组函数另见 [Hugo 文档 functions/images](/docs/hugo/functions/images/)。
 
 | 函数 |
 | --- |

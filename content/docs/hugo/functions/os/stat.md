@@ -15,11 +15,11 @@ weight: 5
 
 ## 用法
 
-`os.Stat` 函数返回描述给定 `PATH` 上文件或目录的 `FileInfo` 对象。函数先相对于[项目](https://gohugo.io/quick-reference/glossary/#project)根目录解析路径，再依次相对于每个[模块](https://gohugo.io/quick-reference/glossary/#module)的根目录解析。如果都没有匹配的文件或目录，则相对于[统一文件系统](https://gohugo.io/quick-reference/glossary/#unified-file-system)的 `content` 目录解析。路径开头的分隔符（`/`）可省略。
+`os.Stat` 函数返回描述给定 `PATH` 上文件或目录的 `FileInfo` 对象。函数先相对于[项目](/docs/hugo/quick-reference/05-glossary/#project)根目录解析路径，再依次相对于每个[模块](/docs/hugo/quick-reference/05-glossary/#module)的根目录解析。如果都没有匹配的文件或目录，则相对于[统一文件系统](/docs/hugo/quick-reference/05-glossary/#unified-file-system)的 `content` 目录解析。路径开头的分隔符（`/`）可省略。
 
 `FileInfo` 对象有 `IsDir`、`ModTime`、`Name`、`Size` 等方法，详见 [Go 文档](https://pkg.go.dev/io/fs#FileInfo)。如果文件或目录不存在，函数返回 `nil`。
 
-该函数会把[符号链接](https://gohugo.io/getting-started/directory-structure/#symbolic-links)本身，以及位于符号链接目录之下的路径，视为不存在的路径。
+该函数会把[符号链接](/docs/hugo/getting-started/02-directory-structure/#symbolic-links)本身，以及位于符号链接目录之下的路径，视为不存在的路径。
 
 ## 示例
 

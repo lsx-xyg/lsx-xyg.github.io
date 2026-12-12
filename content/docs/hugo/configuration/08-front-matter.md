@@ -13,10 +13,10 @@ weight: 8
 
 | 方法 | 说明 |
 | --- | --- |
-| [`Date`](https://gohugo.io/methods/page/date/) | 返回给定页面的日期。 |
-| [`ExpiryDate`](https://gohugo.io/methods/page/expirydate/) | 返回给定页面的过期日期。 |
-| [`Lastmod`](https://gohugo.io/methods/page/lastmod/) | 返回给定页面的最后修改日期。 |
-| [`PublishDate`](https://gohugo.io/methods/page/publishdate/) | 返回给定页面的发布日期。 |
+| [`Date`](/docs/hugo/methods/page/date/) | 返回给定页面的日期。 |
+| [`ExpiryDate`](/docs/hugo/methods/page/expirydate/) | 返回给定页面的过期日期。 |
+| [`Lastmod`](/docs/hugo/methods/page/lastmod/) | 返回给定页面的最后修改日期。 |
+| [`PublishDate`](/docs/hugo/methods/page/publishdate/) | 返回给定页面的发布日期。 |
 
 Hugo 根据以下配置确定要返回的值：
 
@@ -183,7 +183,7 @@ frontmatter:
 
 ## 标记
 
-Hugo 提供以下[标记](https://gohugo.io/quick-reference/glossary/#token)来帮助你配置 front matter：
+Hugo 提供以下[标记](/docs/hugo/quick-reference/05-glossary/#token)来帮助你配置 front matter：
 
 `:default`
 :   日期字段默认的顺序序列。
@@ -199,14 +199,14 @@ Hugo 提供以下[标记](https://gohugo.io/quick-reference/glossary/#token)来�
 
     在 `YYYY-MM-DD-HH-MM-SS` 格式中，日期和时间值可以用任意字符分隔，包括空格（例如 `2025-02-01T14-30-00`）。
 
-    Hugo 把提取出的日期解析为项目配置中定义的 [`timeZone`](https://gohugo.io/configuration/all/#timezone)，回退到系统时区。除非页面已在 front matter 中定义了 `slug`，Hugo 还会从文件名的剩余部分派生页面的 [`slug`](https://gohugo.io/content-management/front-matter/#slug)。
+    Hugo 把提取出的日期解析为项目配置中定义的 [`timeZone`](/docs/hugo/configuration/02-all/#timezone)，回退到系统时区。除非页面已在 front matter 中定义了 `slug`，Hugo 还会从文件名的剩余部分派生页面的 [`slug`](/docs/hugo/content-management/03-front-matter/#slug)。
 
     slug 推断仅在 `:filename` 是胜出的日期来源时发生。如果列表中较早的条目提供了有效日期，Hugo 会完全跳过 `:filename`。例如，对于 `date = ["date", ":filename"]`，在 front matter 中定义了 `date` 的页面会使用该值，且不会从文件名推断 slug。
 
     例如，如果你把文件命名为 `2025-02-01-article.md`，Hugo 会把日期设为 `2025-02-01`，把 slug 设为 `article`。
 
 `:git`
-:   文件最后一次修订的 Git 作者日期。要启用对 Git 作者日期的访问，把 [`enableGitInfo`](https://gohugo.io/configuration/all/#enablegitinfo) 设为 `true`。
+:   文件最后一次修订的 Git 作者日期。要启用对 Git 作者日期的访问，把 [`enableGitInfo`](/docs/hugo/configuration/02-all/#enablegitinfo) 设为 `true`。
 
 ## 示例
 

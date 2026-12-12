@@ -7,11 +7,11 @@ weight: 4
 
 创建自定义短代码，简化并标准化内容创作。
 
-在创建自定义短代码之前，请阅读[内容管理](https://gohugo.io/content-management/shortcodes/)部分的[短代码](https://gohugo.io/content-management/shortcodes/)页面。理解其使用细节有助于你设计和创建更好的模板。
+在创建自定义短代码之前，请阅读[内容管理](/docs/hugo/content-management/07-shortcodes/)部分的[短代码](/docs/hugo/content-management/07-shortcodes/)页面。理解其使用细节有助于你设计和创建更好的模板。
 
 ## 简介
 
-Hugo 为许多常见任务提供了[内置短代码](https://gohugo.io/shortcodes/)，但你很可能需要为更具体的需求创建自己的短代码。你可能开发的自定义短代码示例包括：
+Hugo 为许多常见任务提供了[内置短代码](/docs/hugo/shortcodes/)，但你很可能需要为更具体的需求创建自己的短代码。你可能开发的自定义短代码示例包括：
 
 - 音频播放器
 - 视频播放器
@@ -49,56 +49,56 @@ layouts/
 
 ## 模板选择
 
-Hugo 使用[模板查找顺序](https://gohugo.io/templates/lookup-order/)，根据短代码名称、模板位置、当前页面种类、当前输出格式和当前语言来选择*短代码*模板。
+Hugo 使用[模板查找顺序](/docs/hugo/templates/02-lookup-order/)，根据短代码名称、模板位置、当前页面种类、当前输出格式和当前语言来选择*短代码*模板。
 
 当以 `html` 以外的输出格式（如 `rss`）渲染页面时，如果存在对应输出格式的短代码模板（如 `layouts/_shortcodes/example.rss.xml`），Hugo 会使用它。否则，Hugo 使用 `html` 模板（如 `layouts/_shortcodes/example.html`）。
 
-要以纯文本媒体类型渲染短代码模板（如 `layouts/_shortcodes/example.txt`）并输出到 HTML 中，需用[Markdown 记法](https://gohugo.io/content-management/shortcodes/#notation)调用它，如 `{{%/* example */%}}`。Hugo 不会对用标准记法调用的短代码使用这些模板。
+要以纯文本媒体类型渲染短代码模板（如 `layouts/_shortcodes/example.txt`）并输出到 HTML 中，需用[Markdown 记法](/docs/hugo/content-management/07-shortcodes/#notation)调用它，如 `{{%/* example */%}}`。Hugo 不会对用标准记法调用的短代码使用这些模板。
 
 ## 方法
 
 在你的*短代码*模板中使用这些方法。有关细节和示例，请参阅每个方法的文档。
 
-[`Get`](https://gohugo.io/methods/shortcode/get/)
+[`Get`](/docs/hugo/methods/shortcode/get/)
 :   返回给定参数的值。
 
-[`Inner`](https://gohugo.io/methods/shortcode/inner/)
+[`Inner`](/docs/hugo/methods/shortcode/inner/)
 :   返回开始和结束短代码标签之间的内容，适用于短代码调用包含结束标签的情况。
 
-[`InnerDeindent`](https://gohugo.io/methods/shortcode/innerdeindent/)
+[`InnerDeindent`](/docs/hugo/methods/shortcode/innerdeindent/)
 :   返回开始和结束短代码标签之间的内容，并移除缩进，适用于短代码调用包含结束标签的情况。
 
-[`IsNamedParams`](https://gohugo.io/methods/shortcode/isnamedparams/)
+[`IsNamedParams`](/docs/hugo/methods/shortcode/isnamedparams/)
 :   报告短代码调用是否使用命名参数。
 
-[`Name`](https://gohugo.io/methods/shortcode/name/)
+[`Name`](/docs/hugo/methods/shortcode/name/)
 :   返回短代码文件名，不包括文件扩展名。
 
-[`Ordinal`](https://gohugo.io/methods/shortcode/ordinal/)
+[`Ordinal`](/docs/hugo/methods/shortcode/ordinal/)
 :   返回短代码相对于其父级的从零开始的序号。
 
-[`Page`](https://gohugo.io/methods/shortcode/page/)
+[`Page`](/docs/hugo/methods/shortcode/page/)
 :   返回调用短代码的 Page 对象。
 
-[`Params`](https://gohugo.io/methods/shortcode/params/)
+[`Params`](/docs/hugo/methods/shortcode/params/)
 :   返回短代码参数的集合。
 
-[`Parent`](https://gohugo.io/methods/shortcode/parent/)
+[`Parent`](/docs/hugo/methods/shortcode/parent/)
 :   在嵌套短代码中返回父短代码上下文。
 
-[`Position`](https://gohugo.io/methods/shortcode/position/)
+[`Position`](/docs/hugo/methods/shortcode/position/)
 :   返回调用短代码的文件名和位置。
 
-[`Ref`](https://gohugo.io/methods/shortcode/ref/)
+[`Ref`](/docs/hugo/methods/shortcode/ref/)
 :   返回具有给定逻辑路径的页面的绝对 URL。
 
-[`RelRef`](https://gohugo.io/methods/shortcode/relref/)
+[`RelRef`](/docs/hugo/methods/shortcode/relref/)
 :   返回具有给定逻辑路径的页面的相对 URL。
 
-[`Site`](https://gohugo.io/methods/shortcode/site/)
+[`Site`](/docs/hugo/methods/shortcode/site/)
 :   返回 Site 对象。
 
-[`Store`](https://gohugo.io/methods/shortcode/store/)
+[`Store`](/docs/hugo/methods/shortcode/store/)
 :   返回一个持久化的数据结构，用于存储和操作带键的值，作用域为当前短代码。
 
 ## 示例
@@ -123,11 +123,11 @@ content/example.md
 This is {{</* year */>}}, and look at how far we've come.
 ```
 
-这个短代码既可以行内使用，也可以作为独占一行的块使用。如果某个短代码可能行内使用，应使用带连字符的[模板动作](https://gohugo.io/quick-reference/glossary/#template-action)定界符去除周围的[空白](https://gohugo.io/templates/introduction/#whitespace)。
+这个短代码既可以行内使用，也可以作为独占一行的块使用。如果某个短代码可能行内使用，应使用带连字符的[模板动作](/docs/hugo/quick-reference/05-glossary/#template-action)定界符去除周围的[空白](/docs/hugo/templates/01-introduction/#whitespace)。
 
 ### 插入图片
 
-此示例假设有如下内容结构，其中 `content/example/index.md` 是一个[页面包](https://gohugo.io/quick-reference/glossary/#page-bundle)，包含一个或多个[页面资源](https://gohugo.io/quick-reference/glossary/#page-resource)。
+此示例假设有如下内容结构，其中 `content/example/index.md` 是一个[页面包](/docs/hugo/quick-reference/05-glossary/#page-bundle)，包含一个或多个[页面资源](/docs/hugo/quick-reference/05-glossary/#page-resource)。
 
 ```
 content/
@@ -159,13 +159,13 @@ content/example/index.md
 
 上面的例子使用了：
 
-- [`with`](https://gohugo.io/functions/go-template/with/) 语句在每次成功操作后重新绑定[上下文](https://gohugo.io/quick-reference/glossary/#context)
-- [`Get`](https://gohugo.io/methods/shortcode/get/) 方法按名称检索参数
+- [`with`](/docs/hugo/functions/go-template/with/) 语句在每次成功操作后重新绑定[上下文](/docs/hugo/quick-reference/05-glossary/#context)
+- [`Get`](/docs/hugo/methods/shortcode/get/) 方法按名称检索参数
 - `$` 访问模板上下文
 
 请务必透彻理解上下文的概念。新手最常犯的模板错误都与上下文有关。
 
-在[模板简介](https://gohugo.io/templates/introduction/)中阅读更多关于上下文的内容。
+在[模板简介](/docs/hugo/templates/01-introduction/)中阅读更多关于上下文的内容。
 
 ### 添加错误处理
 
@@ -194,7 +194,7 @@ layouts/\_shortcodes/image.html
 
 如果作者忽略提供 `path` 或 `width` 参数，该模板会抛出错误并优雅地使构建失败；如果在指定路径找不到图片，会发出警告。如果作者没有提供 `alt` 参数，`alt` 属性会被设为空字符串。
 
-[`Name`](https://gohugo.io/methods/shortcode/name/) 和 [`Position`](https://gohugo.io/methods/shortcode/position/) 方法为错误和警告提供了有用的上下文。例如，缺少 `width` 参数会导致短代码抛出如下错误：
+[`Name`](/docs/hugo/methods/shortcode/name/) 和 [`Position`](/docs/hugo/methods/shortcode/position/) 方法为错误和警告提供了有用的上下文。例如，缺少 `width` 参数会导致短代码抛出如下错误：
 
 ```
 ERROR The "image" shortcode requires a 'width' argument: see "/home/user/project/content/example/index.md:7:1"
@@ -202,7 +202,7 @@ ERROR The "image" shortcode requires a 'width' argument: see "/home/user/project
 
 ### 位置参数
 
-短代码参数可以是[命名参数或位置参数](https://gohugo.io/content-management/shortcodes/#arguments)。前面我们使用了命名参数；下面探讨位置参数。这是示例的命名参数版本：
+短代码参数可以是[命名参数或位置参数](/docs/hugo/content-management/07-shortcodes/#arguments)。前面我们使用了命名参数；下面探讨位置参数。这是示例的命名参数版本：
 
 content/example/index.md
 
@@ -232,7 +232,7 @@ layouts/\_shortcodes/image.html
 
 ### 命名或位置皆可
 
-你可以创建一个同时接受命名参数和位置参数的短代码，但不能混用。使用 [`IsNamedParams`](https://gohugo.io/methods/shortcode/isnamedparams/) 方法判断短代码调用使用的是命名参数还是位置参数：
+你可以创建一个同时接受命名参数和位置参数的短代码，但不能混用。使用 [`IsNamedParams`](/docs/hugo/methods/shortcode/isnamedparams/) 方法判断短代码调用使用的是命名参数还是位置参数：
 
 layouts/\_shortcodes/image.html
 
@@ -242,11 +242,11 @@ layouts/\_shortcodes/image.html
 {{ $alt := cond (.IsNamedParams) (.Get "alt") (.Get 2) }}
 ```
 
-这个例子使用 `cond`（[`compare.Conditional`](https://gohugo.io/functions/compare/conditional/) 函数的别名）：如果 `IsNamedParams` 返回 `true` 就按名称获取参数，否则按位置获取。
+这个例子使用 `cond`（[`compare.Conditional`](/docs/hugo/functions/compare/conditional/) 函数的别名）：如果 `IsNamedParams` 返回 `true` 就按名称获取参数，否则按位置获取。
 
 ### 参数集合
 
-使用 [`Params`](https://gohugo.io/methods/shortcode/params/) 方法以集合形式访问参数。
+使用 [`Params`](/docs/hugo/methods/shortcode/params/) 方法以集合形式访问参数。
 
 使用命名参数时，`Params` 方法返回一个映射：
 
@@ -280,11 +280,11 @@ layouts/\_shortcodes/image.html
 {{ index .Params 2 }} → A white kitten
 ```
 
-把 `Params` 方法与 [`collections.IsSet`](https://gohugo.io/functions/collections/isset/) 函数结合使用，可以判断某个参数是否被设置，即使其值为假值。
+把 `Params` 方法与 [`collections.IsSet`](/docs/hugo/functions/collections/isset/) 函数结合使用，可以判断某个参数是否被设置，即使其值为假值。
 
 ### 内部内容
 
-使用 [`Inner`](https://gohugo.io/methods/shortcode/inner/) 方法提取短代码标签包围的内容。这个例子演示如何同时向短代码传递内容和标题。短代码随后生成一个 `div` 元素，其中包含一个 `h2` 元素（显示标题）和提供的内容。
+使用 [`Inner`](/docs/hugo/methods/shortcode/inner/) 方法提取短代码标签包围的内容。这个例子演示如何同时向短代码传递内容和标题。短代码随后生成一个 `div` 元素，其中包含一个 `h2` 元素（显示标题）和提供的内容。
 
 content/example.md
 
@@ -303,11 +303,11 @@ layouts/\_shortcodes/contrived.html
 </div>
 ```
 
-前面的例子使用[标准记法](https://gohugo.io/content-management/shortcodes/#notation)调用短代码，因此需要用 [`RenderString`](https://gohugo.io/methods/page/renderstring/) 方法处理内部内容，把 Markdown 转换为 HTML。使用[Markdown 记法](https://gohugo.io/content-management/shortcodes/#notation)调用短代码时，这种转换是不必要的。
+前面的例子使用[标准记法](/docs/hugo/content-management/07-shortcodes/#notation)调用短代码，因此需要用 [`RenderString`](/docs/hugo/methods/page/renderstring/) 方法处理内部内容，把 Markdown 转换为 HTML。使用[Markdown 记法](/docs/hugo/content-management/07-shortcodes/#notation)调用短代码时，这种转换是不必要的。
 
 ### 嵌套
 
-当所讨论的短代码在父短代码的上下文中被调用时，[`Parent`](https://gohugo.io/methods/shortcode/parent/) 方法提供对父短代码上下文的访问。这提供了一种继承模型。
+当所讨论的短代码在父短代码的上下文中被调用时，[`Parent`](/docs/hugo/methods/shortcode/parent/) 方法提供对父短代码上下文的访问。这提供了一种继承模型。
 
 下面的例子是人为构造的，但演示了这一概念。假设你有一个 `gallery` 短代码，它接受一个名为 `class` 的参数：
 
@@ -356,15 +356,15 @@ content/example.md
 
 ### 渲染顺序
 
-调用短代码所使用的[记法](https://gohugo.io/content-management/shortcodes/#notation)决定了它相对于 Markdown 渲染的执行时机：
+调用短代码所使用的[记法](/docs/hugo/content-management/07-shortcodes/#notation)决定了它相对于 Markdown 渲染的执行时机：
 
-1. 使用[Markdown 记法](https://gohugo.io/content-management/shortcodes/#notation)调用的短代码在 Markdown 渲染器之前执行，按文档顺序。
+1. 使用[Markdown 记法](/docs/hugo/content-management/07-shortcodes/#notation)调用的短代码在 Markdown 渲染器之前执行，按文档顺序。
 2. Markdown 渲染器运行。
-3. 使用[标准记法](https://gohugo.io/content-management/shortcodes/#notation)调用的短代码在 Markdown 渲染器之后执行，按文档顺序。
+3. 使用[标准记法](/docs/hugo/content-management/07-shortcodes/#notation)调用的短代码在 Markdown 渲染器之后执行，按文档顺序。
 
 这意味着，一个使用标准记法调用、在文档中靠前出现的短代码，仍然会在一个使用 Markdown 记法调用、靠后出现的短代码之后执行。
 
-在每个阶段内，同一嵌套层级的短代码按文档顺序从上到下执行。当短代码嵌套时，Hugo 从内向外渲染它们：每个嵌套短代码都在其父级之前执行。父级将所有嵌套短代码的完整渲染输出作为其 [`Inner`](https://gohugo.io/methods/shortcode/inner/) 内容接收。
+在每个阶段内，同一嵌套层级的短代码按文档顺序从上到下执行。当短代码嵌套时，Hugo 从内向外渲染它们：每个嵌套短代码都在其父级之前执行。父级将所有嵌套短代码的完整渲染输出作为其 [`Inner`](/docs/hugo/methods/shortcode/inner/) 内容接收。
 
 例如，给定：
 
@@ -391,7 +391,7 @@ Hugo 按如下顺序渲染：
 
 ## 检测
 
-[`HasShortcode`](https://gohugo.io/methods/page/hasshortcode/) 方法允许你检查某个页面上是否调用了特定短代码。例如，考虑一个自定义的 `audio` 短代码：
+[`HasShortcode`](/docs/hugo/methods/page/hasshortcode/) 方法允许你检查某个页面上是否调用了特定短代码。例如，考虑一个自定义的 `audio` 短代码：
 
 content/example.md
 

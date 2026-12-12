@@ -18,7 +18,7 @@ weight: 10
 
 ## 用法
 
-`math.Div` 函数返回第一个数字除以一个或多个后续数字的结果。若其中任意数字是 [`float`](https://gohugo.io/quick-reference/glossary/#float)，结果为 `float`。否则函数执行整数除法，并去掉结果的小数部分。
+`math.Div` 函数返回第一个数字除以一个或多个后续数字的结果。若其中任意数字是 [`float`](/docs/hugo/quick-reference/05-glossary/#float)，结果为 `float`。否则函数执行整数除法，并去掉结果的小数部分。
 
 ## 示例
 

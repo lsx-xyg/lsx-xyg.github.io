@@ -14,7 +14,7 @@ title: "ByParam"
 
 如果给定参数不在 front matter 中，Hugo 会使用项目配置中对应的参数（如果存在）。
 
-使用 `ByParam` 方法按自定义字段排序。要按保留字段排序，请使用相应的排序方法，如 [`ByWeight`](https://gohugo.io/methods/pages/byweight/)，或把相应 `Page` 方法的名称传给 [`collections.Sort`](https://gohugo.io/functions/collections/sort/) 函数。
+使用 `ByParam` 方法按自定义字段排序。要按保留字段排序，请使用相应的排序方法，如 [`ByWeight`](/docs/hugo/methods/pages/byweight/)，或把相应 `Page` 方法的名称传给 [`collections.Sort`](/docs/hugo/functions/collections/sort/) 函数。
 
 自 [v0.169.0](https://github.com/gohugoio/hugo/releases/tag/v0.169.0) 起已弃用
 

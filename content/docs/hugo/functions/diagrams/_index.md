@@ -8,7 +8,7 @@ weight: 29
 
 从 GoAT 标记生成 SVG 图表。
 
-本组共 1 个函数。官方同组函数另见 [Hugo 文档 functions/diagrams](https://gohugo.io/functions/diagrams/)。
+本组共 1 个函数。官方同组函数另见 [Hugo 文档 functions/diagrams](/docs/hugo/functions/diagrams/)。
 
 | 函数 |
 | --- |

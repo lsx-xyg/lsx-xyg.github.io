@@ -12,7 +12,7 @@ title: "LinkTitle"
 返回值
 :   string
 
-`LinkTitle` 方法返回 front matter 中定义的 `linkTitle` 字段，若未定义则回退到 [`Title`](https://gohugo.io/methods/page/title/) 方法返回的值。
+`LinkTitle` 方法返回 front matter 中定义的 `linkTitle` 字段，若未定义则回退到 [`Title`](/docs/hugo/methods/page/title/) 方法返回的值。
 
 content/articles/healthy-desserts.md
 

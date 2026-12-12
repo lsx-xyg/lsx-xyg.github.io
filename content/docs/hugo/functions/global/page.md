@@ -17,7 +17,7 @@ weight: 1
 
 `page` 函数返回传给顶层模板的 `Page` 对象，可在任意上下文中访问。
 
-不要在短代码、由短代码调用的局部模板，以及被 [`partials.IncludeCached`](https://gohugo.io/functions/partials/includecached/) 函数缓存的局部模板中使用全局 `page` 函数，原因见[示例](https://gohugo.io/functions/global/page/#examples)。
+不要在短代码、由短代码调用的局部模板，以及被 [`partials.IncludeCached`](/docs/hugo/functions/partials/includecached/) 函数缓存的局部模板中使用全局 `page` 函数，原因见[示例](/docs/hugo/functions/global/page/#examples)。
 
 Hugo 把 `Page` 对象作为数据上下文传给顶层模板，因此在模板中可以用 `.` 访问当前页面：
 
@@ -27,7 +27,7 @@ layouts/page.html
 {{ .Title }}
 ```
 
-但[局部模板](https://gohugo.io/quick-reference/glossary/#partial-template)只能拿到传给它的数据。要在局部模板中访问 `Page` 对象，必须显式传入：或作为上下文，或与其他值一起放进映射。
+但[局部模板](/docs/hugo/quick-reference/05-glossary/#partial-template)只能拿到传给它的数据。要在局部模板中访问 `Page` 对象，必须显式传入：或作为上下文，或与其他值一起放进映射。
 
 把 `Page` 对象作为上下文传入：
 
@@ -137,6 +137,6 @@ layouts/section.html
 {{ end }}
 ```
 
-调用 [`Summary`](https://gohugo.io/methods/page/summary/) 方法时，Hugo 会渲染页面内容（含短代码）。此时短代码内的全局 `page` 函数访问的是 section 页面的 `Page` 对象，而不是内容页面。
+调用 [`Summary`](/docs/hugo/methods/page/summary/) 方法时，Hugo 会渲染页面内容（含短代码）。此时短代码内的全局 `page` 函数访问的是 section 页面的 `Page` 对象，而不是内容页面。
 
-如果 Hugo 先渲染 section 页面再渲染内容页面，缓存的内容就是错的，而并发执行让你无法控制渲染顺序。在短代码中，应改用 `Shortcode` 对象的 [`Page`](https://gohugo.io/methods/shortcode/page/) 方法。
+如果 Hugo 先渲染 section 页面再渲染内容页面，缓存的内容就是错的，而并发执行让你无法控制渲染顺序。在短代码中，应改用 `Shortcode` 对象的 [`Page`](/docs/hugo/methods/shortcode/page/) 方法。

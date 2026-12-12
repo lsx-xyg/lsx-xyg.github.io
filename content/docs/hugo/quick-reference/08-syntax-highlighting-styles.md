@@ -11,9 +11,9 @@ weight: 8
 
 Hugo 提供了几种给代码示例添加语法高亮的方式：
 
-- 在模板中使用 [`transform.Highlight`](https://gohugo.io/functions/transform/highlight/) 函数
-- 对任意[内容格式](https://gohugo.io/quick-reference/glossary/#content-format)使用 [`highlight`](https://gohugo.io/shortcodes/highlight/) 短代码
-- 在 Markdown 内容格式中使用[围栏代码块](https://gohugo.io/content-management/syntax-highlighting/#fenced-code-blocks)
+- 在模板中使用 [`transform.Highlight`](/docs/hugo/functions/transform/highlight/) 函数
+- 对任意[内容格式](/docs/hugo/quick-reference/05-glossary/#content-format)使用 [`highlight`](/docs/hugo/shortcodes/03-highlight/) 短代码
+- 在 Markdown 内容格式中使用[围栏代码块](/docs/hugo/content-management/16-syntax-highlighting/#fenced-code-blocks)
 
 无论用哪种方式，都可以使用下面任意一种语法高亮样式。
 
@@ -41,9 +41,9 @@ markup:
 }
 ```
 
-参见[配置标记（markup）](https://gohugo.io/configuration/markup/#highlight)。
+参见[配置标记（markup）](/docs/hugo/configuration/12-markup/#highlight)。
 
-默认情况下，Hugo 使用内联 CSS 样式应用语法高亮。要改用外部 CSS 文件，请在配置中把 [`noClasses`](https://gohugo.io/configuration/markup/#noclasses) 设为 `false`，然后用 [`hugo gen chromastyles`](https://gohugo.io/commands/hugo_gen_chromastyles/) 命令生成样式表。
+默认情况下，Hugo 使用内联 CSS 样式应用语法高亮。要改用外部 CSS 文件，请在配置中把 [`noClasses`](/docs/hugo/configuration/12-markup/#noclasses) 设为 `false`，然后用 [`hugo gen chromastyles`](/docs/hugo/commands/hugo_gen_chromastyles/) 命令生成样式表。
 
 ## 模式
 
@@ -710,7 +710,7 @@ string = 'foo'
 ### catppuccin-latte
 
 模式：浅色  
-dark mode counterpart: [catppuccin-mocha](https://gohugo.io/quick-reference/syntax-highlighting-styles/#catppuccin-mocha)
+dark mode counterpart: [catppuccin-mocha](/docs/hugo/quick-reference/08-syntax-highlighting-styles/#catppuccin-mocha)
 
 css
 
@@ -809,7 +809,7 @@ string = 'foo'
 ### catppuccin-mocha
 
 模式：深色  
-light mode counterpart: [catppuccin-latte](https://gohugo.io/quick-reference/syntax-highlighting-styles/#catppuccin-latte)
+light mode counterpart: [catppuccin-latte](/docs/hugo/quick-reference/08-syntax-highlighting-styles/#catppuccin-latte)
 
 css
 
@@ -1300,7 +1300,7 @@ string = 'foo'
 ### github
 
 模式：浅色  
-dark mode counterpart: [github-dark](https://gohugo.io/quick-reference/syntax-highlighting-styles/#github-dark)
+dark mode counterpart: [github-dark](/docs/hugo/quick-reference/08-syntax-highlighting-styles/#github-dark)
 
 css
 
@@ -1350,7 +1350,7 @@ string = 'foo'
 ### github-dark
 
 模式：深色  
-light mode counterpart: [github](https://gohugo.io/quick-reference/syntax-highlighting-styles/#github)
+light mode counterpart: [github](/docs/hugo/quick-reference/08-syntax-highlighting-styles/#github)
 
 css
 
@@ -1400,7 +1400,7 @@ string = 'foo'
 ### gruvbox
 
 模式：深色  
-light mode counterpart: [gruvbox-light](https://gohugo.io/quick-reference/syntax-highlighting-styles/#gruvbox-light)
+light mode counterpart: [gruvbox-light](/docs/hugo/quick-reference/08-syntax-highlighting-styles/#gruvbox-light)
 
 css
 
@@ -1450,7 +1450,7 @@ string = 'foo'
 ### gruvbox-light
 
 模式：浅色  
-dark mode counterpart: [gruvbox](https://gohugo.io/quick-reference/syntax-highlighting-styles/#gruvbox)
+dark mode counterpart: [gruvbox](/docs/hugo/quick-reference/08-syntax-highlighting-styles/#gruvbox)
 
 css
 
@@ -1696,7 +1696,7 @@ string = 'foo'
 ### kanagawa-lotus
 
 模式：浅色  
-dark mode counterpart: [kanagawa-wave](https://gohugo.io/quick-reference/syntax-highlighting-styles/#kanagawa-wave)
+dark mode counterpart: [kanagawa-wave](/docs/hugo/quick-reference/08-syntax-highlighting-styles/#kanagawa-wave)
 
 css
 
@@ -1746,7 +1746,7 @@ string = 'foo'
 ### kanagawa-wave
 
 模式：深色  
-light mode counterpart: [kanagawa-lotus](https://gohugo.io/quick-reference/syntax-highlighting-styles/#kanagawa-lotus)
+light mode counterpart: [kanagawa-lotus](/docs/hugo/quick-reference/08-syntax-highlighting-styles/#kanagawa-lotus)
 
 css
 
@@ -1894,7 +1894,7 @@ string = 'foo'
 ### modus-operandi
 
 模式：浅色  
-dark mode counterpart: [modus-vivendi](https://gohugo.io/quick-reference/syntax-highlighting-styles/#modus-vivendi)
+dark mode counterpart: [modus-vivendi](/docs/hugo/quick-reference/08-syntax-highlighting-styles/#modus-vivendi)
 
 css
 
@@ -1944,7 +1944,7 @@ string = 'foo'
 ### modus-vivendi
 
 模式：深色  
-light mode counterpart: [modus-operandi](https://gohugo.io/quick-reference/syntax-highlighting-styles/#modus-operandi)
+light mode counterpart: [modus-operandi](/docs/hugo/quick-reference/08-syntax-highlighting-styles/#modus-operandi)
 
 css
 
@@ -1994,7 +1994,7 @@ string = 'foo'
 ### monokai
 
 模式：深色  
-light mode counterpart: [monokailight](https://gohugo.io/quick-reference/syntax-highlighting-styles/#monokailight)
+light mode counterpart: [monokailight](/docs/hugo/quick-reference/08-syntax-highlighting-styles/#monokailight)
 
 css
 
@@ -2044,7 +2044,7 @@ string = 'foo'
 ### monokailight
 
 模式：浅色  
-dark mode counterpart: [monokai](https://gohugo.io/quick-reference/syntax-highlighting-styles/#monokai)
+dark mode counterpart: [monokai](/docs/hugo/quick-reference/08-syntax-highlighting-styles/#monokai)
 
 css
 
@@ -2388,7 +2388,7 @@ string = 'foo'
 ### paraiso-dark
 
 模式：深色  
-light mode counterpart: [paraiso-light](https://gohugo.io/quick-reference/syntax-highlighting-styles/#paraiso-light)
+light mode counterpart: [paraiso-light](/docs/hugo/quick-reference/08-syntax-highlighting-styles/#paraiso-light)
 
 css
 
@@ -2438,7 +2438,7 @@ string = 'foo'
 ### paraiso-light
 
 模式：浅色  
-dark mode counterpart: [paraiso-dark](https://gohugo.io/quick-reference/syntax-highlighting-styles/#paraiso-dark)
+dark mode counterpart: [paraiso-dark](/docs/hugo/quick-reference/08-syntax-highlighting-styles/#paraiso-dark)
 
 css
 
@@ -2684,7 +2684,7 @@ string = 'foo'
 ### rose-pine
 
 模式：深色  
-light mode counterpart: [rose-pine-dawn](https://gohugo.io/quick-reference/syntax-highlighting-styles/#rose-pine-dawn)
+light mode counterpart: [rose-pine-dawn](/docs/hugo/quick-reference/08-syntax-highlighting-styles/#rose-pine-dawn)
 
 css
 
@@ -2734,7 +2734,7 @@ string = 'foo'
 ### rose-pine-dawn
 
 模式：浅色  
-dark mode counterpart: [rose-pine](https://gohugo.io/quick-reference/syntax-highlighting-styles/#rose-pine)
+dark mode counterpart: [rose-pine](/docs/hugo/quick-reference/08-syntax-highlighting-styles/#rose-pine)
 
 css
 
@@ -2931,7 +2931,7 @@ string = 'foo'
 ### solarized-dark
 
 模式：深色  
-light mode counterpart: [solarized-light](https://gohugo.io/quick-reference/syntax-highlighting-styles/#solarized-light)
+light mode counterpart: [solarized-light](/docs/hugo/quick-reference/08-syntax-highlighting-styles/#solarized-light)
 
 css
 
@@ -3030,7 +3030,7 @@ string = 'foo'
 ### solarized-light
 
 模式：浅色  
-dark mode counterpart: [solarized-dark](https://gohugo.io/quick-reference/syntax-highlighting-styles/#solarized-dark)
+dark mode counterpart: [solarized-dark](/docs/hugo/quick-reference/08-syntax-highlighting-styles/#solarized-dark)
 
 css
 
@@ -3178,7 +3178,7 @@ string = 'foo'
 ### tokyonight-day
 
 模式：浅色  
-dark mode counterpart: [tokyonight-night](https://gohugo.io/quick-reference/syntax-highlighting-styles/#tokyonight-night)
+dark mode counterpart: [tokyonight-night](/docs/hugo/quick-reference/08-syntax-highlighting-styles/#tokyonight-night)
 
 css
 
@@ -3277,7 +3277,7 @@ string = 'foo'
 ### tokyonight-night
 
 模式：深色  
-light mode counterpart: [tokyonight-day](https://gohugo.io/quick-reference/syntax-highlighting-styles/#tokyonight-day)
+light mode counterpart: [tokyonight-day](/docs/hugo/quick-reference/08-syntax-highlighting-styles/#tokyonight-day)
 
 css
 
@@ -3621,7 +3621,7 @@ string = 'foo'
 ### xcode
 
 模式：浅色  
-dark mode counterpart: [xcode-dark](https://gohugo.io/quick-reference/syntax-highlighting-styles/#xcode-dark)
+dark mode counterpart: [xcode-dark](/docs/hugo/quick-reference/08-syntax-highlighting-styles/#xcode-dark)
 
 css
 
@@ -3671,7 +3671,7 @@ string = 'foo'
 ### xcode-dark
 
 模式：深色  
-light mode counterpart: [xcode](https://gohugo.io/quick-reference/syntax-highlighting-styles/#xcode)
+light mode counterpart: [xcode](/docs/hugo/quick-reference/08-syntax-highlighting-styles/#xcode)
 
 css
 

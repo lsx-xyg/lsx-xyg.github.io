@@ -12,7 +12,7 @@ title: "Identifier"
 返回值
 :   string
 
-`Identifier` 方法返回菜单条目的 `identifier` 属性。如果你[自动定义](https://gohugo.io/content-management/menus/#define-automatically)菜单条目，它返回页面的 section。
+`Identifier` 方法返回菜单条目的 `identifier` 属性。如果你[自动定义](/docs/hugo/content-management/11-menus/#define-automatically)菜单条目，它返回页面的 section。
 
 hugo.
 

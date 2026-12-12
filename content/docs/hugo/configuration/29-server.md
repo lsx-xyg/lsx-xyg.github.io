@@ -7,7 +7,7 @@ weight: 29
 
 配置开发服务器。
 
-这些设置专用于 Hugo 的开发服务器，推荐的做法是为开发创建一个专用的[配置目录](https://gohugo.io/configuration/introduction/#configuration-directory)，在其中相应配置服务器。
+这些设置专用于 Hugo 的开发服务器，推荐的做法是为开发创建一个专用的[配置目录](/docs/hugo/configuration/01-introduction/#configuration-directory)，在其中相应配置服务器。
 
 ```
 project/
@@ -20,7 +20,7 @@ project/
 
 ## 默认设置
 
-开发服务器默认把对不存在 URL 的请求重定向到 `/404.html`。详情参见下面的[404 错误](https://gohugo.io/configuration/server/#404-errors)一节。
+开发服务器默认把对不存在 URL 的请求重定向到 `/404.html`。详情参见下面的[404 错误](/docs/hugo/configuration/29-server/#404-errors)一节。
 
 hugo.
 
@@ -74,15 +74,15 @@ server:
 :   （`bool`）即使路径中已有内容，是否强制重定向。
 
 `from`
-:   （`string`）匹配请求 URL 的[glob 模式](https://gohugo.io/quick-reference/glossary/#glob-pattern)。设置 `from`、`fromRe` 或两者都设置。
+:   （`string`）匹配请求 URL 的[glob 模式](/docs/hugo/quick-reference/05-glossary/#glob-pattern)。设置 `from`、`fromRe` 或两者都设置。
 
 `fromHeaders`
 :   [v0.144.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.144.0)
-:   （`map[string]string`）从请求头名称到其值[glob 模式](https://gohugo.io/quick-reference/glossary/#glob-pattern)的映射。请求 URL 和每个列出的头值都必须匹配规则。空映射接受任何请求头。
+:   （`map[string]string`）从请求头名称到其值[glob 模式](/docs/hugo/quick-reference/05-glossary/#glob-pattern)的映射。请求 URL 和每个列出的头值都必须匹配规则。空映射接受任何请求头。
 
 `fromRe`
 :   [v0.144.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.144.0)
-:   （`string`）用于匹配请求 URL 的[正则表达式](https://gohugo.io/quick-reference/glossary/#regular-expression)。如果你同时设置了 `from` 和 `fromRe`，URL 可以匹配任一模式。正则表达式的捕获组在 `to` 字段中以 `$1`、`$2` 等形式访问。
+:   （`string`）用于匹配请求 URL 的[正则表达式](/docs/hugo/quick-reference/05-glossary/#regular-expression)。如果你同时设置了 `from` 和 `fromRe`，URL 可以匹配任一模式。正则表达式的捕获组在 `to` 字段中以 `$1`、`$2` 等形式访问。
 
 `status`
 :   （`string`）用于重定向的 HTTP 状态码。状态码 200 会触发 URL 重写。

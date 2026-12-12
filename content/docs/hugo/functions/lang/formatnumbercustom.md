@@ -17,7 +17,7 @@ weight: 4
 
 `lang.FormatNumberCustom` 函数返回 `NUMBER` 的数值表示，四舍五入到 `PRECISION` 位小数，并使用 `FORMAT` 中定义的负号、小数分隔符和分组分隔符。函数对恰好一半的值采用远离零的舍入方式，因此 `PRECISION` 为 `0` 时，`1.5` 变成 `2`，`-1.5` 变成 `-2`。
 
-结果与当前语言和区域无关。要按当前语言和区域格式化数字，请改用 [`lang.FormatNumber`](https://gohugo.io/functions/lang/formatnumber/) 函数。
+结果与当前语言和区域无关。要按当前语言和区域格式化数字，请改用 [`lang.FormatNumber`](/docs/hugo/functions/lang/formatnumber/) 函数。
 
 ## 参数
 

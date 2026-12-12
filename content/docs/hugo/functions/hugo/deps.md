@@ -15,7 +15,7 @@ weight: 5
 
 ## 用法
 
-`hugo.Deps` 函数返回项目所依赖的[模块](https://gohugo.io/quick-reference/glossary/#module)切片，其中也包含主题。
+`hugo.Deps` 函数返回项目所依赖的[模块](/docs/hugo/quick-reference/05-glossary/#module)切片，其中也包含主题。
 
 对切片中的每个 `hugo.Dependency` 对象使用以下方法：
 

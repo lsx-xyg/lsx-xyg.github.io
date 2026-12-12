@@ -19,8 +19,8 @@ weight: 9
 
 可用本函数创建唯一值，例如：
 
-- 传给 [`fmt.Warnf`](https://gohugo.io/functions/fmt/warnf/) 函数的消息；否则该函数会抑制重复消息。
-- 传给 [`resources.ExecuteAsTemplate`](https://gohugo.io/functions/resources/executeastemplate/) 函数的目标路径；否则以不同上下文调用时，该函数会返回缓存的资源。
+- 传给 [`fmt.Warnf`](/docs/hugo/functions/fmt/warnf/) 函数的消息；否则该函数会抑制重复消息。
+- 传给 [`resources.ExecuteAsTemplate`](/docs/hugo/functions/resources/executeastemplate/) 函数的目标路径；否则以不同上下文调用时，该函数会返回缓存的资源。
 
 由于 Hugo 并发渲染页面，给定页面模板中返回的值会在不同构建之间变化。不能用本函数为每个页面分配静态标识符。
 

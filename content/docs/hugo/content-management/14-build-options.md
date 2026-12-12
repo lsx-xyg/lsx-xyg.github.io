@@ -53,10 +53,10 @@ build:
     - `never`：不把页面包含在*任何*页面集合中。
 
 `publishResources`
-:   适用于[页面包](https://gohugo.io/content-management/organization/#page-bundles)，决定是否发布关联的[页面资源](https://gohugo.io/content-management/page-resources/)。指定以下之一：
+:   适用于[页面包](/docs/hugo/content-management/04-organization/#page-bundles)，决定是否发布关联的[页面资源](/docs/hugo/content-management/05-page-resources/)。指定以下之一：
 
     - `true`：总是发布资源。这是默认值。
-    - `false`：只有当模板调用资源的 [`Permalink`](https://gohugo.io/methods/resource/permalink/)、[`RelPermalink`](https://gohugo.io/methods/resource/relpermalink/) 或 [`Publish`](https://gohugo.io/methods/resource/publish/) 方法，或把它传给 [`resources.Publish`](https://gohugo.io/functions/resources/publish/) 函数时，才发布该资源。
+    - `false`：只有当模板调用资源的 [`Permalink`](/docs/hugo/methods/resource/permalink/)、[`RelPermalink`](/docs/hugo/methods/resource/relpermalink/) 或 [`Publish`](/docs/hugo/methods/resource/publish/) 方法，或把它传给 [`resources.Publish`](/docs/hugo/functions/resources/publish/) 函数时，才发布该资源。
 
 `render`
 :   何时渲染页面。指定以下之一：
@@ -65,7 +65,7 @@ build:
     - `link`：不把页面渲染到磁盘，但分配 `Permalink` 和 `RelPermalink` 值。
     - `never`：从不把页面渲染到磁盘，并把它排除在所有页面集合之外。
 
-[`Page.GetPage`](https://gohugo.io/methods/page/getpage/) 和 [`Site.GetPage`](https://gohugo.io/methods/site/getpage/) 方法返回任意页面，无论其构建选项如何。
+[`Page.GetPage`](/docs/hugo/methods/page/getpage/) 和 [`Site.GetPage`](/docs/hugo/methods/site/getpage/) 方法返回任意页面，无论其构建选项如何。
 
 ## 无头页面
 

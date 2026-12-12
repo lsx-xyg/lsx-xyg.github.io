@@ -41,4 +41,4 @@ hugo list future [flags] [args]
 
 ### 另请参见
 
-- [hugo list](https://gohugo.io/commands/hugo_list/) - 列出内容
+- [hugo list](/docs/hugo/commands/hugo_list/) - 列出内容

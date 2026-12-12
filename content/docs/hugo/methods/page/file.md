@@ -12,7 +12,7 @@ title: "File"
 返回值
 :   hugolib.fileInfo
 
-默认情况下，并非所有页面都由文件支撑，包括顶层[section 页面](https://gohugo.io/quick-reference/glossary/#section-page)、[分类法页面](https://gohugo.io/quick-reference/glossary/#taxonomy-page)和[术语页面](https://gohugo.io/quick-reference/glossary/#term-page)。按定义，当文件不存在时无法检索文件信息。
+默认情况下，并非所有页面都由文件支撑，包括顶层[section 页面](/docs/hugo/quick-reference/05-glossary/#section-page)、[分类法页面](/docs/hugo/quick-reference/05-glossary/#taxonomy-page)和[术语页面](/docs/hugo/quick-reference/05-glossary/#term-page)。按定义，当文件不存在时无法检索文件信息。
 
 要用文件支撑上面某个页面，请在对应目录中创建一个 `_index.md` 文件。例如：
 
@@ -78,7 +78,7 @@ content/
     ```
 
 `IsContentAdapter`
-:   (`bool`) 报告该文件是否为[内容适配器](https://gohugo.io/content-management/content-adapters/)。
+:   (`bool`) 报告该文件是否为[内容适配器](/docs/hugo/content-management/20-content-adapters/)。
 
     ```
     {{ with .File }}

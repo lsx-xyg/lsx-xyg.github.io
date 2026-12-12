@@ -17,7 +17,7 @@ weight: 6
 
 ## 用法
 
-`reflect.IsResource` 函数报告给定值是否为 `Resource` 对象。对任何[资源](https://gohugo.io/quick-reference/glossary/#resource)（不论其[资源类型](https://gohugo.io/quick-reference/glossary/#resource-type)）以及任何 `Page` 对象，函数都返回 `true`。
+`reflect.IsResource` 函数报告给定值是否为 `Resource` 对象。对任何[资源](/docs/hugo/quick-reference/05-glossary/#resource)（不论其[资源类型](/docs/hugo/quick-reference/05-glossary/#resource-type)）以及任何 `Page` 对象，函数都返回 `true`。
 
 ## 示例
 

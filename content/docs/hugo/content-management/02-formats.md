@@ -22,9 +22,9 @@ content/
     └── post-6.html
 ```
 
-无论使用哪种内容格式，所有内容都必须有 [front matter](https://gohugo.io/content-management/front-matter/)，最好同时包含 `title` 和 `date`。
+无论使用哪种内容格式，所有内容都必须有 [front matter](/docs/hugo/content-management/03-front-matter/)，最好同时包含 `title` 和 `date`。
 
-Hugo 根据 front matter 中的 `markup` 标识符选择内容渲染器，找不到时回退到文件扩展名。参见下面的[分类](https://gohugo.io/content-management/formats/#classification)表，了解标记标识符和已识别文件扩展名的列表。
+Hugo 根据 front matter 中的 `markup` 标识符选择内容渲染器，找不到时回退到文件扩展名。参见下面的[分类](/docs/hugo/content-management/02-formats/#classification)表，了解标记标识符和已识别文件扩展名的列表。
 
 ## 格式
 
@@ -34,41 +34,41 @@ Hugo 支持以下内容格式。
 
 用 [Markdown](https://daringfireball.net/projects/markdown/) 创建内容，前面加上 front matter。
 
-Markdown 是 Hugo 的默认内容格式。Hugo 使用 [Goldmark](https://github.com/yuin/goldmark) 原生地把 Markdown 渲染为 HTML。Goldmark 速度快，符合 [CommonMark](https://spec.commonmark.org/current/) 和 [GitHub Flavored Markdown](https://github.github.com/gfm/) 规范。你可以在[项目配置](https://gohugo.io/configuration/markup/#goldmark)中配置 Goldmark。
+Markdown 是 Hugo 的默认内容格式。Hugo 使用 [Goldmark](https://github.com/yuin/goldmark) 原生地把 Markdown 渲染为 HTML。Goldmark 速度快，符合 [CommonMark](https://spec.commonmark.org/current/) 和 [GitHub Flavored Markdown](https://github.github.com/gfm/) 规范。你可以在[项目配置](/docs/hugo/configuration/12-markup/#goldmark)中配置 Goldmark。
 
 Hugo 提供自定义 Markdown 功能，包括：
 
-[属性](https://gohugo.io/content-management/markdown-attributes/)
+[属性](/docs/hugo/content-management/15-markdown-attributes/)
 :   把 `class` 和 `id` 等 HTML 属性应用到 Markdown 图片和块级元素，包括块引用、围栏代码块、标题、水平线、列表、段落和表格。
 
-[扩展](https://gohugo.io/configuration/markup/#extensions)
+[扩展](/docs/hugo/configuration/12-markup/#extensions)
 :   利用内置的 Markdown 扩展来创建表格、定义列表、脚注、任务列表、插入文本、标记文本、下标、上标等。
 
-[数学](https://gohugo.io/content-management/mathematics/)
+[数学](/docs/hugo/content-management/18-mathematics/)
 :   使用 LaTeX 标记在 Markdown 中包含数学方程和表达式。
 
-[渲染钩子](https://gohugo.io/render-hooks/introduction/)
+[渲染钩子](/docs/hugo/render-hooks/01-introduction/)
 :   在渲染围栏代码块、标题、图片和链接时覆盖 Markdown 到 HTML 的转换。例如，把每个独立图片渲染为 HTML `figure` 元素。
 
 ### HTML
 
 用 [HTML](https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Creating_the_content) 创建内容，前面加上 front matter。内容通常是你会放在 HTML 文档 `body` 或 `main` 元素内的东西。
 
-HTML 内容格式默认被禁止。参见 [`security.allowContent`](https://gohugo.io/configuration/security/#allowcontent)。
+HTML 内容格式默认被禁止。参见 [`security.allowContent`](/docs/hugo/configuration/27-security/#allowcontent)。
 
 ### Emacs Org Mode
 
-用 [Emacs Org Mode](https://orgmode.org/) 格式创建内容，前面加上 front matter。你可以用 Org Mode 关键字作为 front matter。参见[细节](https://gohugo.io/content-management/front-matter/#emacs-org-mode)。
+用 [Emacs Org Mode](https://orgmode.org/) 格式创建内容，前面加上 front matter。你可以用 Org Mode 关键字作为 front matter。参见[细节](/docs/hugo/content-management/03-front-matter/#emacs-org-mode)。
 
-Emacs Org Mode 内容格式默认被禁止。参见 [`security.allowContent`](https://gohugo.io/configuration/security/#allowcontent)。
+Emacs Org Mode 内容格式默认被禁止。参见 [`security.allowContent`](/docs/hugo/configuration/27-security/#allowcontent)。
 
 ### AsciiDoc
 
 用 [AsciiDoc](https://asciidoc.org/) 格式创建内容，前面加上 front matter。Hugo 使用 `asciidoctor` 可执行文件把 AsciiDoc 内容渲染为 HTML。你必须安装 `asciidoctor` 及其依赖（Ruby）才能渲染 AsciiDoc 内容格式。
 
-Hugo 的默认安全策略不允许执行 `asciidoctor` 二进制文件。你必须把它加入项目配置中的 [`security.exec.allow`](https://gohugo.io/configuration/security/#execallow) 列表。
+Hugo 的默认安全策略不允许执行 `asciidoctor` 二进制文件。你必须把它加入项目配置中的 [`security.exec.allow`](/docs/hugo/configuration/27-security/#execallow) 列表。
 
-你可以在[项目配置](https://gohugo.io/configuration/markup/#asciidoc)中配置 AsciiDoc 渲染器。
+你可以在[项目配置](/docs/hugo/configuration/12-markup/#asciidoc)中配置 AsciiDoc 渲染器。
 
 在默认配置下，Hugo 调用 `asciidoctor` 可执行文件时传入这些 CLI 标志：
 
@@ -86,7 +86,7 @@ hugo build --logLevel info
 
 用 [Pandoc](https://pandoc.org/MANUAL.html#pandocs-markdown) 格式创建内容，前面加上 front matter。Hugo 使用 `pandoc` 可执行文件把 Pandoc 内容渲染为 HTML。你必须安装 `pandoc` 才能渲染 Pandoc 内容格式。
 
-Hugo 的默认安全策略不允许执行 `pandoc` 二进制文件。你必须把它加入项目配置中的 [`security.exec.allow`](https://gohugo.io/configuration/security/#execallow) 列表。
+Hugo 的默认安全策略不允许执行 `pandoc` 二进制文件。你必须把它加入项目配置中的 [`security.exec.allow`](/docs/hugo/configuration/27-security/#execallow) 列表。
 
 Hugo 调用 `pandoc` 可执行文件时传入的 CLI 标志取决于安装的 Pandoc 版本。
 
@@ -132,7 +132,7 @@ This is another citation: [@WatsonCrick1953, p. 33]
 
 用 [reStructuredText](https://docutils.sourceforge.io/rst.html) 格式创建内容，前面加上 front matter。Hugo 使用 [Docutils](https://docutils.sourceforge.io/)（特别是 `rst2html`）把 reStructuredText 内容渲染为 HTML。你必须安装 Docutils 及其依赖（Python）才能渲染 reStructuredText 内容格式。
 
-Hugo 的默认安全策略不允许执行 `rst2html` 二进制文件。你必须把它加入项目配置中的 [`security.exec.allow`](https://gohugo.io/configuration/security/#execallow) 列表。
+Hugo 的默认安全策略不允许执行 `rst2html` 二进制文件。你必须把它加入项目配置中的 [`security.exec.allow`](/docs/hugo/configuration/27-security/#execallow) 列表。
 
 Hugo 调用 `rst2html` 可执行文件时传入这些 CLI 标志：
 

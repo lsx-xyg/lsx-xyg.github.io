@@ -30,7 +30,7 @@ weight: 18
 
 ## 参数
 
-内边距值的数量决定每个值作用于哪些边缘，详见[用法](https://gohugo.io/functions/images/padding/#usage)。
+内边距值的数量决定每个值作用于哪些边缘，详见[用法](/docs/hugo/functions/images/padding/#usage)。
 
 `V1`
 :   （`int`）第一个内边距值，单位为像素。
@@ -53,7 +53,7 @@ weight: 18
 {{ $filter := images.Padding 20 40 "#976941" }}
 ```
 
-通过 [`images.Filter`](https://gohugo.io/functions/images/filter/) 函数应用滤镜：
+通过 [`images.Filter`](/docs/hugo/functions/images/filter/) 函数应用滤镜：
 
 ```
 {{ with resources.Get "images/original.jpg" }}
@@ -63,7 +63,7 @@ weight: 18
 {{ end }}
 ```
 
-通过 `Resource` 对象的 [`Filter`](https://gohugo.io/methods/resource/filter/) 方法应用滤镜：
+通过 `Resource` 对象的 [`Filter`](/docs/hugo/methods/resource/filter/) 方法应用滤镜：
 
 ```
 {{ with resources.Get "images/original.jpg" }}
@@ -81,7 +81,7 @@ weight: 18
 
 ![锡安国家公园](https://gohugo.io/images/examples/zion-national-park_hu_caf966b40f0fa976.jpg)
 
-把 [`Colors`](https://gohugo.io/methods/resource/colors/) 方法返回的图像最主要的颜色之一用作画布颜色：
+把 [`Colors`](/docs/hugo/methods/resource/colors/) 方法返回的图像最主要的颜色之一用作画布颜色：
 
 ```
 {{ with resources.Get "images/original.jpg" }}

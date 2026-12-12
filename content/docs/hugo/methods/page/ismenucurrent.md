@@ -25,6 +25,6 @@ title: "IsMenuCurrent"
 {{ end }}
 ```
 
-完整示例参见[菜单模板](https://gohugo.io/templates/menu/#example)。
+完整示例参见[菜单模板](/docs/hugo/templates/07-menu/#example)。
 
 使用此方法时，你必须在 front matter 中定义菜单条目，或在项目配置中定义菜单条目时指定 `pageRef` 属性。

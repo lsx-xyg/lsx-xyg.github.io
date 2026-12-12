@@ -8,7 +8,7 @@ weight: 16
 
 数字、货币、百分比格式化，页面集合合并与 i18n 翻译。
 
-本组共 7 个函数。官方同组函数另见 [Hugo 文档 functions/lang](https://gohugo.io/functions/lang/)。
+本组共 7 个函数。官方同组函数另见 [Hugo 文档 functions/lang](/docs/hugo/functions/lang/)。
 
 | 函数 |
 | --- |

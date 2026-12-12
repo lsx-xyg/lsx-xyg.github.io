@@ -8,7 +8,7 @@ weight: 9
 
 语法高亮、Markdown 与 HTML 互转、转义、数学渲染、数据序列化解析。
 
-本组共 14 个函数。官方同组函数另见 [Hugo 文档 functions/transform](https://gohugo.io/functions/transform/)。
+本组共 14 个函数。官方同组函数另见 [Hugo 文档 functions/transform](/docs/hugo/functions/transform/)。
 
 | 函数 |
 | --- |

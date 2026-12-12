@@ -22,7 +22,7 @@ weight: 1
 
 Go [`fmt`](https://pkg.go.dev/fmt) 包的文档说明了格式串的结构与内容。
 
-若希望某些错误可以被屏蔽，请改用 [`fmt.Erroridf`](https://gohugo.io/functions/fmt/erroridf/) 函数。
+若希望某些错误可以被屏蔽，请改用 [`fmt.Erroridf`](/docs/hugo/functions/fmt/erroridf/) 函数。
 
 ## 示例
 

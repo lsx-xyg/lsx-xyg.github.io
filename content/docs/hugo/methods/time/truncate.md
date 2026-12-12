@@ -12,7 +12,7 @@ title: "Truncate"
 返回值
 :   time.Time
 
-`Truncate` 方法把 TIME 当作自[零时刻](https://gohugo.io/quick-reference/glossary/#zero-time)起的绝对持续时间进行操作，而不是时间的表示形式。如果 DURATION 是一小时的整数倍，根据时区的不同，`Truncate` 可能返回分钟非零的时间。
+`Truncate` 方法把 TIME 当作自[零时刻](/docs/hugo/quick-reference/05-glossary/#zero-time)起的绝对持续时间进行操作，而不是时间的表示形式。如果 DURATION 是一小时的整数倍，根据时区的不同，`Truncate` 可能返回分钟非零的时间。
 
 ```
 {{ $t := time.AsTime "2023-01-27T23:44:58-08:00" }}

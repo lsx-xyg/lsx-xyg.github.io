@@ -17,7 +17,7 @@ weight: 3
 
 `templates.Exists` 函数报告相对于 `layouts` 目录的给定路径上是否存在模板文件。`PATH` 中要包含文件扩展名，例如 `_partials/footer.html`。
 
-函数会搜索[统一文件系统](https://gohugo.io/quick-reference/glossary/#unified-file-system)的 `layouts` 目录，以及[内嵌模板](https://gohugo.io/quick-reference/glossary/#embedded-template)。
+函数会搜索[统一文件系统](/docs/hugo/quick-reference/05-glossary/#unified-file-system)的 `layouts` 目录，以及[内嵌模板](/docs/hugo/quick-reference/05-glossary/#embedded-template)。
 
 可以在调用模板之前先用它做检查，例如模板路径是由页面数据拼出来的时候。
 

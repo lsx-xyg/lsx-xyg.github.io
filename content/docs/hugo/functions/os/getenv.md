@@ -22,7 +22,7 @@ weight: 2
 
 默认情况下，Hugo 只允许访问 `CI` 环境变量以及任何以 `HUGO_` 开头的环境变量。访问其他环境变量会导致构建失败。
 
-要允许访问其他环境变量，请在[安全配置](https://gohugo.io/configuration/security/)中设置 `getenv`。该设置会替换默认列表，所以要保留默认模式才能继续访问那些环境变量。例如，在允许默认变量的同时再允许访问 `HOME` 和 `USER`：
+要允许访问其他环境变量，请在[安全配置](/docs/hugo/configuration/27-security/)中设置 `getenv`。该设置会替换默认列表，所以要保留默认模式才能继续访问那些环境变量。例如，在允许默认变量的同时再允许访问 `HOME` 和 `USER`：
 
 ```
 security:

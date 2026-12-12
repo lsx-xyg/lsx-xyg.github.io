@@ -165,7 +165,7 @@ main "$@"
 ```
 
 Step 3
-:   在本地 Git 仓库根目录的项目配置文件中，把图像缓存位置设为 [`cacheDir`](https://gohugo.io/configuration/all/#cachedir)，如下所示。
+:   在本地 Git 仓库根目录的项目配置文件中，把图像缓存位置设为 [`cacheDir`](/docs/hugo/configuration/02-all/#cachedir)，如下所示。
 
     hugo.
 
@@ -197,7 +197,7 @@ caches:
 }
 ```
 
-    更多信息参见[配置文件缓存](https://gohugo.io/configuration/caches/)。
+    更多信息参见[配置文件缓存](/docs/hugo/configuration/04-caches/)。
 
 Step 4
 :   把改动提交到本地 Git 仓库并推送到 GitHub 仓库。
@@ -251,7 +251,7 @@ Step 12
 
 ## 构建缓存
 
-[步骤 2](#step-2) 中展示的构建脚本会把 Hugo 的 [`cacheDir`](https://gohugo.io/configuration/all/#cachedir) 设为 Cloudflare 构建缓存所要求的路径，而该缓存默认是禁用的。要启用 Cloudflare 构建缓存，你必须完成两步。
+[步骤 2](#step-2) 中展示的构建脚本会把 Hugo 的 [`cacheDir`](/docs/hugo/configuration/02-all/#cachedir) 设为 Cloudflare 构建缓存所要求的路径，而该缓存默认是禁用的。要启用 Cloudflare 构建缓存，你必须完成两步。
 
 首先，你的项目必须在项目根目录同时拥有 `package.json` 和 `package-lock.json` 文件。如果你只有 `package.json` 文件，请运行 `npm install` 生成对应的 `package-lock.json` 文件。如果你的项目不需要任何 Node.js 包，请运行 `npm init -y && npm install` 创建这两个文件。
 
@@ -264,7 +264,7 @@ Step 12
 
 ## 定时构建
 
-如果你的站点在构建时使用 [`resources.GetRemote`](https://gohugo.io/functions/resources/getremote/) 获取外部数据，那么该数据在站点构建时会被嵌入静态 HTML。没有定时构建的话，只有有人向仓库提交代码时数据才会刷新。要让内容保持最新，你可以创建一个 Cloudflare 部署钩子，并从 GitHub Actions 工作流中调用它，从而按计划触发重新构建。
+如果你的站点在构建时使用 [`resources.GetRemote`](/docs/hugo/functions/resources/getremote/) 获取外部数据，那么该数据在站点构建时会被嵌入静态 HTML。没有定时构建的话，只有有人向仓库提交代码时数据才会刷新。要让内容保持最新，你可以创建一个 Cloudflare 部署钩子，并从 GitHub Actions 工作流中调用它，从而按计划触发重新构建。
 
 Step 1
 :   在 Cloudflare [仪表盘](https://dash.cloudflare.com/)中进入 **Workers & Pages**。选择你的项目，然后导航到 **Settings** > **Builds** > **Deploy Hooks**。点击 **Create deploy hook**，提供一个名称（例如 `github-cron`），并复制生成的 URL。

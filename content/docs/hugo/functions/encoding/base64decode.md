@@ -18,7 +18,7 @@ weight: 1
 
 ## 用法
 
-`encoding.Base64Decode` 函数返回给定内容的 base64 解码结果。如果输入不是合法的 base64，函数会抛出错误。反向操作用 [`encoding.Base64Encode`](https://gohugo.io/functions/encoding/base64encode/) 函数。
+`encoding.Base64Decode` 函数返回给定内容的 base64 解码结果。如果输入不是合法的 base64，函数会抛出错误。反向操作用 [`encoding.Base64Encode`](/docs/hugo/functions/encoding/base64encode/) 函数。
 
 可以用它解码 API 返回的内容。例如 GitHub 的 `https://api.github.com/repos/gohugoio/hugo/readme` 端点返回的响应中，就包含以 base64 编码的仓库 README 文件。
 

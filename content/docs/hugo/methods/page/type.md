@@ -14,13 +14,13 @@ title: "Type"
 
 ## 用法
 
-`Page` 对象上的 `Type` 方法返回给定页面的[内容类型](https://gohugo.io/quick-reference/glossary/#content-type)。内容类型由 front matter 中的 [`type`](https://gohugo.io/content-management/front-matter/#type) 字段定义，如果未定义 `type` 字段，则从顶层目录名推断。对于 `content` 目录根目录中的页面，内容类型为 `page`，除非在 front matter 中定义。
+`Page` 对象上的 `Type` 方法返回给定页面的[内容类型](/docs/hugo/quick-reference/05-glossary/#content-type)。内容类型由 front matter 中的 [`type`](/docs/hugo/content-management/03-front-matter/#type) 字段定义，如果未定义 `type` 字段，则从顶层目录名推断。对于 `content` 目录根目录中的页面，内容类型为 `page`，除非在 front matter 中定义。
 
-在 front matter 中设置 `type` 字段，可把不同 section 的页面分组，或[指定特定模板](https://gohugo.io/templates/lookup-order/#target-a-template)。
+在 front matter 中设置 `type` 字段，可把不同 section 的页面分组，或[指定特定模板](/docs/hugo/templates/02-lookup-order/#target-a-template)。
 
 ## 示例
 
-此示例不受[section](https://gohugo.io/quick-reference/glossary/#section)限制地列出所有图书，使用如下内容结构：
+此示例不受[section](/docs/hugo/quick-reference/05-glossary/#section)限制地列出所有图书，使用如下内容结构：
 
 ```
 content/

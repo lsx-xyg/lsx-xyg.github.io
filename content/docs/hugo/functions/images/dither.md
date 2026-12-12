@@ -20,13 +20,13 @@ weight: 7
 无论使用何种抖动方法，以下建议都有助于获得最佳效果：
 
 - 如果要调整图像大小，请在抖动之前调整。调整已抖动图像的大小会破坏抖动图案。
-- 如果[抖动调色板](https://gohugo.io/functions/images/dither/#colors)是灰度的，请在抖动之前把图像转换为灰度。
+- 如果[抖动调色板](/docs/hugo/functions/images/dither/#colors)是灰度的，请在抖动之前把图像转换为灰度。
 - 把抖动后的图像转换为 GIF 或 PNG 等无损格式。
 
 ## 参数
 
 `OPTIONS`
-:   （`map`）参见[选项](https://gohugo.io/functions/images/dither/#options)。
+:   （`map`）参见[选项](/docs/hugo/functions/images/dither/#options)。
 
 ## 选项
 
@@ -38,7 +38,7 @@ weight: 7
 `method`
 :   （`string`）抖动方法。默认值为 `FloydSteinberg`。[`makeworld-the-better-one/dither`](https://pkg.go.dev/github.com/makeworld-the-better-one/dither/v2#pkg-variables) 包的文档说明了每种抖动方法。
 
-    可使用以下[误差扩散抖动](https://gohugo.io/quick-reference/glossary/#error-diffusion-dithering)方法：
+    可使用以下[误差扩散抖动](/docs/hugo/quick-reference/05-glossary/#error-diffusion-dithering)方法：
 
     - `Atkinson`
     - `Burkes`
@@ -55,7 +55,7 @@ weight: 7
     - `Stucki`
     - `TwoRowSierra`
 
-    或使用以下[有序抖动](https://gohugo.io/quick-reference/glossary/#ordered-dithering)方法：
+    或使用以下[有序抖动](/docs/hugo/quick-reference/05-glossary/#ordered-dithering)方法：
 
     - `ClusteredDot4x4`
     - `ClusteredDot6x6`
@@ -87,7 +87,7 @@ weight: 7
 {{ $filter := images.Dither }}
 ```
 
-通过 [`images.Filter`](https://gohugo.io/functions/images/filter/) 函数应用滤镜：
+通过 [`images.Filter`](/docs/hugo/functions/images/filter/) 函数应用滤镜：
 
 ```
 {{ with resources.Get "images/original.jpg" }}
@@ -97,7 +97,7 @@ weight: 7
 {{ end }}
 ```
 
-通过 `Resource` 对象的 [`Filter`](https://gohugo.io/methods/resource/filter/) 方法应用滤镜：
+通过 `Resource` 对象的 [`Filter`](/docs/hugo/methods/resource/filter/) 方法应用滤镜：
 
 ```
 {{ with resources.Get "images/original.jpg" }}

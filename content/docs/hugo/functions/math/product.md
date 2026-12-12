@@ -15,7 +15,7 @@ weight: 21
 
 ## 用法
 
-`math.Product` 函数返回所有数字的乘积。每个参数可以是数字或数字[切片](https://gohugo.io/quick-reference/glossary/#slice)。
+`math.Product` 函数返回所有数字的乘积。每个参数可以是数字或数字[切片](/docs/hugo/quick-reference/05-glossary/#slice)。
 
 ## 示例
 

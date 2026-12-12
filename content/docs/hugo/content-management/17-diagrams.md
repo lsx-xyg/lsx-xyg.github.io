@@ -30,7 +30,7 @@ Hugo 原生支持 [GoAT](https://github.com/bep/goat) 图表，并带有[内置�
 
 ## Mermaid 图表
 
-Hugo 不提供 Mermaid 图表的内置模板。可用[代码块渲染钩子](https://gohugo.io/render-hooks/code-blocks/)创建自己的模板：
+Hugo 不提供 Mermaid 图表的内置模板。可用[代码块渲染钩子](/docs/hugo/render-hooks/03-code-blocks/)创建自己的模板：
 
 layouts/\_markup/render-codeblock-mermaid.html
 

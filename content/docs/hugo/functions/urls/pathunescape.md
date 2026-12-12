@@ -19,7 +19,7 @@ weight: 7
 
 `urls.PathUnescape` 函数返回把所有百分号编码序列替换为对应未转义字符后的给定字符串。可用它解码 URL 路径中的一个片段。函数不会把加号（`+`）替换为空格。若字符串包含非法的百分号编码序列，构建会失败。
 
-[`urls.PathEscape`](https://gohugo.io/functions/urls/pathescape/) 函数执行相反的转换。
+[`urls.PathEscape`](/docs/hugo/functions/urls/pathescape/) 函数执行相反的转换。
 
 ## 示例
 

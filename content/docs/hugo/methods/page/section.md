@@ -35,7 +35,7 @@ content/
 
 在上面的示例中，“lessons”是顶层 section。
 
-`Section` 方法常与 [`where`](https://gohugo.io/functions/collections/where/) 函数一起用于构建页面集合。
+`Section` 方法常与 [`where`](/docs/hugo/functions/collections/where/) 函数一起用于构建页面集合。
 
 ```
 {{ range where site.RegularPages "Section" "lessons" }}
@@ -43,7 +43,7 @@ content/
 {{ end }}
 ```
 
-这类似于把 [`Type`](https://gohugo.io/methods/page/type/) 方法与 `where` 函数一起使用
+这类似于把 [`Type`](/docs/hugo/methods/page/type/) 方法与 `where` 函数一起使用
 
 ```
 {{ range where site.RegularPages "Type" "lessons" }}

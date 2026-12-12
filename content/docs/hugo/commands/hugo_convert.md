@@ -41,7 +41,7 @@ title: "hugo convert"
 
 ### 另请参见
 
-- [hugo](https://gohugo.io/commands/hugo/) - 构建你的项目
-- [hugo convert toJSON](https://gohugo.io/commands/hugo_convert_tojson/) - 把 front matter 转换为 JSON
-- [hugo convert toTOML](https://gohugo.io/commands/hugo_convert_totoml/) - 把 front matter 转换为 TOML
-- [hugo convert toYAML](https://gohugo.io/commands/hugo_convert_toyaml/) - 把 front matter 转换为 YAML
+- [hugo](/docs/hugo/commands/hugo/) - 构建你的项目
+- [hugo convert toJSON](/docs/hugo/commands/hugo_convert_tojson/) - 把 front matter 转换为 JSON
+- [hugo convert toTOML](/docs/hugo/commands/hugo_convert_totoml/) - 把 front matter 转换为 TOML
+- [hugo convert toYAML](/docs/hugo/commands/hugo_convert_toyaml/) - 把 front matter 转换为 YAML

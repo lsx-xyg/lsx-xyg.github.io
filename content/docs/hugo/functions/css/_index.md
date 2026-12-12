@@ -8,7 +8,7 @@ weight: 15
 
 打包、PostCSS、Sass、Tailwind CSS 与语法高亮样式表。
 
-本组共 7 个函数。官方同组函数另见 [Hugo 文档 functions/css](https://gohugo.io/functions/css/)。
+本组共 7 个函数。官方同组函数另见 [Hugo 文档 functions/css](/docs/hugo/functions/css/)。
 
 | 函数 |
 | --- |

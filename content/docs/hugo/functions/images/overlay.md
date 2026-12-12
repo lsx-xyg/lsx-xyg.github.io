@@ -20,7 +20,7 @@ weight: 17
 ## 参数
 
 `RESOURCE`
-:   （`resource.Resource`）要叠加的图像，可以是[全局资源](https://gohugo.io/quick-reference/glossary/#global-resource)、[页面资源](https://gohugo.io/quick-reference/glossary/#page-resource)或[远程资源](https://gohugo.io/quick-reference/glossary/#remote-resource)。
+:   （`resource.Resource`）要叠加的图像，可以是[全局资源](/docs/hugo/quick-reference/05-glossary/#global-resource)、[页面资源](/docs/hugo/quick-reference/05-glossary/#page-resource)或[远程资源](/docs/hugo/quick-reference/05-glossary/#remote-resource)。
 
 `X`
 :   （`int`）叠加图像左边缘相对于基础图像左边缘的水平偏移，单位为像素。使用负值可让叠加图像的一部分超出左边缘。
@@ -42,7 +42,7 @@ weight: 17
 {{ $filter := images.Overlay $overlay 20 20 }}
 ```
 
-通过 [`images.Filter`](https://gohugo.io/functions/images/filter/) 函数应用滤镜：
+通过 [`images.Filter`](/docs/hugo/functions/images/filter/) 函数应用滤镜：
 
 ```
 {{ with resources.Get "images/original.jpg" }}
@@ -52,7 +52,7 @@ weight: 17
 {{ end }}
 ```
 
-通过 `Resource` 对象的 [`Filter`](https://gohugo.io/methods/resource/filter/) 方法应用滤镜：
+通过 `Resource` 对象的 [`Filter`](/docs/hugo/methods/resource/filter/) 方法应用滤镜：
 
 ```
 {{ with resources.Get "images/original.jpg" }}

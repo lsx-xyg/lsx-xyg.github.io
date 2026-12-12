@@ -5,7 +5,7 @@ weight: 2
 
 # 页面前置元数据
 
-每个页面都可以使用以下 [front matter](https://gohugo.io/content-management/front-matter/) 参数来控制它在主题中的行为。
+每个页面都可以使用以下 [front matter](/docs/hugo/content-management/03-front-matter/) 参数来控制它在主题中的行为。
 
 **YAML**
 

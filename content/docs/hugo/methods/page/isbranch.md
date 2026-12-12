@@ -14,7 +14,7 @@ title: "IsBranch"
 
 [v0.163.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.163.0)
 
-*branch* 是[页面类型](https://gohugo.io/quick-reference/glossary/#page-kind)为 `home`、`section`、`taxonomy` 或 `term` 的[*节点*](https://gohugo.io/quick-reference/glossary/#node)。branch 可以有后代。
+*branch* 是[页面类型](/docs/hugo/quick-reference/05-glossary/#page-kind)为 `home`、`section`、`taxonomy` 或 `term` 的[*节点*](/docs/hugo/quick-reference/05-glossary/#node)。branch 可以有后代。
 
 ```
 content/

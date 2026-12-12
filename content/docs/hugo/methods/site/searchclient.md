@@ -16,11 +16,11 @@ title: "SearchClient"
 
 ## 用法
 
-`Site` 对象上的 `SearchClient` 方法返回当前站点内置的 JavaScript 搜索客户端[资源](https://gohugo.io/quick-reference/glossary/#resource)，若[搜索](https://gohugo.io/configuration/search/)被禁用则返回 `nil`。
+`Site` 对象上的 `SearchClient` 方法返回当前站点内置的 JavaScript 搜索客户端[资源](/docs/hugo/quick-reference/05-glossary/#resource)，若[搜索](/docs/hugo/configuration/26-search/)被禁用则返回 `nil`。
 
 内置搜索处于实验阶段。该功能会保留，但配置设置和 JavaScript 客户端 API 在稳定前可能会变化。
 
-每个站点都会获得一个 ES 模块，该模块预配置了对应站点的语言词干分析器和搜索索引路径。当你调用模块的 `RelPermalink` 或 `Permalink` 方法时，Hugo 会延迟发布该模块，你可以用[资源流水线](https://gohugo.io/quick-reference/glossary/#asset-pipeline)函数（如 `resources.Minify` 和 `resources.Fingerprint`）对它进行变换。
+每个站点都会获得一个 ES 模块，该模块预配置了对应站点的语言词干分析器和搜索索引路径。当你调用模块的 `RelPermalink` 或 `Permalink` 方法时，Hugo 会延迟发布该模块，你可以用[资源流水线](/docs/hugo/quick-reference/05-glossary/#asset-pipeline)函数（如 `resources.Minify` 和 `resources.Fingerprint`）对它进行变换。
 
 该模块导出一个 `createSearch` 函数，返回一个具有以下方法的客户端对象：
 

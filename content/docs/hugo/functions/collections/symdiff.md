@@ -26,7 +26,7 @@ weight: 24
 {{ collections.SymDiff (slice 1 2 3) (slice 3 4) }} → [4 1 2]
 ```
 
-使用[链式管道](https://gohugo.io/quick-reference/glossary/#chained-pipeline)：
+使用[链式管道](/docs/hugo/quick-reference/05-glossary/#chained-pipeline)：
 
 ```
 {{ slice 1 2 3 | collections.SymDiff (slice 3 4) }} → [1 2 4]

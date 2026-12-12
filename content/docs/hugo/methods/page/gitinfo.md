@@ -44,13 +44,13 @@ enableGitInfo = true
 }
 ```
 
-当你把 [`enableGitInfo`](https://gohugo.io/configuration/all/#enablegitinfo) 设为 `true` 时，每个内容页面的最后修改日期会自动成为该文件最后一次提交的 Author Date。
+当你把 [`enableGitInfo`](/docs/hugo/configuration/02-all/#enablegitinfo) 设为 `true` 时，每个内容页面的最后修改日期会自动成为该文件最后一次提交的 Author Date。
 
-这是可配置的。参见[详情](https://gohugo.io/configuration/front-matter/#dates)。
+这是可配置的。参见[详情](/docs/hugo/configuration/08-front-matter/#dates)。
 
 ## 作用域
 
-提交元数据适用于存储在本地仓库中的内容，以及由[模块](https://gohugo.io/quick-reference/glossary/#module)提供的内容。
+提交元数据适用于存储在本地仓库中的内容，以及由[模块](/docs/hugo/quick-reference/05-glossary/#module)提供的内容。
 
 ### 本地内容
 
@@ -65,7 +65,7 @@ Hugo 还会检索模块所提供内容的提交元数据。这使你能显示作
 在这些情况下，`GitInfo` 方法对模块内容返回 `nil`：
 
 - 该模块通过 `hugo mod vendor` 进行了 vendor 化
-- 通过 `go.mod` 中的 `replace` 指令或 [`replacements`](https://gohugo.io/configuration/module/#replacements) 配置参数配置了[模块替换](https://gohugo.io/hugo-modules/use-modules/#replace)
+- 通过 `go.mod` 中的 `replace` 指令或 [`replacements`](/docs/hugo/configuration/16-module/#replacements) 配置参数配置了[模块替换](/docs/hugo/hugo-modules/02-use-modules/#replace)
 
 ## 方法
 
@@ -173,11 +173,11 @@ Hugo 还会检索模块所提供内容的提交元数据。这使你能显示作
 
 默认情况下，当 `enableGitInfo` 为 `true` 时，`Page` 对象上的 `Lastmod` 方法返回包含该文件的最后一次提交的 Git AuthorDate。
 
-你可以在[项目配置](https://gohugo.io/configuration/front-matter/)中更改此行为。
+你可以在[项目配置](/docs/hugo/configuration/08-front-matter/)中更改此行为。
 
 ## 托管注意事项
 
-在 [CI/CD](https://gohugo.io/quick-reference/glossary/#cicd) 平台上，克隆项目仓库的步骤必须执行深度克隆。如果克隆是浅克隆，给定文件的 Git 信息可能不准确，可能错误地反映仓库最近的提交，而不是实际修改该文件的提交。
+在 [CI/CD](/docs/hugo/quick-reference/05-glossary/#cicd) 平台上，克隆项目仓库的步骤必须执行深度克隆。如果克隆是浅克隆，给定文件的 Git 信息可能不准确，可能错误地反映仓库最近的提交，而不是实际修改该文件的提交。
 
 虽然某些提供程序默认执行深度克隆，但其他提供程序要求你自行配置深度。
 

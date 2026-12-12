@@ -12,7 +12,7 @@ title: "PageGroups"
 返回值
 :   page.PagesGroup
 
-把 `PageGroups` 方法与任何[分组方法](https://gohugo.io/quick-reference/page-collections/#group)一起使用。
+把 `PageGroups` 方法与任何[分组方法](/docs/hugo/quick-reference/07-page-collections/#group)一起使用。
 
 ```
 {{ $pages := where site.RegularPages "Type" "posts" }}

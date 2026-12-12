@@ -15,7 +15,7 @@ weight: 5
 
 ## 用法
 
-`strings.Count` 函数返回 `SUBSTR` 在 `STRING` 中不重叠出现的次数。若 `SUBSTR` 为空字符串，函数返回 `STRING` 中 Unicode [码点](https://gohugo.io/quick-reference/glossary/#code-point)数加 1。
+`strings.Count` 函数返回 `SUBSTR` 在 `STRING` 中不重叠出现的次数。若 `SUBSTR` 为空字符串，函数返回 `STRING` 中 Unicode [码点](/docs/hugo/quick-reference/05-glossary/#code-point)数加 1。
 
 ## 示例
 

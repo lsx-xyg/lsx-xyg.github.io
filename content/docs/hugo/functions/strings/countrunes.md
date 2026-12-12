@@ -18,7 +18,7 @@ weight: 6
 
 ## 用法
 
-`strings.CountRunes` 函数返回给定字符串中的符文数，不含空白与 HTML 标签。相比之下，[`strings.RuneCount`](https://gohugo.io/functions/strings/runecount/) 函数会统计字符串中的每一个符文。
+`strings.CountRunes` 函数返回给定字符串中的符文数，不含空白与 HTML 标签。相比之下，[`strings.RuneCount`](/docs/hugo/functions/strings/runecount/) 函数会统计字符串中的每一个符文。
 
 ## 示例
 

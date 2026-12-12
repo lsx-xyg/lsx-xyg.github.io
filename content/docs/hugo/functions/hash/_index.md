@@ -8,7 +8,7 @@ weight: 24
 
 FNV32a 与 xxHash，常用于生成稳定的短标识。
 
-本组共 2 个函数。官方同组函数另见 [Hugo 文档 functions/hash](https://gohugo.io/functions/hash/)。
+本组共 2 个函数。官方同组函数另见 [Hugo 文档 functions/hash](/docs/hugo/functions/hash/)。
 
 | 函数 |
 | --- |

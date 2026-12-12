@@ -20,7 +20,7 @@ Hugo 的隐私设置可以协助合规性工作。
 
 ## 嵌入模板
 
-Hugo 提供[嵌入模板](https://gohugo.io/quick-reference/glossary/#embedded-template)以简化项目和内容创建。其中一些模板会与外部服务交互。例如，`youtube` 短代码会连接 YouTube 的服务器以嵌入视频。
+Hugo 提供[嵌入模板](/docs/hugo/quick-reference/05-glossary/#embedded-template)以简化项目和内容创建。其中一些模板会与外部服务交互。例如，`youtube` 短代码会连接 YouTube 的服务器以嵌入视频。
 
 其中一些模板包含增强隐私的设置。
 
@@ -118,9 +118,9 @@ privacy:
 
 参见各模板的文档以了解其隐私设置的说明：
 
-- [Disqus partial](https://gohugo.io/templates/embedded/#privacy-disqus)
-- [Google Analytics partial](https://gohugo.io/templates/embedded/#privacy-google-analytics)
-- [Instagram 短代码](https://gohugo.io/shortcodes/instagram/#usage)
-- [Vimeo 短代码](https://gohugo.io/shortcodes/vimeo/#usage)
-- [X 短代码](https://gohugo.io/shortcodes/x/#usage)
-- [YouTube 短代码](https://gohugo.io/shortcodes/youtube/#usage)
+- [Disqus partial](/docs/hugo/templates/10-embedded/#privacy-disqus)
+- [Google Analytics partial](/docs/hugo/templates/10-embedded/#privacy-google-analytics)
+- [Instagram 短代码](/docs/hugo/shortcodes/04-instagram/#usage)
+- [Vimeo 短代码](/docs/hugo/shortcodes/09-vimeo/#usage)
+- [X 短代码](/docs/hugo/shortcodes/10-x/#usage)
+- [YouTube 短代码](/docs/hugo/shortcodes/11-youtube/#usage)

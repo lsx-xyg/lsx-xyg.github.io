@@ -24,7 +24,7 @@ weight: 7
 
 ## baseURL
 
-如果你使用默认的 GitLab Pages URL（例如 `https://<YourUsername>.gitlab.io/<your-hugo-site>/`）而不是自定义域名，那么项目配置中的 [`baseURL`](https://gohugo.io/configuration/all/#baseurl) 必须反映 GitLab Pages 仓库的完整 URL。
+如果你使用默认的 GitLab Pages URL（例如 `https://<YourUsername>.gitlab.io/<your-hugo-site>/`）而不是自定义域名，那么项目配置中的 [`baseURL`](/docs/hugo/configuration/02-all/#baseurl) 必须反映 GitLab Pages 仓库的完整 URL。
 
 ## 操作步骤
 
@@ -181,7 +181,7 @@ main "$@"
 ```
 
 Step 3
-:   在本地 Git 仓库根目录的项目配置文件中，把图像缓存位置设为 [`cacheDir`](https://gohugo.io/configuration/all/#cachedir)，如下所示。
+:   在本地 Git 仓库根目录的项目配置文件中，把图像缓存位置设为 [`cacheDir`](/docs/hugo/configuration/02-all/#cachedir)，如下所示。
 
     hugo.
 
@@ -213,7 +213,7 @@ caches:
 }
 ```
 
-    更多信息参见[配置文件缓存](https://gohugo.io/configuration/caches/)。
+    更多信息参见[配置文件缓存](/docs/hugo/configuration/04-caches/)。
 
 Step 4
 :   把改动提交到本地 Git 仓库并推送到 GitLab 仓库。

@@ -18,7 +18,7 @@ weight: 2
 
 ## 用法
 
-`partials.IncludeCached` 函数执行给定的局部模板并返回缓存后的结果，可选择传入一个或多个变体键。如果局部模板中含有 [`return`](https://gohugo.io/functions/go-template/return/) 语句，结果就是该语句给出的值；否则结果是渲染输出，类型依局部模板的输出格式为 `template.HTML` 或 `string`。细节见 [`partials.Include`](https://gohugo.io/functions/partials/include/)。
+`partials.IncludeCached` 函数执行给定的局部模板并返回缓存后的结果，可选择传入一个或多个变体键。如果局部模板中含有 [`return`](/docs/hugo/functions/go-template/return/) 语句，结果就是该语句给出的值；否则结果是渲染输出，类型依局部模板的输出格式为 `template.HTML` 或 `string`。细节见 [`partials.Include`](/docs/hugo/functions/partials/include/)。
 
 该函数适用于不需要在每次调用时重新渲染的复杂局部模板。首次调用会渲染局部模板并缓存结果，之后用相同 `NAME` 和 `VARIANT` 值的调用直接返回缓存，即使 `CONTEXT` 不同也如此。
 
@@ -29,7 +29,7 @@ Hugo 并行渲染页面，并发调用可能让局部模板被渲染多次。Hug
 ## 参数
 
 `NAME`
-:   （`string`）局部模板的路径，相对于 `layouts/_partials` 目录。在局部模板内部，Hugo 会把以 `./` 或 `../` 开头的路径解析为相对于调用方局部模板所在目录的路径。细节见 [`partials.Include`](https://gohugo.io/functions/partials/include/)。
+:   （`string`）局部模板的路径，相对于 `layouts/_partials` 目录。在局部模板内部，Hugo 会把以 `./` 或 `../` 开头的路径解析为相对于调用方局部模板所在目录的路径。细节见 [`partials.Include`](/docs/hugo/functions/partials/include/)。
 
 `CONTEXT`
 :   （`any`）传给局部模板的上下文。与 `partials.Include` 不同，该参数是必填的；不需要传上下文时传 `nil`。

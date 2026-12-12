@@ -15,7 +15,7 @@ weight: 24
 
 ## 用法
 
-`images.Sigmoid` 函数返回一个使用 S 形函数改变图像对比度的图像滤镜。这是一种非线性对比度变化，适合照片调整，因为与 [`images.Contrast`](https://gohugo.io/functions/images/contrast/) 函数不同，它会保留高光和阴影细节。
+`images.Sigmoid` 函数返回一个使用 S 形函数改变图像对比度的图像滤镜。这是一种非线性对比度变化，适合照片调整，因为与 [`images.Contrast`](/docs/hugo/functions/images/contrast/) 函数不同，它会保留高光和阴影细节。
 
 ## 参数
 
@@ -31,7 +31,7 @@ weight: 24
 {{ $filter := images.Sigmoid 0.6 -4 }}
 ```
 
-通过 [`images.Filter`](https://gohugo.io/functions/images/filter/) 函数应用滤镜：
+通过 [`images.Filter`](/docs/hugo/functions/images/filter/) 函数应用滤镜：
 
 ```
 {{ with resources.Get "images/original.jpg" }}
@@ -41,7 +41,7 @@ weight: 24
 {{ end }}
 ```
 
-通过 `Resource` 对象的 [`Filter`](https://gohugo.io/methods/resource/filter/) 方法应用滤镜：
+通过 `Resource` 对象的 [`Filter`](/docs/hugo/methods/resource/filter/) 方法应用滤镜：
 
 ```
 {{ with resources.Get "images/original.jpg" }}

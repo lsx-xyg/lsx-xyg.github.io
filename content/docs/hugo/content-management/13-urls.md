@@ -15,7 +15,7 @@ weight: 13
 content/posts/post-1.md → https://example.org/posts/post-1/
 ```
 
-Hugo 从每个页面的[逻辑路径](https://gohugo.io/quick-reference/glossary/#logical-path)派生 [URL 路径](https://gohugo.io/content-management/organization/#url-paths)，移除某些字符并把结果转换为小写。
+Hugo 从每个页面的[逻辑路径](/docs/hugo/quick-reference/05-glossary/#logical-path)派生 [URL 路径](/docs/hugo/content-management/04-organization/#url-paths)，移除某些字符并把结果转换为小写。
 
 你可以用 front matter 值和配置设置改变 URL 的结构和外观。
 
@@ -64,7 +64,7 @@ https://example.org/posts/my-first-post/
 
 [v0.167.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.167.0)
 
-当你在 `section`、`taxonomy` 或 `term` 页面上设置 `slug` 时，Hugo 会把它应用到其下页面的 URL，包括它们的[页面资源](https://gohugo.io/content-management/page-resources/)。例如：
+当你在 `section`、`taxonomy` 或 `term` 页面上设置 `slug` 时，Hugo 会把它应用到其下页面的 URL，包括它们的[页面资源](/docs/hugo/content-management/05-page-resources/)。例如：
 
 content/products/\_index.md
 
@@ -103,7 +103,7 @@ content/products/electronics/_index.md → https://example.org/shop/electronics/
 content/products/electronics/tv.md     → https://example.org/shop/electronics/tv/
 ```
 
-匹配的[永久链接模式](https://gohugo.io/configuration/permalinks/)优先于从祖先页面继承的 slug。
+匹配的[永久链接模式](/docs/hugo/configuration/22-permalinks/)优先于从祖先页面继承的 slug。
 
 ### URL
 
@@ -239,7 +239,7 @@ https://example.org/articles/my-first-article.html
 
 #### 开头斜杠
 
-对于单语言项目，带或不带开头斜杠的 `url` 值都相对于 [`baseURL`](https://gohugo.io/configuration/all/#baseurl)。对于多语言项目，带开头斜杠的 `url` 值相对于 `baseURL`，而不带开头斜杠的 `url` 值相对于 `baseURL` 加上语言前缀。
+对于单语言项目，带或不带开头斜杠的 `url` 值都相对于 [`baseURL`](/docs/hugo/configuration/02-all/#baseurl)。对于多语言项目，带开头斜杠的 `url` 值相对于 `baseURL`，而不带开头斜杠的 `url` 值相对于 `baseURL` 加上语言前缀。
 
 | 站点类型 | Front matter `url` | 生成的 URL |
 | --- | --- | --- |
@@ -332,19 +332,19 @@ title = 'Bar'
 
 `:filename`
 :   [v0.144.0 弃用](https://github.com/gohugoio/hugo/releases/tag/v0.144.0)
-:   改用 [`:contentbasename`](https://gohugo.io/content-management/urls/#contentbasename) 标记。
+:   改用 [`:contentbasename`](/docs/hugo/content-management/13-urls/#contentbasename) 标记。
 
 `:slugorfilename`
 :   [v0.144.0 弃用](https://github.com/gohugoio/hugo/releases/tag/v0.144.0)
-:   改用 [`:slugorcontentbasename`](https://gohugo.io/content-management/urls/#slugorcontentbasename) 标记。
+:   改用 [`:slugorcontentbasename`](/docs/hugo/content-management/13-urls/#slugorcontentbasename) 标记。
 
 `:contentbasename`
 :   [v0.144.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.144.0)
-:   [内容基本名称](https://gohugo.io/methods/page/file/#contentbasename)。
+:   [内容基本名称](/docs/hugo/methods/page/file/#contentbasename)。
 
 `:slugorcontentbasename`
 :   [v0.144.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.144.0)
-:   front matter 中定义的 `slug`，否则是[内容基本名称](https://gohugo.io/methods/page/file/#contentbasename)。
+:   front matter 中定义的 `slug`，否则是[内容基本名称](/docs/hugo/methods/page/file/#contentbasename)。
 
 对于时间相关的值，你还可以使用 Go 的 [`time`](https://pkg.go.dev/time#pkg-constants) 包中定义的布局字符串组件。例如：
 
@@ -378,11 +378,11 @@ hugo.json
 
 ### 永久链接
 
-参见[配置永久链接](https://gohugo.io/configuration/permalinks/)。
+参见[配置永久链接](/docs/hugo/configuration/22-permalinks/)。
 
 ### 外观
 
-参见[配置丑陋 URL](https://gohugo.io/configuration/ugly-urls/)。
+参见[配置丑陋 URL](/docs/hugo/configuration/33-ugly-urls/)。
 
 ### 后处理
 
@@ -466,7 +466,7 @@ hugo.json
 
 ### 定义别名
 
-要给页面添加重定向，可在 front matter 的 [`aliases`](https://gohugo.io/content-management/front-matter/#aliases) 字段中列出以前的路径。Hugo 在构建过程中把这些路径解析为[服务器相对](https://gohugo.io/quick-reference/glossary/#server-relative)路径，会考虑 [`baseURL`](https://gohugo.io/configuration/all/#baseurl) 和[内容维度](https://gohugo.io/quick-reference/glossary/#content-dimension)前缀（如语言、版本或角色）。
+要给页面添加重定向，可在 front matter 的 [`aliases`](/docs/hugo/content-management/03-front-matter/#aliases) 字段中列出以前的路径。Hugo 在构建过程中把这些路径解析为[服务器相对](/docs/hugo/quick-reference/05-glossary/#server-relative)路径，会考虑 [`baseURL`](/docs/hugo/configuration/02-all/#baseurl) 和[内容维度](/docs/hugo/quick-reference/05-glossary/#content-dimension)前缀（如语言、版本或角色）。
 
 content/examples/example-1.en.md
 
@@ -507,7 +507,7 @@ title = 'Example 1'
 }
 ```
 
-如上面的例子所示，你可以使用[站点相对](https://gohugo.io/quick-reference/glossary/#site-relative)路径或[页面相对](https://gohugo.io/quick-reference/glossary/#page-relative)路径。页面相对路径还可以包含目录遍历。以文件 `content/examples/example-1.en.md` 为参考点，Hugo 解释这些不同路径类型的方式如下：
+如上面的例子所示，你可以使用[站点相对](/docs/hugo/quick-reference/05-glossary/#site-relative)路径或[页面相对](/docs/hugo/quick-reference/05-glossary/#page-relative)路径。页面相对路径还可以包含目录遍历。以文件 `content/examples/example-1.en.md` 为参考点，Hugo 解释这些不同路径类型的方式如下：
 
 | 路径类型 | 别名 | 服务器相对路径 |
 | --- | --- | --- |
@@ -519,7 +519,7 @@ title = 'Example 1'
 
 根据托管环境和偏好，有两种实现别名的方式：客户端重定向和服务器端重定向。
 
-别名数据只在 [`isHTML`](https://gohugo.io/configuration/output-formats/#ishtml) 和 [`permalinkable`](https://gohugo.io/configuration/output-formats/#permalinkable) 都为 `true` 的[输出格式](https://gohugo.io/quick-reference/glossary/#output-format)中生成。这既影响客户端重定向文件的创建，也影响服务器端重定向中使用的 [`Aliases`](https://gohugo.io/methods/page/aliases/) 方法返回的结果。
+别名数据只在 [`isHTML`](/docs/hugo/configuration/17-output-formats/#ishtml) 和 [`permalinkable`](/docs/hugo/configuration/17-output-formats/#permalinkable) 都为 `true` 的[输出格式](/docs/hugo/quick-reference/05-glossary/#output-format)中生成。这既影响客户端重定向文件的创建，也影响服务器端重定向中使用的 [`Aliases`](/docs/hugo/methods/page/aliases/) 方法返回的结果。
 
 #### 客户端重定向
 
@@ -553,13 +553,13 @@ title = 'Example 1'
 
 #### 服务器端重定向
 
-或者，你可以通过使用 `Page` 对象上的 [`Aliases`](https://gohugo.io/methods/page/aliases/) 方法生成一个由 Web 服务器处理的配置文件，来实现服务器端重定向。这种方法更高效，因为重定向发生在 HTTP 头级别，在处理任何页面内容之前；而 meta refresh 需要浏览器先下载并解析 HTML 正文后才执行。此外，服务器端重定向改善了构建和部署时间，因为 Hugo 不需要为每个别名写入物理目录和 HTML 文件。
+或者，你可以通过使用 `Page` 对象上的 [`Aliases`](/docs/hugo/methods/page/aliases/) 方法生成一个由 Web 服务器处理的配置文件，来实现服务器端重定向。这种方法更高效，因为重定向发生在 HTTP 头级别，在处理任何页面内容之前；而 meta refresh 需要浏览器先下载并解析 HTML 正文后才执行。此外，服务器端重定向改善了构建和部署时间，因为 Hugo 不需要为每个别名写入物理目录和 HTML 文件。
 
 要实现这一点，通常需要创建一个模板，为你的特定主机或服务器生成必要的规则。常见示例包括：
 
 - 用于 Cloudflare、GitLab Pages 和 Netlify 等托管服务的 `_redirects` 文件。
 - 用于 Apache 和 LiteSpeed 等 Web 服务器的 `.htaccess` 文件。
 
-关于如何遍历页面生成这些规则的完整示例，参见 [`Aliases`](https://gohugo.io/methods/page/aliases/) 方法页面。
+关于如何遍历页面生成这些规则的完整示例，参见 [`Aliases`](/docs/hugo/methods/page/aliases/) 方法页面。
 
-如果你实现了服务器端重定向，应通过项目配置中把 [`disableAliases`](https://gohugo.io/configuration/all/#disablealiases) 设为 `true` 来禁用单个 HTML 文件的生成。此设置只阻止物理 HTML 文件的生成；`Page` 对象上的 `Aliases` 方法在你的配置模板中仍然可用。因为当 `disableAliases` 为 `true` 时 Hugo 不会发布重定向文件，`--printPathWarnings` 标志无法检测别名冲突。
+如果你实现了服务器端重定向，应通过项目配置中把 [`disableAliases`](/docs/hugo/configuration/02-all/#disablealiases) 设为 `true` 来禁用单个 HTML 文件的生成。此设置只阻止物理 HTML 文件的生成；`Page` 对象上的 `Aliases` 方法在你的配置模板中仍然可用。因为当 `disableAliases` 为 `true` 时 Hugo 不会发布重定向文件，`--printPathWarnings` 标志无法检测别名冲突。

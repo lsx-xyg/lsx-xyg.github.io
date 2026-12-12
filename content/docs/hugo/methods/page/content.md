@@ -18,4 +18,4 @@ title: "Content"
 {{ .Content }}
 ```
 
-要在命名作用域中渲染内容，请在 `Page` 对象上调用 [`Markup.Render.Content`](https://gohugo.io/methods/page/markup/#content)。
+要在命名作用域中渲染内容，请在 `Page` 对象上调用 [`Markup.Render.Content`](/docs/hugo/methods/page/markup/#content)。

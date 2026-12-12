@@ -15,11 +15,11 @@ weight: 14
 
 ## 用法
 
-`images.Mask` 函数返回一个把遮罩应用到图像的图像滤镜。`RESOURCE` 参数是遮罩图像，可以是[全局资源](https://gohugo.io/quick-reference/glossary/#global-resource)、[页面资源](https://gohugo.io/quick-reference/glossary/#page-resource)或[远程资源](https://gohugo.io/quick-reference/glossary/#remote-resource)。
+`images.Mask` 函数返回一个把遮罩应用到图像的图像滤镜。`RESOURCE` 参数是遮罩图像，可以是[全局资源](/docs/hugo/quick-reference/05-glossary/#global-resource)、[页面资源](/docs/hugo/quick-reference/05-glossary/#page-resource)或[远程资源](/docs/hugo/quick-reference/05-glossary/#remote-resource)。
 
 遮罩中的黑色像素使图像对应区域透明，白色像素使其保持不透明。Hugo 会把彩色遮罩转换为灰度，并调整遮罩大小以匹配图像尺寸。
 
-在 Hugo 可处理的格式中，只有 AVIF、PNG 和 WebP 支持透明度。要让遮罩区域透明，请把图像转换为其中一种格式。否则，Hugo 会用[图像处理配置](https://gohugo.io/configuration/imaging/)中的 `bgColor` 设置填充遮罩区域。要使用其他颜色，请把本滤镜与指定背景色的 [`images.Process`](https://gohugo.io/functions/images/process/) 滤镜组合使用。
+在 Hugo 可处理的格式中，只有 AVIF、PNG 和 WebP 支持透明度。要让遮罩区域透明，请把图像转换为其中一种格式。否则，Hugo 会用[图像处理配置](/docs/hugo/configuration/10-imaging/)中的 `bgColor` 设置填充遮罩区域。要使用其他颜色，请把本滤镜与指定背景色的 [`images.Process`](/docs/hugo/functions/images/process/) 滤镜组合使用。
 
 ## 示例
 
@@ -27,7 +27,7 @@ weight: 14
 {{ $filter := images.Mask (resources.Get "images/mask.png") }}
 ```
 
-通过 [`images.Filter`](https://gohugo.io/functions/images/filter/) 函数应用滤镜：
+通过 [`images.Filter`](/docs/hugo/functions/images/filter/) 函数应用滤镜：
 
 ```
 {{ with resources.Get "images/original.jpg" }}
@@ -37,7 +37,7 @@ weight: 14
 {{ end }}
 ```
 
-通过 `Resource` 对象的 [`Filter`](https://gohugo.io/methods/resource/filter/) 方法应用滤镜：
+通过 `Resource` 对象的 [`Filter`](/docs/hugo/methods/resource/filter/) 方法应用滤镜：
 
 ```
 {{ with resources.Get "images/original.jpg" }}

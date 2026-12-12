@@ -22,7 +22,7 @@ weight: 23
 
 排序映射时，函数会丢弃顶层键，返回映射值组成的切片。例如，排序映射的映射会返回切片的切片。
 
-要排序页面集合，也可以使用[页面排序方法](https://gohugo.io/methods/pages/)，例如 `ByTitle` 和 `ByParam`。
+要排序页面集合，也可以使用[页面排序方法](/docs/hugo/methods/pages/)，例如 `ByTitle` 和 `ByParam`。
 
 ## 参数
 

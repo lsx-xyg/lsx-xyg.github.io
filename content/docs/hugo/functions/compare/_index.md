@@ -8,7 +8,7 @@ weight: 5
 
 比较与逻辑运算：eq、ne、gt、lt、and、or、default 等。
 
-本组共 8 个函数。官方同组函数另见 [Hugo 文档 functions/compare](https://gohugo.io/functions/compare/)。
+本组共 8 个函数。官方同组函数另见 [Hugo 文档 functions/compare](/docs/hugo/functions/compare/)。
 
 | 函数 |
 | --- |

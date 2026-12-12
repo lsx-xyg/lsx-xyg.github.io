@@ -14,7 +14,7 @@ title: "RelPermalink"
 
 ## 用法
 
-`Page` 对象上的 `RelPermalink` 方法返回给定页面的[服务器相对](https://gohugo.io/quick-reference/glossary/#server-relative) URL。Hugo 根据页面的[逻辑路径](https://gohugo.io/quick-reference/glossary/#logical-path)、front matter 中的 `slug` 和 `url` 字段以及项目配置创建[URL 路径](https://gohugo.io/content-management/organization/#url-paths)。
+`Page` 对象上的 `RelPermalink` 方法返回给定页面的[服务器相对](/docs/hugo/quick-reference/05-glossary/#server-relative) URL。Hugo 根据页面的[逻辑路径](/docs/hugo/quick-reference/05-glossary/#logical-path)、front matter 中的 `slug` 和 `url` 字段以及项目配置创建[URL 路径](/docs/hugo/content-management/04-organization/#url-paths)。
 
 ## 示例
 

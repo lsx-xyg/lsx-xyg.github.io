@@ -22,7 +22,7 @@ weight: 7
 
 Go [`fmt`](https://pkg.go.dev/fmt) 包的文档说明了格式串的结构与内容。
 
-与 [`fmt.Warnf`](https://gohugo.io/functions/fmt/warnf/) 函数不同，`fmt.Warnidf` 记录的警告可以被屏蔽：把它的 `ID` 加入项目配置中的 [`ignoreLogs`](https://gohugo.io/configuration/all/#ignorelogs) 数组即可。
+与 [`fmt.Warnf`](/docs/hugo/functions/fmt/warnf/) 函数不同，`fmt.Warnidf` 记录的警告可以被屏蔽：把它的 `ID` 加入项目配置中的 [`ignoreLogs`](/docs/hugo/configuration/02-all/#ignorelogs) 数组即可。
 
 ## 示例
 

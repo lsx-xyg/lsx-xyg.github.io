@@ -15,9 +15,9 @@ weight: 7
 
 ## 用法
 
-`resources.Get` 函数返回给定 `PATH` 的[全局资源](https://gohugo.io/quick-reference/glossary/#global-resource)，找不到时返回 `nil`。路径相对于 `assets` 目录。若路径为空字符串，函数同样返回 `nil`。
+`resources.Get` 函数返回给定 `PATH` 的[全局资源](/docs/hugo/quick-reference/05-glossary/#global-resource)，找不到时返回 `nil`。路径相对于 `assets` 目录。若路径为空字符串，函数同样返回 `nil`。
 
-本函数只处理[全局资源](https://gohugo.io/quick-reference/glossary/#global-resource)。若要处理页面资源，请使用 `Page` 对象上对应的 [`Resources`](https://gohugo.io/methods/page/resources/) 方法。
+本函数只处理[全局资源](/docs/hugo/quick-reference/05-glossary/#global-resource)。若要处理页面资源，请使用 `Page` 对象上对应的 [`Resources`](/docs/hugo/methods/page/resources/) 方法。
 
 ## 示例
 

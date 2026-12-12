@@ -17,7 +17,7 @@ weight: 19
 
 `collections.Reverse` 函数反转给定切片中的元素顺序，返回新切片。
 
-要反转页面集合的顺序，也可以使用 `Pages` 对象的 [`Reverse`](https://gohugo.io/methods/pages/reverse/) 方法。
+要反转页面集合的顺序，也可以使用 `Pages` 对象的 [`Reverse`](/docs/hugo/methods/pages/reverse/) 方法。
 
 ## 示例
 

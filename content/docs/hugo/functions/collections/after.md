@@ -20,7 +20,7 @@ weight: 1
 
 `collections.After` 函数返回一个切片，其中包含给定切片中前 `N` 个元素之后的所有元素。若 `N` 大于或等于切片长度，函数返回空切片。
 
-可以把本函数与 [`collections.First`](https://gohugo.io/functions/collections/first/) 函数搭配使用，从切片中段取出一段连续元素。
+可以把本函数与 [`collections.First`](/docs/hugo/functions/collections/first/) 函数搭配使用，从切片中段取出一段连续元素。
 
 ## 示例
 

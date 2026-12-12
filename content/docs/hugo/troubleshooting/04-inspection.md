@@ -7,7 +7,7 @@ weight: 4
 
 用模板函数检查值和数据结构。
 
-用 [`debug.Dump`](https://gohugo.io/functions/debug/dump/) 函数检查数据结构：
+用 [`debug.Dump`](/docs/hugo/functions/debug/dump/) 函数检查数据结构：
 
 ```text
 <pre>{{ debug.Dump .Params }}</pre>
@@ -28,7 +28,7 @@ weight: 4
 }
 ```
 
-用 [`fmt.Printf`](https://gohugo.io/functions/fmt/printf/) 函数渲染简单的数据结构，或用 [`fmt.Warnf`](https://gohugo.io/functions/fmt/warnf/) 函数把它记录到控制台。下面例子中的格式字符串会同时显示值和它的[数据类型](https://gohugo.io/quick-reference/data-types/)：
+用 [`fmt.Printf`](/docs/hugo/functions/fmt/printf/) 函数渲染简单的数据结构，或用 [`fmt.Warnf`](/docs/hugo/functions/fmt/warnf/) 函数把它记录到控制台。下面例子中的格式字符串会同时显示值和它的[数据类型](/docs/hugo/quick-reference/01-data-types/)：
 
 ```go
 {{ $value := 42 }}
@@ -37,4 +37,4 @@ weight: 4
 
 > **v0.146.0 新增**
 
-用 [`templates.Current`](https://gohugo.io/functions/templates/current/) 函数来可视化标记模板执行边界，或显示模板调用栈。
+用 [`templates.Current`](/docs/hugo/functions/templates/current/) 函数来可视化标记模板执行边界，或显示模板调用栈。

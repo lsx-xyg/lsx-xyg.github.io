@@ -7,4 +7,4 @@ weight: 7
 
 把 Sass 转译（transpile）为 CSS。
 
-参见 [`css.Sass`](https://gohugo.io/functions/css/sass/) 函数。
+参见 [`css.Sass`](/docs/hugo/functions/css/sass/) 函数。

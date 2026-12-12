@@ -14,11 +14,11 @@ title: "RelRef"
 
 ## 用法
 
-`Shortcode` 对象上的 `RelRef` 方法返回具有给定[逻辑路径](https://gohugo.io/quick-reference/glossary/#logical-path)的页面的相对 URL。默认情况下，URL 指向当前语言的目标页面。要返回其他语言或输出格式的 URL，请设置 `lang` 或 `outputFormat` 选项。
+`Shortcode` 对象上的 `RelRef` 方法返回具有给定[逻辑路径](/docs/hugo/quick-reference/05-glossary/#logical-path)的页面的相对 URL。默认情况下，URL 指向当前语言的目标页面。要返回其他语言或输出格式的 URL，请设置 `lang` 或 `outputFormat` 选项。
 
-与 [`urls.RelRef`](https://gohugo.io/functions/urls/relref/) 函数不同，`RelRef` 方法只接受 options map，不接受路径。要返回绝对 URL，请改用 [`Ref`](https://gohugo.io/methods/shortcode/ref/) 方法。
+与 [`urls.RelRef`](/docs/hugo/functions/urls/relref/) 函数不同，`RelRef` 方法只接受 options map，不接受路径。要返回绝对 URL，请改用 [`Ref`](/docs/hugo/methods/shortcode/ref/) 方法。
 
-默认情况下，如果 Hugo 无法解析[逻辑路径](https://gohugo.io/quick-reference/glossary/#logical-path)，构建会失败。要改为记录警告，请在项目配置中把 [`refLinksErrorLevel`](https://gohugo.io/configuration/all/#reflinkserrorlevel) 设为 `warning`。要在 Hugo 无法解析逻辑路径时返回特定 URL，请设置 [`refLinksNotFoundURL`](https://gohugo.io/configuration/all/#reflinksnotfoundurl)。否则，Hugo 返回空字符串。
+默认情况下，如果 Hugo 无法解析[逻辑路径](/docs/hugo/quick-reference/05-glossary/#logical-path)，构建会失败。要改为记录警告，请在项目配置中把 [`refLinksErrorLevel`](/docs/hugo/configuration/02-all/#reflinkserrorlevel) 设为 `warning`。要在 Hugo 无法解析逻辑路径时返回特定 URL，请设置 [`refLinksNotFoundURL`](/docs/hugo/configuration/02-all/#reflinksnotfoundurl)。否则，Hugo 返回空字符串。
 
 hugo.
 
@@ -51,10 +51,10 @@ refLinksNotFoundURL = '/not-found/'
 :   (`string`) 目标页面的语言。默认为当前语言。可选。
 
 `outputFormat`
-:   (`string`) 目标页面的输出格式。如果目标页面具有当前输出格式且其 [`permalinkable`](https://gohugo.io/configuration/output-formats/#permalinkable) 设置为 `true`，则默认为当前输出格式，否则为目标页面的[主输出格式](https://gohugo.io/quick-reference/glossary/#primary-output-format)。可选。
+:   (`string`) 目标页面的输出格式。如果目标页面具有当前输出格式且其 [`permalinkable`](/docs/hugo/configuration/17-output-formats/#permalinkable) 设置为 `true`，则默认为当前输出格式，否则为目标页面的[主输出格式](/docs/hugo/quick-reference/05-glossary/#primary-output-format)。可选。
 
 `path`
-:   (`string`) 目标页面的[逻辑路径](https://gohugo.io/quick-reference/glossary/#logical-path)。适用[路径解析](https://gohugo.io/content-management/organization/#path-resolution)规则。必填。
+:   (`string`) 目标页面的[逻辑路径](/docs/hugo/quick-reference/05-glossary/#logical-path)。适用[路径解析](/docs/hugo/content-management/04-organization/#path-resolution)规则。必填。
 
 ## 示例
 

@@ -94,5 +94,5 @@ hugo server [command] [flags]
 
 ### 另请参见
 
-- [hugo](https://gohugo.io/commands/hugo/) - 构建你的项目
-- [hugo server trust](https://gohugo.io/commands/hugo_server_trust/) - Install the local CA in the system trust store
+- [hugo](/docs/hugo/commands/hugo/) - 构建你的项目
+- [hugo server trust](/docs/hugo/commands/hugo_server_trust/) - Install the local CA in the system trust store

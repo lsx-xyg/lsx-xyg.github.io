@@ -22,9 +22,9 @@ weight: 32
 
 返回类型取决于 `STRING` 与 `ELLIPSIS` 的类型：只要其中一个是 `template.HTML`，函数就返回 `template.HTML`，否则返回 `string`。
 
-截断被标记为安全 HTML 的值（例如 [`safe.HTML`](https://gohugo.io/functions/safe/html/) 函数的返回值）时，`strings.Truncate` 会把因截断而留下的标签补齐闭合，而不是从标签中间切断。
+截断被标记为安全 HTML 的值（例如 [`safe.HTML`](/docs/hugo/functions/safe/html/) 函数的返回值）时，`strings.Truncate` 会把因截断而留下的标签补齐闭合，而不是从标签中间切断。
 
-若你有一个含 HTML 标签的原始字符串、希望按 HTML 处理，请先用 [`safe.HTML`](https://gohugo.io/functions/safe/html/) 函数转换。否则 `strings.Truncate` 会把标签当作普通文本，Hugo 在 HTML 模板中输出时会对其转义。
+若你有一个含 HTML 标签的原始字符串、希望按 HTML 处理，请先用 [`safe.HTML`](/docs/hugo/functions/safe/html/) 函数转换。否则 `strings.Truncate` 会把标签当作普通文本，Hugo 在 HTML 模板中输出时会对其转义。
 
 ## 示例
 

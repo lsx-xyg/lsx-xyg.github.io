@@ -43,4 +43,4 @@ hugo convert toYAML [flags] [args]
 
 ### 另请参见
 
-- [hugo convert](https://gohugo.io/commands/hugo_convert/) - 把 front matter 转换为另一种格式
+- [hugo convert](/docs/hugo/commands/hugo_convert/) - 把 front matter 转换为另一种格式

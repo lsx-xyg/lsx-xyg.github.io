@@ -8,7 +8,7 @@ weight: 8
 
 在字符串、整数、浮点数之间转换。
 
-本组共 3 个函数。官方同组函数另见 [Hugo 文档 functions/cast](https://gohugo.io/functions/cast/)。
+本组共 3 个函数。官方同组函数另见 [Hugo 文档 functions/cast](/docs/hugo/functions/cast/)。
 
 | 函数 |
 | --- |

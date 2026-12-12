@@ -57,7 +57,7 @@ BookEditLink = '&#123;&#123; .Site.Params.BookRepo &#125;&#125;/edit/main/exampl
 # （可选，默认 'January 2, 2006'）配置页面上使用的日期格式
 # - 用于 git 信息
 # - 用于博客文章
-# https://gohugo.io/functions/time/format/
+# /docs/hugo/functions/time/format/
 BookDateFormat = 'January 2, 2006'
 
 # （可选，默认 true）用 MiniSearch 启用搜索功能。

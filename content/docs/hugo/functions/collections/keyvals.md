@@ -18,7 +18,7 @@ weight: 14
 
 ## 用法
 
-`collections.KeyVals` 函数把给定键与值配对，返回 `KeyValues` 对象。可以用本函数设置 `Pages` 对象的 [`Related`](https://gohugo.io/methods/pages/related/) 方法的 `namedSlices` 选项，该方法返回[相关内容](https://gohugo.io/content-management/related-content/)。
+`collections.KeyVals` 函数把给定键与值配对，返回 `KeyValues` 对象。可以用本函数设置 `Pages` 对象的 [`Related`](/docs/hugo/methods/pages/related/) 方法的 `namedSlices` 选项，该方法返回[相关内容](/docs/hugo/content-management/08-related-content/)。
 
 可以在 `KeyValues` 对象上使用这些方法：
 

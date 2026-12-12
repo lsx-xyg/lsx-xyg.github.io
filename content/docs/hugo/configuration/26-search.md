@@ -9,7 +9,7 @@ weight: 26
 
 [v0.172.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.172.0)
 
-Hugo 可以为项目中的每个[站点](https://gohugo.io/quick-reference/glossary/#site)生成静态的、分块的客户端搜索索引，并配以一个嵌入式 JavaScript 搜索客户端。
+Hugo 可以为项目中的每个[站点](/docs/hugo/quick-reference/05-glossary/#site)生成静态的、分块的客户端搜索索引，并配以一个嵌入式 JavaScript 搜索客户端。
 
 内置搜索处于实验阶段。该功能会长期保留，但配置设置和 JavaScript 客户端 API 在稳定之前可能会发生变化。
 
@@ -89,10 +89,10 @@ search:
 :   （`int`）每个倒排索引分块的目标原始 JSON 大小（字节）。当完整索引适合此限制时，Hugo 会把它内联到 `meta.json` 中。默认为 `81920`。
 
 `enable`
-:   （`bool`）是否生成搜索索引并启用 `Site` 对象上的 [`SearchClient`](https://gohugo.io/methods/site/searchclient/) 方法。默认为 `false`。
+:   （`bool`）是否生成搜索索引并启用 `Site` 对象上的 [`SearchClient`](/docs/hugo/methods/site/searchclient/) 方法。默认为 `false`。
 
 `excludes`
-:   （`[]map`）一个[页面匹配器](https://gohugo.io/configuration/search/#page-matcher)切片，把匹配的页面排除在索引之外。排除优先于 `includes`。
+:   （`[]map`）一个[页面匹配器](/docs/hugo/configuration/26-search/#page-matcher)切片，把匹配的页面排除在索引之外。排除优先于 `includes`。
 
 `facets`
 :   （`[]string`）一个分类法或页面参数名称的切片，作为可筛选的 facet 暴露在索引中。
@@ -104,10 +104,10 @@ search:
 :   （`bool`）是否把渲染后的 HTML 内容在带锚点的标题（带 `id` 属性的 `h1` 到 `h6`）和带 `id` 属性的 `dt` 元素处拆分为子页面记录。默认为 `false`。
 
 `includes`
-:   （`[]map`）一个[页面匹配器](https://gohugo.io/configuration/search/#page-matcher)切片，选择要包含哪些页面。为空时，Hugo 索引 `page`、`section` 和 `home` 类型的页面。
+:   （`[]map`）一个[页面匹配器](/docs/hugo/configuration/26-search/#page-matcher)切片，选择要包含哪些页面。为空时，Hugo 索引 `page`、`section` 和 `home` 类型的页面。
 
 `outputFormat`
-:   （`string`）要索引的[规范输出格式](https://gohugo.io/quick-reference/glossary/#canonical-output-format)。默认为 `html`。
+:   （`string`）要索引的[规范输出格式](/docs/hugo/quick-reference/05-glossary/#canonical-output-format)。默认为 `html`。
 
 `path`
 :   （`string`）在每个站点根目录下，Hugo 发布搜索索引文件和客户端模块的目录路径。默认为 `_search`。
@@ -122,21 +122,21 @@ search:
 *页面匹配器*按逻辑路径、页面类型、环境或站点筛选页面。可以用下列任意关键字的组合来指定筛选条件。
 
 `environment`
-:   （`string`）匹配构建[环境](https://gohugo.io/quick-reference/glossary/#environment)的[glob 模式](https://gohugo.io/quick-reference/glossary/#glob-pattern)。例如 `{staging,production}`。
+:   （`string`）匹配构建[环境](/docs/hugo/quick-reference/05-glossary/#environment)的[glob 模式](/docs/hugo/quick-reference/05-glossary/#glob-pattern)。例如 `{staging,production}`。
 
 `kind`
-:   （`string`）匹配[页面类型](https://gohugo.io/quick-reference/glossary/#page-kind)的[glob 模式](https://gohugo.io/quick-reference/glossary/#glob-pattern)。例如 `{taxonomy,term}`。
+:   （`string`）匹配[页面类型](/docs/hugo/quick-reference/05-glossary/#page-kind)的[glob 模式](/docs/hugo/quick-reference/05-glossary/#glob-pattern)。例如 `{taxonomy,term}`。
 
 `lang`
 :   [v0.153.0 弃用](https://github.com/gohugoio/hugo/releases/tag/v0.153.0)
-:   改用 [`sites`](https://gohugo.io/configuration/search/#sites) 设置。
+:   改用 [`sites`](/docs/hugo/configuration/26-search/#sites) 设置。
 
 `path`
-:   （`string`）匹配页面[逻辑路径](https://gohugo.io/quick-reference/glossary/#logical-path)的[glob 模式](https://gohugo.io/quick-reference/glossary/#glob-pattern)。例如 `{/books,/books/**}`。
+:   （`string`）匹配页面[逻辑路径](/docs/hugo/quick-reference/05-glossary/#logical-path)的[glob 模式](/docs/hugo/quick-reference/05-glossary/#glob-pattern)。例如 `{/books,/books/**}`。
 
 `sites`
 :   [v0.153.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.153.0)
-:   （`map`）匹配任意[内容维度](https://gohugo.io/quick-reference/glossary/#content-dimension)（包括语言、版本和角色）组合的[站点矩阵](https://gohugo.io/quick-reference/glossary/#sites-matrix)。
+:   （`map`）匹配任意[内容维度](/docs/hugo/quick-reference/05-glossary/#content-dimension)（包括语言、版本和角色）组合的[站点矩阵](/docs/hugo/quick-reference/05-glossary/#sites-matrix)。
 
 ## 设置
 
@@ -180,7 +180,7 @@ search:
 }
 ```
 
-用 `Site` 对象上的 [`SearchClient`](https://gohugo.io/methods/site/searchclient/) 方法发布当前站点的嵌入式 ES 模块。在多语言项目中，每个站点都会获得自己的客户端模块，并预配置该站点的语言词干分析器和索引路径。不要将搜索客户端打包进你的主脚本或为每种语言构建单独的包，而是在运行时通过 HTML data 属性传递客户端 URL，并用动态 `import()` 语句加载它：
+用 `Site` 对象上的 [`SearchClient`](/docs/hugo/methods/site/searchclient/) 方法发布当前站点的嵌入式 ES 模块。在多语言项目中，每个站点都会获得自己的客户端模块，并预配置该站点的语言词干分析器和索引路径。不要将搜索客户端打包进你的主脚本或为每种语言构建单独的包，而是在运行时通过 HTML data 属性传递客户端 URL，并用动态 `import()` 语句加载它：
 
 layouts/_partials/search.html
 

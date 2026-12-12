@@ -18,7 +18,7 @@ weight: 9
 
 ## 用法
 
-`collections.Group` 函数用给定键标记给定[页面集合](https://gohugo.io/quick-reference/glossary/#page-collection)，返回页面组。返回的页面组与[页面分组方法](https://gohugo.io/quick-reference/page-collections/#group)返回的每个元素类型相同，因此可以把本函数创建的页面组放入切片并[分页](https://gohugo.io/templates/pagination/)。
+`collections.Group` 函数用给定键标记给定[页面集合](/docs/hugo/quick-reference/05-glossary/#page-collection)，返回页面组。返回的页面组与[页面分组方法](/docs/hugo/quick-reference/07-page-collections/#group)返回的每个元素类型相同，因此可以把本函数创建的页面组放入切片并[分页](/docs/hugo/templates/08-pagination/)。
 
 可以在 `PageGroup` 对象上使用这些方法：
 

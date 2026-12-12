@@ -8,7 +8,7 @@ weight: 13
 
 版本、构建日期、运行环境、项目目录、数据目录、依赖与全局存储。
 
-本组共 18 个函数。官方同组函数另见 [Hugo 文档 functions/hugo](https://gohugo.io/functions/hugo/)。
+本组共 18 个函数。官方同组函数另见 [Hugo 文档 functions/hugo](/docs/hugo/functions/hugo/)。
 
 | 函数 |
 | --- |

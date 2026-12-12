@@ -18,9 +18,9 @@ weight: 3
 
 ## 用法
 
-`time.Format` 函数把给定的日期时间返回为格式化并[本地化](https://gohugo.io/quick-reference/glossary/#localization)后的字符串。`LAYOUT` 可以设为[布局字符串](https://gohugo.io/functions/time/format/#layout-string)，也可以设为[本地化标记](https://gohugo.io/functions/time/format/#localization)。
+`time.Format` 函数把给定的日期时间返回为格式化并[本地化](/docs/hugo/quick-reference/05-glossary/#localization)后的字符串。`LAYOUT` 可以设为[布局字符串](/docs/hugo/functions/time/format/#layout-string)，也可以设为[本地化标记](/docs/hugo/functions/time/format/#localization)。
 
-`INPUT` 可以是 [`time.Time`](https://gohugo.io/quick-reference/data-types/#dates-and-times) 值——例如四个预定义[front matter 日期](https://gohugo.io/content-management/front-matter/#dates)之一，或 [`time.AsTime`](https://gohugo.io/functions/time/astime/) 的返回值——也可以是字符串。字符串必须是日期时间值的可解析表示，例如下列任意一种：
+`INPUT` 可以是 [`time.Time`](/docs/hugo/quick-reference/01-data-types/#dates-and-times) 值——例如四个预定义[front matter 日期](/docs/hugo/content-management/03-front-matter/#dates)之一，或 [`time.AsTime`](/docs/hugo/functions/time/astime/) 的返回值——也可以是字符串。字符串必须是日期时间值的可解析表示，例如下列任意一种：
 
 | 格式 | 时区偏移 |
 | --- | --- |
@@ -33,7 +33,7 @@ weight: 3
 
 最后三行不含时区偏移。
 
-如果 `INPUT` 是带时区偏移的字符串，函数使用该偏移；如果是不带偏移的字符串，函数使用项目配置中 [`timeZone`](https://gohugo.io/configuration/all/#timezone) 设置的时区（未设置则为 `UTC`），并由该时区决定这一天的偏移。想换用其他时区，先用 `time.AsTime` 函数转换字符串，并把时区作为第二个参数传入。
+如果 `INPUT` 是带时区偏移的字符串，函数使用该偏移；如果是不带偏移的字符串，函数使用项目配置中 [`timeZone`](/docs/hugo/configuration/02-all/#timezone) 设置的时区（未设置则为 `UTC`），并由该时区决定这一天的偏移。想换用其他时区，先用 `time.AsTime` 函数转换字符串，并把时区作为第二个参数传入。
 
 ### 布局字符串
 
@@ -73,17 +73,17 @@ Mon Jan 2 15:04:05 MST 2006
 {{ $t }} → Jan 27, 2023 11:44 PM -08:00
 ```
 
-`MST` 组件输出日期时间所属[时区](https://gohugo.io/quick-reference/glossary/#time-zone)的缩写，例如 `PST` 或 `CET`。如果日期时间只有[时区偏移](https://gohugo.io/quick-reference/glossary/#time-zone-offset)而没有时区，该组件改为输出偏移量，例如 `-0800`。由带偏移的字符串创建的日期时间是否带时区，可能取决于运行 Hugo 的系统时区。
+`MST` 组件输出日期时间所属[时区](/docs/hugo/quick-reference/05-glossary/#time-zone)的缩写，例如 `PST` 或 `CET`。如果日期时间只有[时区偏移](/docs/hugo/quick-reference/05-glossary/#time-zone-offset)而没有时区，该组件改为输出偏移量，例如 `-0800`。由带偏移的字符串创建的日期时间是否带时区，可能取决于运行 Hugo 的系统时区。
 
-`time.Format` 函数对零偏移的处理与上述规则不同，详见[本地化](https://gohugo.io/functions/time/format/#localization)一节的提示。
+`time.Format` 函数对零偏移的处理与上述规则不同，详见[本地化](/docs/hugo/functions/time/format/#localization)一节的提示。
 
-当布局字符串包含月份名或星期名时，函数会按当前语言与地区本地化这些名称。函数不会本地化结果的其他部分，比如组件顺序或 `PM` 标记。要本地化整个日期时间，请使用[本地化标记](https://gohugo.io/functions/time/format/#localization)。
+当布局字符串包含月份名或星期名时，函数会按当前语言与地区本地化这些名称。函数不会本地化结果的其他部分，比如组件顺序或 `PM` 标记。要本地化整个日期时间，请使用[本地化标记](/docs/hugo/functions/time/format/#localization)。
 
 ### 本地化
 
 把 `LAYOUT` 设为下列标记之一，即可按当前语言与地区格式化并本地化整个日期时间，包括各组件的顺序。
 
-Hugo 使用当前语言的 [`locale`](https://gohugo.io/configuration/all/#locale) 来本地化结果。如果 locale 未设置或无法识别，Hugo 依次退到语言键、[`defaultContentLanguage`](https://gohugo.io/configuration/all/#defaultcontentlanguage)、`en`。Hugo 在回退时不会给出警告。
+Hugo 使用当前语言的 [`locale`](/docs/hugo/configuration/02-all/#locale) 来本地化结果。如果 locale 未设置或无法识别，Hugo 依次退到语言键、[`defaultContentLanguage`](/docs/hugo/configuration/02-all/#defaultcontentlanguage)、`en`。Hugo 在回退时不会给出警告。
 
 Hugo 不认识某些常见语言标签，例如 `zh-CN` 和 `zh-TW`。请改用带文字子标签的等价标签，例如 `zh-Hans-CN` 或 `zh-Hant-TW`。
 
@@ -117,18 +117,18 @@ Hugo 不认识某些常见语言标签，例如 `zh-CN` 和 `zh-TW`。请改用�
 
 `:time_full`、`:time_long` 标记的结果中是否带时区名，以及布局字符串 `MST` 组件输出什么，取决于日期时间自身的时区：
 
-- 如果日期时间带[时区](https://gohugo.io/quick-reference/glossary/#time-zone)，结果包含该时区的名称。这适用于不带时区偏移的字符串、不带时区偏移的 front matter 日期，以及 [`time.In`](https://gohugo.io/functions/time/in/) 函数的返回值。
-- 如果日期时间只有[时区偏移](https://gohugo.io/quick-reference/glossary/#time-zone-offset)而没有时区，结果取决于运行 Hugo 的系统时区。这适用于带时区偏移的字符串和带时区偏移的 front matter 日期。若偏移与该日期系统时区的偏移一致，结果包含系统时区名；否则若偏移为零，结果包含 `UTC`（`INPUT` 是带 `+00:00` 偏移的字符串时除外）；其余情况下，`:time_full` 与 `:time_long` 标记省略时区名，`MST` 组件返回偏移量，例如 `-0800`。举例来说，若在设置为 `UTC` 时区的系统上构建，上表中的 `:time_long` 会返回 `11:44:58 pm` 而不是 `11:44:58 pm PST`。
+- 如果日期时间带[时区](/docs/hugo/quick-reference/05-glossary/#time-zone)，结果包含该时区的名称。这适用于不带时区偏移的字符串、不带时区偏移的 front matter 日期，以及 [`time.In`](/docs/hugo/functions/time/in/) 函数的返回值。
+- 如果日期时间只有[时区偏移](/docs/hugo/quick-reference/05-glossary/#time-zone-offset)而没有时区，结果取决于运行 Hugo 的系统时区。这适用于带时区偏移的字符串和带时区偏移的 front matter 日期。若偏移与该日期系统时区的偏移一致，结果包含系统时区名；否则若偏移为零，结果包含 `UTC`（`INPUT` 是带 `+00:00` 偏移的字符串时除外）；其余情况下，`:time_full` 与 `:time_long` 标记省略时区名，`MST` 组件返回偏移量，例如 `-0800`。举例来说，若在设置为 `UTC` 时区的系统上构建，上表中的 `:time_long` 会返回 `11:44:58 pm` 而不是 `11:44:58 pm PST`。
 
 要在任何系统上都得到相同结果，请在格式化之前把 `INPUT` 传给 `time.In` 函数，例如 `time.In "America/Los_Angeles" $t`；字符串则先用 `time.AsTime` 转换。
 
 ## 参数
 
 `LAYOUT`
-:   （`string`）[布局字符串](https://gohugo.io/functions/time/format/#layout-string)或[本地化标记](https://gohugo.io/functions/time/format/#localization)。
+:   （`string`）[布局字符串](/docs/hugo/functions/time/format/#layout-string)或[本地化标记](/docs/hugo/functions/time/format/#localization)。
 
 `INPUT`
-:   （`time.Time` 或 `string`）日期时间值。可以是 `time.Time` 值，例如页面的 [`Date`](https://gohugo.io/methods/page/date/)、[`time.AsTime`](https://gohugo.io/functions/time/astime/) 的返回值，也可以是日期时间值的[可解析字符串表示](https://gohugo.io/functions/time/format/#usage)，例如 `2023-10-15T13:18:50-07:00`。你也可以直接传入 JSON、TOML 或 YAML front matter 中的[自定义日期参数](https://gohugo.io/content-management/front-matter/#parameters)，加引号或不加引号都行，无需事先转换。
+:   （`time.Time` 或 `string`）日期时间值。可以是 `time.Time` 值，例如页面的 [`Date`](/docs/hugo/methods/page/date/)、[`time.AsTime`](/docs/hugo/functions/time/astime/) 的返回值，也可以是日期时间值的[可解析字符串表示](/docs/hugo/functions/time/format/#usage)，例如 `2023-10-15T13:18:50-07:00`。你也可以直接传入 JSON、TOML 或 YAML front matter 中的[自定义日期参数](/docs/hugo/content-management/03-front-matter/#parameters)，加引号或不加引号都行，无需事先转换。
 
 ## 示例
 

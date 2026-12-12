@@ -42,7 +42,7 @@ content/about.md
 
 每个包含的 Markdown 文件都可以包含对其他短代码的调用。
 
-要在命名作用域中渲染短代码，请在 `Page` 对象上调用 [`Markup.RenderShortcodes`](https://gohugo.io/methods/page/markup/#rendershortcodes)。
+要在命名作用域中渲染短代码，请在 `Page` 对象上调用 [`Markup.RenderShortcodes`](/docs/hugo/methods/page/markup/#rendershortcodes)。
 
 ## 短代码写法
 

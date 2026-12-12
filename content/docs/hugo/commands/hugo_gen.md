@@ -37,7 +37,7 @@ title: "hugo gen"
 
 ### 另请参见
 
-- [hugo](https://gohugo.io/commands/hugo/) - 构建你的项目
-- [hugo gen chromastyles](https://gohugo.io/commands/hugo_gen_chromastyles/) - 为 Chroma 代码高亮器生成 CSS 样式表
-- [hugo gen doc](https://gohugo.io/commands/hugo_gen_doc/) - Generate Markdown documentation for the Hugo CLI
-- [hugo gen man](https://gohugo.io/commands/hugo_gen_man/) - Generate man pages for the Hugo CLI
+- [hugo](/docs/hugo/commands/hugo/) - 构建你的项目
+- [hugo gen chromastyles](/docs/hugo/commands/hugo_gen_chromastyles/) - 为 Chroma 代码高亮器生成 CSS 样式表
+- [hugo gen doc](/docs/hugo/commands/hugo_gen_doc/) - Generate Markdown documentation for the Hugo CLI
+- [hugo gen man](/docs/hugo/commands/hugo_gen_man/) - Generate man pages for the Hugo CLI

@@ -15,7 +15,7 @@ weight: 4
 
 ## 用法
 
-`css.Quoted` 函数返回给定字符串，并把其数据类型标记为在 CSS 中使用时必须加引号。本函数只能在 [`css.Build`](https://gohugo.io/functions/css/build/#vars) 或 [`css.Sass`](https://gohugo.io/functions/css/sass/#vars) 函数 `vars` 选项所传的映射中使用。
+`css.Quoted` 函数返回给定字符串，并把其数据类型标记为在 CSS 中使用时必须加引号。本函数只能在 [`css.Build`](/docs/hugo/functions/css/build/#vars) 或 [`css.Sass`](/docs/hugo/functions/css/sass/#vars) 函数 `vars` 选项所传的映射中使用。
 
 把 `vars` 映射传给 `css.Sass` 函数时，Hugo 会用正则表达式识别 `24px`、`#FF0000` 这类常见的带类型 CSS 值。用 `css.Quoted` 函数可以绕过这种类型推断，把该值当作带引号的字符串。
 

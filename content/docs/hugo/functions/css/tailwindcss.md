@@ -15,7 +15,7 @@ weight: 6
 
 ## 用法
 
-`css.TailwindCSS` 函数返回用 Tailwind CSS CLI 处理给定资源后得到的资源。CLI 会扫描模板中的 Tailwind CSS 工具类，然后生成只包含你用到的类的样式表。要优化输出，可设置 [`optimize`](https://gohugo.io/functions/css/tailwindcss/#optimize) 或 [`minify`](https://gohugo.io/functions/css/tailwindcss/#minify) 选项。
+`css.TailwindCSS` 函数返回用 Tailwind CSS CLI 处理给定资源后得到的资源。CLI 会扫描模板中的 Tailwind CSS 工具类，然后生成只包含你用到的类的样式表。要优化输出，可设置 [`optimize`](/docs/hugo/functions/css/tailwindcss/#optimize) 或 [`minify`](/docs/hugo/functions/css/tailwindcss/#minify) 选项。
 
 本函数适用于 Tailwind CSS v4.0 及更高版本。这些版本需要[现代浏览器](https://tailwindcss.com/docs/compatibility#browser-support)才能正确渲染。
 
@@ -40,14 +40,14 @@ pnpm install
 
 ### 注入 CSS 变量
 
-要把 CSS 变量注入样式表，先用 [`css.Build`](https://gohugo.io/functions/css/build/) 函数处理样式表，再把结果传给 `css.TailwindCSS` 函数。用 `css.Build` 函数的 [`vars`](https://gohugo.io/functions/css/build/#vars) 选项设置变量，例如取自项目配置。这样做时：
+要把 CSS 变量注入样式表，先用 [`css.Build`](/docs/hugo/functions/css/build/) 函数处理样式表，再把结果传给 `css.TailwindCSS` 函数。用 `css.Build` 函数的 [`vars`](/docs/hugo/functions/css/build/#vars) 选项设置变量，例如取自项目配置。这样做时：
 
-- 把 `tailwindcss` 加入 `css.Build` 函数的 [`externals`](https://gohugo.io/functions/css/build/#externals) 选项，这样 `css.Build` 会保留 `@import "tailwindcss"` 语句不变，供 Tailwind CSS CLI 处理。
-- 把 `css.TailwindCSS` 函数的 [`disableInlineImports`](https://gohugo.io/functions/css/tailwindcss/#disableinlineimports) 选项设为 `true`，因为其他 `@import` 语句已由 `css.Build` 替换过了。
+- 把 `tailwindcss` 加入 `css.Build` 函数的 [`externals`](/docs/hugo/functions/css/build/#externals) 选项，这样 `css.Build` 会保留 `@import "tailwindcss"` 语句不变，供 Tailwind CSS CLI 处理。
+- 把 `css.TailwindCSS` 函数的 [`disableInlineImports`](/docs/hugo/functions/css/tailwindcss/#disableinlineimports) 选项设为 `true`，因为其他 `@import` 语句已由 `css.Build` 替换过了。
 
 ### 文件系统访问
 
-Hugo 运行本函数所用的 Node.js 工具时采用受限权限模型，只允许读取 [`security.node.permissions.allowRead`](https://gohugo.io/configuration/security/#nodepermissionsallowread) 所列的路径。默认是项目目录。若该工具需要读取其他位置的文件，例如 monorepo 中上级目录 `node_modules` 里的配置文件、插件或导入文件，请把这些路径加入列表。
+Hugo 运行本函数所用的 Node.js 工具时采用受限权限模型，只允许读取 [`security.node.permissions.allowRead`](/docs/hugo/configuration/27-security/#nodepermissionsallowread) 所列的路径。默认是项目目录。若该工具需要读取其他位置的文件，例如 monorepo 中上级目录 `node_modules` 里的配置文件、插件或导入文件，请把这些路径加入列表。
 
 ## 选项
 
@@ -65,7 +65,7 @@ Hugo 不会替换外部 URL 的导入，例如 `@import "https://example.org/sty
 
 `importContext`
 :   新增于 [v0.165.0](https://github.com/gohugoio/hugo/releases/tag/v0.165.0)
-:   （`resource.ResourceGetter`）在解析 `@import` 语句时使用的[资源获取器](https://gohugo.io/quick-reference/glossary/#resource-getter)。Hugo 先在这个上下文中查找，再回退到文件系统。上下文中的资源按相对 `assets` 目录的路径匹配。对于以 `./` 或 `../` 开头的路径，Hugo 相对发起导入的文件解析：例如 `assets/css/main.css` 中含有 `@import "./sub/theme.css"` 时，名为 `css/sub/theme.css` 的资源即可匹配。对于裸路径，Hugo 还会按原样再试一次，因此 `@import "sub/theme.css"` 可匹配名为 `sub/theme.css` 或 `css/sub/theme.css` 的资源。当 [`disableInlineImports`](https://gohugo.io/functions/css/tailwindcss/#disableinlineimports) 为 `true` 时无效。
+:   （`resource.ResourceGetter`）在解析 `@import` 语句时使用的[资源获取器](/docs/hugo/quick-reference/05-glossary/#resource-getter)。Hugo 先在这个上下文中查找，再回退到文件系统。上下文中的资源按相对 `assets` 目录的路径匹配。对于以 `./` 或 `../` 开头的路径，Hugo 相对发起导入的文件解析：例如 `assets/css/main.css` 中含有 `@import "./sub/theme.css"` 时，名为 `css/sub/theme.css` 的资源即可匹配。对于裸路径，Hugo 还会按原样再试一次，因此 `@import "sub/theme.css"` 可匹配名为 `sub/theme.css` 或 `css/sub/theme.css` 的资源。当 [`disableInlineImports`](/docs/hugo/functions/css/tailwindcss/#disableinlineimports) 为 `true` 时无效。
 
 `minify`
 :   （`bool`）是否优化并压缩输出。默认是 `false`。
@@ -223,7 +223,7 @@ layouts/_partials/css.html
 ```
 
 步骤 5
-:   在*基础*模板中调用该*局部*模板。用 [`templates.Defer`](https://gohugo.io/functions/templates/defer/) 函数把执行推迟到 Hugo 渲染完所有站点和输出格式之后：
+:   在*基础*模板中调用该*局部*模板。用 [`templates.Defer`](/docs/hugo/functions/templates/defer/) 函数把执行推迟到 Hugo 渲染完所有站点和输出格式之后：
 
 layouts/baseof.html
 
@@ -237,7 +237,7 @@ layouts/baseof.html
 
 ### CSS 变量
 
-本示例先用 `css.Build` 函数处理样式表以[注入 CSS 变量](https://gohugo.io/functions/css/tailwindcss/#inject-css-variables)，再把结果传给 `css.TailwindCSS` 函数：
+本示例先用 `css.Build` 函数处理样式表以[注入 CSS 变量](/docs/hugo/functions/css/tailwindcss/#inject-css-variables)，再把结果传给 `css.TailwindCSS` 函数：
 
 layouts/_partials/css.html
 

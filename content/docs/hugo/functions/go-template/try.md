@@ -27,7 +27,7 @@ weight: 15
 `Value`
 :   （`any`）返回表达式的求值结果；若求值时发生错误，则返回 `nil`。
 
-在接收 `TryValue` 对象的 `with` 块内，[上下文](https://gohugo.io/quick-reference/glossary/#context)就是该 `TryValue` 对象。要在块内访问[模板上下文](https://gohugo.io/templates/introduction/#template-context)，请使用 `$`。
+在接收 `TryValue` 对象的 `with` 块内，[上下文](/docs/hugo/quick-reference/05-glossary/#context)就是该 `TryValue` 对象。要在块内访问[模板上下文](/docs/hugo/templates/01-introduction/#template-context)，请使用 `$`。
 
 ## 示例
 
@@ -85,7 +85,7 @@ WARN error calling div: can't divide the value by 0
 42 divided by 6 equals 7
 ```
 
-用 [`resources.GetRemote`](https://gohugo.io/functions/resources/getremote/) 函数获取远程资源时处理错误——该函数在 HTTP 请求失败时会导致构建失败：
+用 [`resources.GetRemote`](/docs/hugo/functions/resources/getremote/) 函数获取远程资源时处理错误——该函数在 HTTP 请求失败时会导致构建失败：
 
 ```
 {{ $url := "https://broken-example.org/images/a.jpg" }}

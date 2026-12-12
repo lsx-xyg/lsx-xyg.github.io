@@ -39,9 +39,9 @@ list 需要一个子命令，例如 hugo list drafts
 
 ### 另请参见
 
-- [hugo](https://gohugo.io/commands/hugo/) - 构建你的项目
-- [hugo list all](https://gohugo.io/commands/hugo_list_all/) - 列出所有内容
-- [hugo list drafts](https://gohugo.io/commands/hugo_list_drafts/) - List draft content
-- [hugo list expired](https://gohugo.io/commands/hugo_list_expired/) - 列出过期内容
-- [hugo list future](https://gohugo.io/commands/hugo_list_future/) - 列出未来内容
-- [hugo list published](https://gohugo.io/commands/hugo_list_published/) - 列出已发布内容
+- [hugo](/docs/hugo/commands/hugo/) - 构建你的项目
+- [hugo list all](/docs/hugo/commands/hugo_list_all/) - 列出所有内容
+- [hugo list drafts](/docs/hugo/commands/hugo_list_drafts/) - List draft content
+- [hugo list expired](/docs/hugo/commands/hugo_list_expired/) - 列出过期内容
+- [hugo list future](/docs/hugo/commands/hugo_list_future/) - 列出未来内容
+- [hugo list published](/docs/hugo/commands/hugo_list_published/) - 列出已发布内容

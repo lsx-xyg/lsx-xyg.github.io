@@ -20,7 +20,7 @@ weight: 28
 
 每个段由一个 `includes` 键和一个 `excludes` 键定义，两者都接受一个过滤器数组。
 
-*过滤器*（filter）是一个或多个条件的集合，在配置数组中表示为一个条目。*条件*（condition）把一个页面[字段](https://gohugo.io/configuration/segments/#fields)与给定的[glob 模式](https://gohugo.io/quick-reference/glossary/#glob-pattern)进行比较。
+*过滤器*（filter）是一个或多个条件的集合，在配置数组中表示为一个条目。*条件*（condition）把一个页面[字段](/docs/hugo/configuration/28-segments/#fields)与给定的[glob 模式](/docs/hugo/quick-reference/05-glossary/#glob-pattern)进行比较。
 
 ### 求值规则
 
@@ -113,25 +113,25 @@ segments:
 ## 字段
 
 `kind`
-:   （`string`）匹配[页面类型](https://gohugo.io/quick-reference/glossary/#page-kind)的[glob 模式](https://gohugo.io/quick-reference/glossary/#glob-pattern)。例如 `{taxonomy,term}`。
+:   （`string`）匹配[页面类型](/docs/hugo/quick-reference/05-glossary/#page-kind)的[glob 模式](/docs/hugo/quick-reference/05-glossary/#glob-pattern)。例如 `{taxonomy,term}`。
 
 `lang`
 :   [v0.153.0 弃用](https://github.com/gohugoio/hugo/releases/tag/v0.153.0)
-:   改用 [`sites`](https://gohugo.io/configuration/segments/#sites)。
+:   改用 [`sites`](/docs/hugo/configuration/28-segments/#sites)。
 
 `output`
-:   （`string`）匹配页面[输出格式](https://gohugo.io/quick-reference/glossary/#output-format)的[glob 模式](https://gohugo.io/quick-reference/glossary/#glob-pattern)。例如 `{html,json}`。
+:   （`string`）匹配页面[输出格式](/docs/hugo/quick-reference/05-glossary/#output-format)的[glob 模式](/docs/hugo/quick-reference/05-glossary/#glob-pattern)。例如 `{html,json}`。
 
 `path`
-:   （`string`）匹配页面[逻辑路径](https://gohugo.io/quick-reference/glossary/#logical-path)的[glob 模式](https://gohugo.io/quick-reference/glossary/#glob-pattern)。例如 `{/books,/books/**}`。
+:   （`string`）匹配页面[逻辑路径](/docs/hugo/quick-reference/05-glossary/#logical-path)的[glob 模式](/docs/hugo/quick-reference/05-glossary/#glob-pattern)。例如 `{/books,/books/**}`。
 
 `sites`
 :   [v0.153.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.153.0)
-:   （`map`）定义[站点矩阵](https://gohugo.io/quick-reference/glossary/#sites-matrix)的映射。
+:   （`map`）定义[站点矩阵](/docs/hugo/quick-reference/05-glossary/#sites-matrix)的映射。
 
 ## 定向段
 
-要指定 Hugo 构建哪些段，请在项目配置中添加 [`renderSegments`](https://gohugo.io/configuration/all/#rendersegments) 设置：
+要指定 Hugo 构建哪些段，请在项目配置中添加 [`renderSegments`](/docs/hugo/configuration/02-all/#rendersegments) 设置：
 
 hugo.
 

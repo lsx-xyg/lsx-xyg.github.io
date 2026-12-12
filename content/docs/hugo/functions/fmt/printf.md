@@ -36,7 +36,7 @@ Go [`fmt`](https://pkg.go.dev/fmt) 包的文档说明了格式串的结构与内
 {{ fmt.Printf "Pi is approximately %.2f." $pi }} → Pi is approximately 3.14.
 ```
 
-用 [`safe.HTMLAttr`](https://gohugo.io/functions/safe/htmlattr/) 函数生成 HTML 属性：
+用 [`safe.HTMLAttr`](/docs/hugo/functions/safe/htmlattr/) 函数生成 HTML 属性：
 
 ```
 {{ $desc := "Eat at Joe's" }}

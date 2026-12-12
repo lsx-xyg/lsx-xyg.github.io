@@ -20,7 +20,7 @@ weight: 4
 
 `collections.Complement` 函数返回一个切片，其中包含最后一个给定切片中未出现在此前任何切片里的元素。函数至少需要两个切片。它会保留最后一个切片中的重复元素，并保持元素原有顺序。
 
-若要从页面集合中排除一种或多种类型，也可以把 [`collections.Where`](https://gohugo.io/functions/collections/where/) 函数与 `not in` 运算符搭配使用。
+若要从页面集合中排除一种或多种类型，也可以把 [`collections.Where`](/docs/hugo/functions/collections/where/) 函数与 `not in` 运算符搭配使用。
 
 ## 示例
 
@@ -34,7 +34,7 @@ weight: 4
 {{ collections.Complement $s1 $s2 $s3 }} → [1 2]
 ```
 
-使用[链式管道](https://gohugo.io/quick-reference/glossary/#chained-pipeline)：
+使用[链式管道](/docs/hugo/quick-reference/05-glossary/#chained-pipeline)：
 
 ```
 {{ $s3 | collections.Complement $s1 $s2 }} → [1 2]

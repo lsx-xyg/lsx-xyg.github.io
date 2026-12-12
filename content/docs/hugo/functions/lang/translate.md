@@ -19,11 +19,11 @@ weight: 7
 
 ## 用法
 
-`lang.Translate` 函数先在当前语言的[翻译表](https://gohugo.io/functions/lang/translate/#translation-tables)中查找给定键，再去 [`defaultContentLanguage`](https://gohugo.io/configuration/all/#defaultcontentlanguage) 的翻译表中查找，返回对应的值。若都找不到，函数返回空字符串。
+`lang.Translate` 函数先在当前语言的[翻译表](/docs/hugo/functions/lang/translate/#translation-tables)中查找给定键，再去 [`defaultContentLanguage`](/docs/hugo/configuration/02-all/#defaultcontentlanguage) 的翻译表中查找，返回对应的值。若都找不到，函数返回空字符串。
 
-要列出缺失的译文与回退使用的译文，可在项目配置中把 [`printI18nWarnings`](https://gohugo.io/configuration/all/#printi18nwarnings) 设为 `true`，或在构建项目时使用 `--printI18nWarnings` 参数。
+要列出缺失的译文与回退使用的译文，可在项目配置中把 [`printI18nWarnings`](/docs/hugo/configuration/02-all/#printi18nwarnings) 设为 `true`，或在构建项目时使用 `--printI18nWarnings` 参数。
 
-要为缺失和回退的译文渲染占位符，可在项目配置中把 [`enableMissingTranslationPlaceholders`](https://gohugo.io/configuration/all/#enablemissingtranslationplaceholders) 设为 `true`。
+要为缺失和回退的译文渲染占位符，可在项目配置中把 [`enableMissingTranslationPlaceholders`](/docs/hugo/configuration/02-all/#enablemissingtranslationplaceholders) 设为 `true`。
 
 ### 翻译表
 
@@ -38,8 +38,8 @@ i18n/pt-BR.toml
 
 Hugo 按以下基础名称顺序查找匹配的翻译表：
 
-1. 当前语言的 [`locale`](https://gohugo.io/configuration/all/#locale)
-2. 当前语言的[键](https://gohugo.io/configuration/languages/#language-keys)
+1. 当前语言的 [`locale`](/docs/hugo/configuration/02-all/#locale)
+2. 当前语言的[键](/docs/hugo/configuration/11-languages/#language-keys)
 3. `defaultContentLanguage` 的 locale
 4. `defaultContentLanguage` 的键
 
@@ -229,7 +229,7 @@ _zero = 'cero'
 :   （`string`）要在翻译表中查找的键。
 
 `CONTEXT`
-:   （`any`）传给译文的数据，在译文中以点（`.`）的形式存在。若 `CONTEXT` 是数字，函数用它选择[复数形式](https://gohugo.io/functions/lang/translate/#pluralization)；若 `CONTEXT` 是含 `count` 键的映射，或带有 `Count` 方法的值，函数用该值选择复数形式。
+:   （`any`）传给译文的数据，在译文中以点（`.`）的形式存在。若 `CONTEXT` 是数字，函数用它选择[复数形式](/docs/hugo/functions/lang/translate/#pluralization)；若 `CONTEXT` 是含 `count` 键的映射，或带有 `Count` 方法的值，函数用该值选择复数形式。
 
 ## 示例
 

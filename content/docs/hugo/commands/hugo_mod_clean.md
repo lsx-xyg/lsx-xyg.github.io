@@ -48,4 +48,4 @@ hugo mod clean [flags] [args]
 
 ### 另请参见
 
-- [hugo mod](https://gohugo.io/commands/hugo_mod/) - 管理模块
+- [hugo mod](/docs/hugo/commands/hugo_mod/) - 管理模块

@@ -12,8 +12,8 @@ weight: 11
 要为站点创建菜单：
 
 1. 定义菜单条目
-2. [本地化](https://gohugo.io/content-management/multilingual/#menus)每个条目
-3. 用[模板](https://gohugo.io/templates/menu/)渲染菜单
+2. [本地化](/docs/hugo/content-management/12-multilingual/#menus)每个条目
+3. 用[模板](/docs/hugo/templates/07-menu/)渲染菜单
 
 可以创建多个菜单，扁平或嵌套均可。例如，为页头创建一个主菜单，为页脚创建一个单独的菜单。
 
@@ -27,7 +27,7 @@ weight: 11
 
 ## 自动定义
 
-要为站点的每个顶层[章节](https://gohugo.io/quick-reference/glossary/#section)自动定义菜单条目，可在项目配置中启用章节页面菜单：
+要为站点的每个顶层[章节](/docs/hugo/quick-reference/05-glossary/#section)自动定义菜单条目，可在项目配置中启用章节页面菜单：
 
 hugo.yaml
 
@@ -49,7 +49,7 @@ hugo.json
 }
 ```
 
-这会创建一个菜单结构，你可以在模板中用 `site.Menus.main` 访问它。详见[菜单模板](https://gohugo.io/templates/menu/)。
+这会创建一个菜单结构，你可以在模板中用 `site.Menus.main` 访问它。详见[菜单模板](/docs/hugo/templates/07-menu/)。
 
 ## 在 front matter 中定义
 
@@ -84,7 +84,7 @@ title = 'About'
 }
 ```
 
-在模板中用 `site.Menus.main` 访问该条目。详见[菜单模板](https://gohugo.io/templates/menu/)。
+在模板中用 `site.Menus.main` 访问该条目。详见[菜单模板](/docs/hugo/templates/07-menu/)。
 
 要把一个页面加入 "main" 和 "footer" 菜单：
 
@@ -122,7 +122,7 @@ title = 'Contact'
 }
 ```
 
-在模板中用 `site.Menus.main` 和 `site.Menus.footer` 访问该条目。详见[菜单模板](https://gohugo.io/templates/menu/)。
+在模板中用 `site.Menus.main` 和 `site.Menus.footer` 访问该条目。详见[菜单模板](/docs/hugo/templates/07-menu/)。
 
 上面例子中的配置键是 `menus`。`menu`（单数）配置键是 `menus` 的别名。
 
@@ -208,16 +208,16 @@ title = 'Software'
 }
 ```
 
-在模板中用 `site.Menus.main` 访问该条目。详见[菜单模板](https://gohugo.io/templates/menu/)。
+在模板中用 `site.Menus.main` 访问该条目。详见[菜单模板](/docs/hugo/templates/07-menu/)。
 
 ## 在项目配置中定义
 
-参见[配置菜单](https://gohugo.io/configuration/menus/)。
+参见[配置菜单](/docs/hugo/configuration/14-menus/)。
 
 ## 本地化
 
-Hugo 提供两种本地化菜单条目的方法。参见[多语言](https://gohugo.io/content-management/multilingual/#menus)。
+Hugo 提供两种本地化菜单条目的方法。参见[多语言](/docs/hugo/content-management/12-multilingual/#menus)。
 
 ## 渲染
 
-参见[菜单模板](https://gohugo.io/templates/menu/)。
+参见[菜单模板](/docs/hugo/templates/07-menu/)。

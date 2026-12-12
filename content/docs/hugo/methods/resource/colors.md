@@ -12,11 +12,11 @@ title: "Colors"
 返回值
 :   []images.Color
 
-这适用于[全局资源](https://gohugo.io/quick-reference/glossary/#global-resource)、[页面资源](https://gohugo.io/quick-reference/glossary/#page-resource)和[远程资源](https://gohugo.io/quick-reference/glossary/#remote-resource)。
+这适用于[全局资源](/docs/hugo/quick-reference/05-glossary/#global-resource)、[页面资源](/docs/hugo/quick-reference/05-glossary/#page-resource)和[远程资源](/docs/hugo/quick-reference/05-glossary/#remote-resource)。
 
-`Colors` 方法返回[可处理图像](https://gohugo.io/quick-reference/glossary/#processable-image)中最主要颜色的切片，从最主要到最次要排序。
+`Colors` 方法返回[可处理图像](/docs/hugo/quick-reference/05-glossary/#processable-image)中最主要颜色的切片，从最主要到最次要排序。
 
-使用 [`reflect.IsImageResourceProcessable`](https://gohugo.io/functions/reflect/isimageresourceprocessable/) 函数验证图像是否可处理。
+使用 [`reflect.IsImageResourceProcessable`](/docs/hugo/functions/reflect/isimageresourceprocessable/) 函数验证图像是否可处理。
 
 ## 用法
 
@@ -32,7 +32,7 @@ title: "Colors"
 `Luminance`
 :   (`float64`) 返回 sRGB 色彩空间中颜色的[相对亮度](https://www.w3.org/TR/WCAG21/#dfn-relative-luminance)，范围为 `[0, 1]`。值 `0` 表示最暗的黑色，`1` 表示最亮的白色。
 
-图像滤镜如 [`images.Dither`](https://gohugo.io/functions/images/dither/)、[`images.Padding`](https://gohugo.io/functions/images/padding/) 和 [`images.Text`](https://gohugo.io/functions/images/text/) 接受十六进制颜色值或 `images.Color` 对象作为参数。Hugo 会把 `images.Color` 对象打印为十六进制颜色值。
+图像滤镜如 [`images.Dither`](/docs/hugo/functions/images/dither/)、[`images.Padding`](/docs/hugo/functions/images/padding/) 和 [`images.Text`](/docs/hugo/functions/images/text/) 接受十六进制颜色值或 `images.Color` 对象作为参数。Hugo 会把 `images.Color` 对象打印为十六进制颜色值。
 
 ### 排序
 

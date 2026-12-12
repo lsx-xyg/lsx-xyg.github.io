@@ -23,24 +23,24 @@ weight: 25
 :   （`string`）要添加到图像的文本。
 
 `OPTIONS`
-:   （`map`）参见[选项](https://gohugo.io/functions/images/text/#options)。
+:   （`map`）参见[选项](/docs/hugo/functions/images/text/#options)。
 
 ## 选项
 
 `images.Text` 函数接受选项映射。所有选项都不是必填项，但应把 `size` 设置为图像高度的合理百分比。
 
 `alignx`
-:   （`string`）文本相对于[水平偏移](https://gohugo.io/functions/images/text/#x)的水平对齐方式，可选值为 `left`、`center` 或 `right`。默认值为 `left`。
+:   （`string`）文本相对于[水平偏移](/docs/hugo/functions/images/text/#x)的水平对齐方式，可选值为 `left`、`center` 或 `right`。默认值为 `left`。
 
 `aligny`
 :   [v0.147.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.147.0)
-:   （`string`）文本相对于[垂直偏移](https://gohugo.io/functions/images/text/#y)的垂直对齐方式，可选值为 `top`、`center` 或 `bottom`。默认值为 `top`。
+:   （`string`）文本相对于[垂直偏移](/docs/hugo/functions/images/text/#y)的垂直对齐方式，可选值为 `top`、`center` 或 `bottom`。默认值为 `top`。
 
 `color`
 :   （`string`）字体颜色，表示为 RGB 或 RGBA [十六进制颜色](https://developer.mozilla.org/en-US/docs/Web/CSS/hex-color)，可带或不带前导井号。默认值为 `#ffffff`（白色）。
 
 `font`
-:   （`resource.Resource`）字体，可以是[全局资源](https://gohugo.io/quick-reference/glossary/#global-resource)、[页面资源](https://gohugo.io/quick-reference/glossary/#page-resource)或[远程资源](https://gohugo.io/quick-reference/glossary/#remote-resource)。默认值为 [Go Regular](https://go.dev/blog/go-fonts#sans-serif)，一种比例无衬线 TrueType 字体。
+:   （`resource.Resource`）字体，可以是[全局资源](/docs/hugo/quick-reference/05-glossary/#global-resource)、[页面资源](/docs/hugo/quick-reference/05-glossary/#page-resource)或[远程资源](/docs/hugo/quick-reference/05-glossary/#remote-resource)。默认值为 [Go Regular](https://go.dev/blog/go-fonts#sans-serif)，一种比例无衬线 TrueType 字体。
 
 `linespacing`
 :   （`int`）行间额外空间，单位为像素，会加到每行高度上。要设置与字号成比例的行高，请把 `size` 乘以行高减一。例如，行高为 1.4、`size` 为 `40` 时，把 `linespacing` 设为 `16`。默认值为 `2`。
@@ -67,7 +67,7 @@ weight: 25
 {{ $filter := images.Text "Zion National Park" $opts }}
 ```
 
-通过 [`images.Filter`](https://gohugo.io/functions/images/filter/) 函数应用滤镜：
+通过 [`images.Filter`](/docs/hugo/functions/images/filter/) 函数应用滤镜：
 
 ```
 {{ with resources.Get "images/original.jpg" }}
@@ -77,7 +77,7 @@ weight: 25
 {{ end }}
 ```
 
-通过 `Resource` 对象的 [`Filter`](https://gohugo.io/methods/resource/filter/) 方法应用滤镜：
+通过 `Resource` 对象的 [`Filter`](/docs/hugo/methods/resource/filter/) 方法应用滤镜：
 
 ```
 {{ with resources.Get "images/original.jpg" }}

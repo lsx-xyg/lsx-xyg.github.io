@@ -9,7 +9,7 @@ weight: 13
 
 *媒体类型*（media type，以前称为 MIME 类型）是用于标识文件格式与传输内容的两部分标识符。例如，HTML 内容的媒体类型是 `text/html`。
 
-配置好的媒体类型在 Hugo 中有多种用途，包括定义[输出格式](https://gohugo.io/quick-reference/glossary/#output-format)。下面是表格形式的默认媒体类型配置：
+配置好的媒体类型在 Hugo 中有多种用途，包括定义[输出格式](/docs/hugo/quick-reference/05-glossary/#output-format)。下面是表格形式的默认媒体类型配置：
 
 | 类型 | 后缀 |
 | --- | --- |
@@ -847,7 +847,7 @@ mediaTypes:
 
 ## 无后缀的媒体类型
 
-有时，你可能需要创建一个既没有后缀也没有分隔符的媒体类型。例如，[Netlify](https://www.netlify.com/) 会识别名为 `_redirects` 和 `_headers` 的配置文件，Hugo 可以用自定义[输出格式](https://gohugo.io/quick-reference/glossary/#output-format)来生成它们。
+有时，你可能需要创建一个既没有后缀也没有分隔符的媒体类型。例如，[Netlify](https://www.netlify.com/) 会识别名为 `_redirects` 和 `_headers` 的配置文件，Hugo 可以用自定义[输出格式](/docs/hugo/quick-reference/05-glossary/#output-format)来生成它们。
 
 为了支持这些自定义输出格式，请注册一个不带后缀和分隔符的自定义媒体类型：
 

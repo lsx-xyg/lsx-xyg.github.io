@@ -47,16 +47,16 @@ hugo build --logLevel debug
 
 用这些模板函数把消息记录到控制台，例如数据校验错误或文件缺失。
 
-[`fmt.Errorf`](https://gohugo.io/functions/fmt/errorf/)
+[`fmt.Errorf`](/docs/hugo/functions/fmt/errorf/)
 :   从模板记录一条 ERROR。
 
-[`fmt.Erroridf`](https://gohugo.io/functions/fmt/erroridf/)
+[`fmt.Erroridf`](/docs/hugo/functions/fmt/erroridf/)
 :   从模板记录一条可抑制的 ERROR。
 
-[`fmt.Warnf`](https://gohugo.io/functions/fmt/warnf/)
+[`fmt.Warnf`](/docs/hugo/functions/fmt/warnf/)
 :   从模板记录一条 WARNING。
 
-[`fmt.Warnidf`](https://gohugo.io/functions/fmt/warnidf/)
+[`fmt.Warnidf`](/docs/hugo/functions/fmt/warnidf/)
 :   从模板记录一条可抑制的 WARNING。
 
 ## LiveReload

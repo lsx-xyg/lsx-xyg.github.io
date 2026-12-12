@@ -8,7 +8,7 @@ weight: 26
 
 转储对象、统计耗时、可视化空白字符。
 
-本组共 3 个函数。官方同组函数另见 [Hugo 文档 functions/debug](https://gohugo.io/functions/debug/)。
+本组共 3 个函数。官方同组函数另见 [Hugo 文档 functions/debug](/docs/hugo/functions/debug/)。
 
 | 函数 |
 | --- |

@@ -7,7 +7,7 @@ weight: 32
 
 配置分类法（taxonomies）。
 
-默认配置定义了两个[分类法](https://gohugo.io/quick-reference/glossary/#taxonomy)：`categories` 和 `tags`。
+默认配置定义了两个[分类法](/docs/hugo/quick-reference/05-glossary/#taxonomy)：`categories` 和 `tags`。
 
 hugo.
 
@@ -87,7 +87,7 @@ title = 'Example'
 }
 ```
 
-如果你不打算为某个内容页面分配来自给定分类法的多个[术语](https://gohugo.io/quick-reference/glossary/#term)，可以对键和值都使用单数形式：
+如果你不打算为某个内容页面分配来自给定分类法的多个[术语](/docs/hugo/quick-reference/05-glossary/#term)，可以对键和值都使用单数形式：
 
 hugo.
 
@@ -185,7 +185,7 @@ taxonomies:
 }
 ```
 
-要禁用分类法系统，请在项目配置根目录使用 [`disableKinds`](https://gohugo.io/configuration/all/#disablekinds) 设置来禁用 `taxonomy` 和 `term` 页面[类型](https://gohugo.io/quick-reference/glossary/#kind)。
+要禁用分类法系统，请在项目配置根目录使用 [`disableKinds`](/docs/hugo/configuration/02-all/#disablekinds) 设置来禁用 `taxonomy` 和 `term` 页面[类型](/docs/hugo/quick-reference/05-glossary/#kind)。
 
 hugo.
 
@@ -214,4 +214,4 @@ disableKinds = ['taxonomy', 'term']
 }
 ```
 
-更多信息参见[分类法](https://gohugo.io/content-management/taxonomies/)一节。
+更多信息参见[分类法](/docs/hugo/content-management/10-taxonomies/)一节。

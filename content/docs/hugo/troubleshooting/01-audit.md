@@ -60,10 +60,10 @@ HUGO_MINIFY_TDEWOLFF_HTML_KEEPCOMMENTS=true HUGO_ENABLEMISSINGTRANSLATIONPLACEHO
 :   当翻译缺失时，Hugo 用它代替默认值或空字符串渲染出的占位符。
 
 `(<nil>)`
-:   当你把 `nil` 值传给 [`fmt.Printf`](https://gohugo.io/functions/fmt/printf/) 函数时，Hugo 渲染出的字符串。
+:   当你把 `nil` 值传给 [`fmt.Printf`](/docs/hugo/functions/fmt/printf/) 函数时，Hugo 渲染出的字符串。
 
 `(&lt;nil&gt;)`
-:   上一个模式的转义形式。当你没有把 `fmt.Printf` 函数的返回值传给 [`safe.HTML`](https://gohugo.io/functions/safe/html/) 函数时，Hugo 会渲染这个字符串。
+:   上一个模式的转义形式。当你没有把 `fmt.Printf` 函数的返回值传给 [`safe.HTML`](/docs/hugo/functions/safe/html/) 函数时，Hugo 会渲染这个字符串。
 
 `HAHAHUGO`
 :   在某些条件下，渲染后的短代码可能包含由 `HAHAHUGO` 与 `SHORTCODE` 拼接而成的标记的全部或一部分（大写或小写）。这在所有情况下都难以检测，但对输出做不区分大小写的 `HAHAHUGO` 搜索，很可能找出其中大部分而不产生误报。

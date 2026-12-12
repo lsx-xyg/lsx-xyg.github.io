@@ -11,7 +11,7 @@ weight: 2
 
 `figure` 短代码渲染一个包含图片的 HTML `figure` 元素，并可附带链接、标题、图注和署名。
 
-该短代码通过查找匹配的[页面资源](https://gohugo.io/quick-reference/glossary/#page-resource)来解析图片路径，找不到时回退到匹配的[全局资源](https://gohugo.io/quick-reference/glossary/#global-resource)。Hugo 会把远程 URL 原样传递；如果无法解析路径，它不会记录错误或警告。
+该短代码通过查找匹配的[页面资源](/docs/hugo/quick-reference/05-glossary/#page-resource)来解析图片路径，找不到时回退到匹配的[全局资源](/docs/hugo/quick-reference/05-glossary/#global-resource)。Hugo 会把远程 URL 原样传递；如果无法解析路径，它不会记录错误或警告。
 
 把全局资源放在 `assets` 目录中。如果你的资源在 `static` 目录里且无法移动，请把下面两条目添加到项目配置中，把 `static` 目录挂载到 `assets` 目录：
 

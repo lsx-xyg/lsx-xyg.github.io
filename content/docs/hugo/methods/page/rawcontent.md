@@ -18,6 +18,6 @@ title: "RawContent"
 {{ .RawContent }}
 ```
 
-在以纯文本[输出格式](https://gohugo.io/quick-reference/glossary/#output-format)渲染页面时，这很有用。
+在以纯文本[输出格式](/docs/hugo/quick-reference/05-glossary/#output-format)渲染页面时，这很有用。
 
-内容中的[短代码](https://gohugo.io/quick-reference/glossary/#shortcode)不会被渲染。要获取渲染了短代码的原始内容，请使用 `Page` 对象上的 [`RenderShortcodes`](https://gohugo.io/methods/page/rendershortcodes/) 方法。
+内容中的[短代码](/docs/hugo/quick-reference/05-glossary/#shortcode)不会被渲染。要获取渲染了短代码的原始内容，请使用 `Page` 对象上的 [`RenderShortcodes`](/docs/hugo/methods/page/rendershortcodes/) 方法。

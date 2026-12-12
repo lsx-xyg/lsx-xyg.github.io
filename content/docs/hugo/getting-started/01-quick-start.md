@@ -18,7 +18,7 @@ weight: 1
 
 在开始本教程之前，你必须：
 
-1. [安装 Hugo](https://gohugo.io/installation/)（任意版本，v0.158.0 或更高）
+1. [安装 Hugo](/docs/hugo/installation/)（任意版本，v0.158.0 或更高）
 2. [安装 Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
 你还必须能够熟练使用命令行。
@@ -58,7 +58,7 @@ hugo server
 
 ### 命令解释
 
-在 `quickstart` 目录中为你的项目创建[项目骨架](https://gohugo.io/getting-started/directory-structure/#project-skeleton)。
+在 `quickstart` 目录中为你的项目创建[项目骨架](/docs/hugo/getting-started/02-directory-structure/#project-skeleton)。
 
 ```
 hugo new project quickstart
@@ -114,7 +114,7 @@ draft = true
 +++
 ```
 
-注意 [front matter](https://gohugo.io/content-management/front-matter/) 中的 `draft` 值为 `true`。默认情况下，构建项目时 Hugo 不会发布草稿内容。进一步了解[草稿、未来和过期内容](https://gohugo.io/getting-started/usage/#draft-future-and-expired-content)。
+注意 [front matter](/docs/hugo/content-management/03-front-matter/) 中的 `draft` 值为 `true`。默认情况下，构建项目时 Hugo 不会发布草稿内容。进一步了解[草稿、未来和过期内容](/docs/hugo/getting-started/03-usage/#draft-future-and-expired-content)。
 
 在文章正文添加一些 [Markdown](https://daringfireball.net/projects/markdown)，但不要更改 `draft` 值。
 
@@ -146,7 +146,7 @@ Hugo 的渲染引擎遵循 CommonMark [规范](https://spec.commonmark.org/)。C
 
 ## 配置项目
 
-用编辑器打开项目目录根部的[项目配置](https://gohugo.io/configuration/)文件：
+用编辑器打开项目目录根部的[项目配置](/docs/hugo/configuration/)文件：
 
 hugo.toml
 
@@ -181,7 +181,7 @@ hugo server -D
 hugo
 ```
 
-要了解如何*部署*你的项目，请参阅[托管与部署](https://gohugo.io/host-and-deploy/)章节。
+要了解如何*部署*你的项目，请参阅[托管与部署](/docs/hugo/host-and-deploy/)章节。
 
 ## 寻求帮助
 

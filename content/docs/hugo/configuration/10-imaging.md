@@ -132,7 +132,7 @@ imaging:
 
 `compression`
 :   [v0.163.0 弃用](https://github.com/gohugoio/hugo/releases/tag/v0.163.0)
-:   改用特定于格式的 `compression` 设置，适用于 [AVIF](https://gohugo.io/configuration/imaging/#avif) 和 [WebP](https://gohugo.io/configuration/imaging/#webp) 图像。
+:   改用特定于格式的 `compression` 设置，适用于 [AVIF](/docs/hugo/configuration/10-imaging/#avif) 和 [WebP](/docs/hugo/configuration/10-imaging/#webp) 图像。
 
 `firstFrameOnly`
 :   [v0.168.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.168.0)
@@ -140,11 +140,11 @@ imaging:
 
 `hint`
 :   [v0.163.0 弃用](https://github.com/gohugoio/hugo/releases/tag/v0.163.0)
-:   改用特定于格式的 `hint` 设置，适用于 [AVIF](https://gohugo.io/configuration/imaging/#avif) 和 [WebP](https://gohugo.io/configuration/imaging/#webp) 图像。
+:   改用特定于格式的 `hint` 设置，适用于 [AVIF](/docs/hugo/configuration/10-imaging/#avif) 和 [WebP](/docs/hugo/configuration/10-imaging/#webp) 图像。
 
 `quality`
 :   [v0.163.0 弃用](https://github.com/gohugoio/hugo/releases/tag/v0.163.0)
-:   改用特定于格式的 `quality` 设置，适用于 [AVIF](https://gohugo.io/configuration/imaging/#avif)、[JPEG](https://gohugo.io/configuration/imaging/#jpeg) 和 [WebP](https://gohugo.io/configuration/imaging/#webp) 图像。
+:   改用特定于格式的 `quality` 设置，适用于 [AVIF](/docs/hugo/configuration/10-imaging/#avif)、[JPEG](/docs/hugo/configuration/10-imaging/#jpeg) 和 [WebP](/docs/hugo/configuration/10-imaging/#webp) 图像。
 
 `resampleFilter`
 :   （`string`）在调整大小、适配或填充图像时用于计算新像素的算法。常见的不区分大小写的选项包括 `box`、`lanczos`、`catmullRom`、`mitchellNetravali`、`linear` 或 `nearestNeighbor`。默认为 `box`。
@@ -348,16 +348,16 @@ imaging:
 
 在 [v0.155.0](https://github.com/gohugoio/hugo/releases/tag/v0.155.0) 中弃用。
 
-改用 [`Meta`](https://gohugo.io/configuration/imaging/#meta-method) 方法。
+改用 [`Meta`](/docs/hugo/configuration/10-imaging/#meta-method) 方法。
 
 ## Meta 方法
 
 [v0.155.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.155.0)
 
-以下参数允许你控制 Hugo 在使用 [`Meta`](https://gohugo.io/methods/resource/meta/) 方法时如何提取和过滤元数据，帮助你在数据粒度与构建性能之间取得平衡。
+以下参数允许你控制 Hugo 在使用 [`Meta`](/docs/hugo/methods/resource/meta/) 方法时如何提取和过滤元数据，帮助你在数据粒度与构建性能之间取得平衡。
 
 `fields`
-:   （`[]string`）一个[glob 切片](https://gohugo.io/quick-reference/glossary/#glob-slice)，匹配提取元数据时要包含的字段。如果为空，则使用一组排除技术元数据的默认字段。设为 `['**']` 可包含所有字段。
+:   （`[]string`）一个[glob 切片](/docs/hugo/quick-reference/05-glossary/#glob-slice)，匹配提取元数据时要包含的字段。如果为空，则使用一组排除技术元数据的默认字段。设为 `['**']` 可包含所有字段。
 
     默认情况下，为提高性能并减小缓存大小，Hugo 排除以下字段：`ColorSpace`、`Contrast`、`Exif`、`ExposureBias`、`ExposureMode`、`ExposureProgram`、`Flash`、`GPS`、`JPEG`、`Metering`、`Resolution`、`Saturation`、`Sensing`、`Sharp` 和 `WhiteBalance`。
 

@@ -15,7 +15,7 @@ weight: 14
 
 ## 用法
 
-`math.MaxInt64` 函数返回有符号 64 位整数的最大值。可以把它与 [`range`](https://gohugo.io/functions/go-template/range/) 语句搭配使用，创建一直循环到满足 [`break`](https://gohugo.io/functions/go-template/break/) 条件为止的循环。
+`math.MaxInt64` 函数返回有符号 64 位整数的最大值。可以把它与 [`range`](/docs/hugo/functions/go-template/range/) 语句搭配使用，创建一直循环到满足 [`break`](/docs/hugo/functions/go-template/break/) 条件为止的循环。
 
 ## 示例
 

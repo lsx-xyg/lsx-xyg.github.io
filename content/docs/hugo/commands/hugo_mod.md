@@ -16,7 +16,7 @@ title: "hugo mod"
 
 注意，Hugo 始终会先解析项目配置中定义的组件，来源依次为：`_vendor` 目录（若未提供 –ignoreVendorPaths 标志）、Go Modules，以及 themes 目录内的文件夹。
 
-更多信息请参阅 <https://gohugo.io/hugo-modules/>。
+更多信息请参阅 </docs/hugo/hugo-modules/>。
 
 ### 选项
 
@@ -43,12 +43,12 @@ title: "hugo mod"
 
 ### 另请参见
 
-- [hugo](https://gohugo.io/commands/hugo/) - 构建你的项目
-- [hugo mod clean](https://gohugo.io/commands/hugo_mod_clean/) - Delete the Hugo Module cache for the current project
-- [hugo mod get](https://gohugo.io/commands/hugo_mod_get/) - Resolves dependencies in your current Hugo project
-- [hugo mod graph](https://gohugo.io/commands/hugo_mod_graph/) - 打印模块依赖图
-- [hugo mod init](https://gohugo.io/commands/hugo_mod_init/) - Initialize this project as a Hugo Module
-- [hugo mod npm](https://gohugo.io/commands/hugo_mod_npm/) - Various npm helpers
-- [hugo mod tidy](https://gohugo.io/commands/hugo_mod_tidy/) - Remove unused entries in go.mod and go.sum
-- [hugo mod vendor](https://gohugo.io/commands/hugo_mod_vendor/) - Vendor all module dependencies into the \_vendor directory
-- [hugo mod verify](https://gohugo.io/commands/hugo_mod_verify/) - Verify dependencies
+- [hugo](/docs/hugo/commands/hugo/) - 构建你的项目
+- [hugo mod clean](/docs/hugo/commands/hugo_mod_clean/) - Delete the Hugo Module cache for the current project
+- [hugo mod get](/docs/hugo/commands/hugo_mod_get/) - Resolves dependencies in your current Hugo project
+- [hugo mod graph](/docs/hugo/commands/hugo_mod_graph/) - 打印模块依赖图
+- [hugo mod init](/docs/hugo/commands/hugo_mod_init/) - Initialize this project as a Hugo Module
+- [hugo mod npm](/docs/hugo/commands/hugo_mod_npm/) - Various npm helpers
+- [hugo mod tidy](/docs/hugo/commands/hugo_mod_tidy/) - Remove unused entries in go.mod and go.sum
+- [hugo mod vendor](/docs/hugo/commands/hugo_mod_vendor/) - Vendor all module dependencies into the \_vendor directory
+- [hugo mod verify](/docs/hugo/commands/hugo_mod_verify/) - Verify dependencies

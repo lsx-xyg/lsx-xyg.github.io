@@ -12,7 +12,7 @@ title: "URL"
 返回值
 :   string
 
-对于关联到页面的菜单条目，`URL` 方法返回页面的 [`RelPermalink`](https://gohugo.io/methods/page/relpermalink/)，否则返回条目的 `url` 属性。
+对于关联到页面的菜单条目，`URL` 方法返回页面的 [`RelPermalink`](/docs/hugo/methods/page/relpermalink/)，否则返回条目的 `url` 属性。
 
 ```
 <ul>

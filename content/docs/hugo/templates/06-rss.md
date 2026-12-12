@@ -60,7 +60,7 @@ hugo.json
 }
 ```
 
-要为所有[页面种类](https://gohugo.io/quick-reference/glossary/#page-kind)禁用订阅源生成：
+要为所有[页面种类](/docs/hugo/quick-reference/05-glossary/#page-kind)禁用订阅源生成：
 
 hugo.yaml
 
@@ -171,7 +171,7 @@ Hugo 将其渲染为：
 
 ## 覆盖内置模板
 
-通过创建一个或多个自己的模板来覆盖 Hugo 的[内置 RSS 模板](https://github.com/gohugoio/hugo/blob/master/tpl/tplimpl/embedded/templates/rss.xml)。Hugo 使用[模板查找顺序](https://gohugo.io/templates/lookup-order/)选择 RSS 模板。要对所有订阅源使用一个模板，创建 `layouts/rss.xml`。要为 home、section、taxonomy 和 term 页面使用不同的模板，创建这些模板：
+通过创建一个或多个自己的模板来覆盖 Hugo 的[内置 RSS 模板](https://github.com/gohugoio/hugo/blob/master/tpl/tplimpl/embedded/templates/rss.xml)。Hugo 使用[模板查找顺序](/docs/hugo/templates/02-lookup-order/)选择 RSS 模板。要对所有订阅源使用一个模板，创建 `layouts/rss.xml`。要为 home、section、taxonomy 和 term 页面使用不同的模板，创建这些模板：
 
 ```
 layouts/

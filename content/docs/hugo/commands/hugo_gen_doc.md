@@ -48,4 +48,4 @@ hugo gen doc [flags] [args]
 
 ### 另请参见
 
-有关可用样式的预览，请参阅 <https://gohugo.io/quick-reference/syntax-highlighting-styles/>。
+有关可用样式的预览，请参阅 </docs/hugo/quick-reference/08-syntax-highlighting-styles/>。

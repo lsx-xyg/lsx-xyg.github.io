@@ -23,7 +23,7 @@ title: "Role"
 在 `Role` 对象上使用这些方法。
 
 `IsDefault`
-:   (`bool`) 报告这是否为[默认角色](https://gohugo.io/quick-reference/glossary/#default-role)。
+:   (`bool`) 报告这是否为[默认角色](/docs/hugo/quick-reference/05-glossary/#default-role)。
 
     ```
     {{ site.Role.IsDefault }} → true

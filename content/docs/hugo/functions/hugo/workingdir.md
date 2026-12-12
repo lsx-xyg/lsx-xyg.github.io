@@ -15,7 +15,7 @@ weight: 18
 
 ## 用法
 
-`hugo.WorkingDir` 函数返回[项目](https://gohugo.io/quick-reference/glossary/#project)工作目录的绝对路径。默认是运行 `hugo` 命令时所在的目录，可用 `--source` 命令行参数改变。
+`hugo.WorkingDir` 函数返回[项目](/docs/hugo/quick-reference/05-glossary/#project)工作目录的绝对路径。默认是运行 `hugo` 命令时所在的目录，可用 `--source` 命令行参数改变。
 
 ## 示例
 

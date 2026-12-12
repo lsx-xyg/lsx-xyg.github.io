@@ -20,7 +20,7 @@ weight: 26
 
 `collections.Uniq` 函数删除给定切片中的重复元素，返回新切片。函数保留每个元素第一次出现的位置，不会排序返回的切片。
 
-[`time.Time`](https://gohugo.io/quick-reference/data-types/#dates-and-times) 值按其所代表的时刻比较，与时区无关。要比较日期字符串（例如 front matter 中的[自定义日期参数](https://gohugo.io/content-management/front-matter/#parameters)），请先用 [`time.AsTime`](https://gohugo.io/functions/time/astime/) 函数转换。
+[`time.Time`](/docs/hugo/quick-reference/01-data-types/#dates-and-times) 值按其所代表的时刻比较，与时区无关。要比较日期字符串（例如 front matter 中的[自定义日期参数](/docs/hugo/content-management/03-front-matter/#parameters)），请先用 [`time.AsTime`](/docs/hugo/functions/time/astime/) 函数转换。
 
 ## 示例
 

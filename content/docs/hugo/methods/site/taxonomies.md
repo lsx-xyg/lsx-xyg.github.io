@@ -226,7 +226,7 @@ Hugo 渲染结果为：
 </ul>
 ```
 
-Hugo 的分类法系统功能强大，可让你对内容分类并在页面之间建立关系。完整说明与示例请参见[分类法](https://gohugo.io/content-management/taxonomies/)一节。
+Hugo 的分类法系统功能强大，可让你对内容分类并在页面之间建立关系。完整说明与示例请参见[分类法](/docs/hugo/content-management/10-taxonomies/)一节。
 
 ## 示例
 

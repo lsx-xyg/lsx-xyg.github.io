@@ -22,7 +22,7 @@ weight: 2
 
 Go [`fmt`](https://pkg.go.dev/fmt) 包的文档说明了格式串的结构与内容。
 
-与 [`fmt.Errorf`](https://gohugo.io/functions/fmt/errorf/) 函数不同，`fmt.Erroridf` 记录的错误可以被屏蔽：把它的 `ID` 加入项目配置中的 [`ignoreLogs`](https://gohugo.io/configuration/all/#ignorelogs) 数组即可。被屏蔽的错误不会记录日志，构建也不会失败。
+与 [`fmt.Errorf`](/docs/hugo/functions/fmt/errorf/) 函数不同，`fmt.Erroridf` 记录的错误可以被屏蔽：把它的 `ID` 加入项目配置中的 [`ignoreLogs`](/docs/hugo/configuration/02-all/#ignorelogs) 数组即可。被屏蔽的错误不会记录日志，构建也不会失败。
 
 ## 示例
 

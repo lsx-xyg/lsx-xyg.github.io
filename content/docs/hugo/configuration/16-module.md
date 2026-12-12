@@ -59,13 +59,13 @@ module:
 :   （`string`）在执行模块操作的 Go 命令时配置 `GOAUTH`。这是一个以分号分隔的认证命令列表，用于 go-import 与 HTTPS 模块镜像的交互。这对私有仓库很有用。更多信息参见 `go help goauth`。
 
 `noProxy`
-:   （`string`）以逗号分隔的 [glob 模式](https://gohugo.io/quick-reference/glossary/#glob-pattern)列表，匹配不应使用[已配置代理服务器](#proxy)的路径。
+:   （`string`）以逗号分隔的 [glob 模式](/docs/hugo/quick-reference/05-glossary/#glob-pattern)列表，匹配不应使用[已配置代理服务器](#proxy)的路径。
 
 `noVendor`
-:   （`string`）匹配在 vendor 时要跳过的模块路径的 [glob 模式](https://gohugo.io/quick-reference/glossary/#glob-pattern)。
+:   （`string`）匹配在 vendor 时要跳过的模块路径的 [glob 模式](/docs/hugo/quick-reference/05-glossary/#glob-pattern)。
 
 `private`
-:   （`string`）以逗号分隔的 [glob 模式](https://gohugo.io/quick-reference/glossary/#glob-pattern)列表，匹配应被视为私有的路径。
+:   （`string`）以逗号分隔的 [glob 模式](/docs/hugo/quick-reference/05-glossary/#glob-pattern)列表，匹配应被视为私有的路径。
 
 `proxy`
 :   （`string`）用于下载远程模块的代理服务器。默认为 `direct`，即 `git clone` 之类的方式。
@@ -240,11 +240,11 @@ module:
 
 `version`
 :   **v0.150.0 新增**
-:   （`string`）把导入固定到特定版本的[版本查询](https://go.dev/ref/mod#version-queries)。详见[固定模块版本](https://gohugo.io/hugo-modules/use-modules/#pin)。
+:   （`string`）把导入固定到特定版本的[版本查询](https://go.dev/ref/mod#version-queries)。详见[固定模块版本](/docs/hugo/hugo-modules/02-use-modules/#pin)。
 
 ## 挂载（mounts）
 
-*挂载*（mount）是一种配置对象，它把文件路径（source）映射到 Hugo [*统一文件系统*](https://gohugo.io/quick-reference/glossary/#unified-file-system)中的[*组件*](https://gohugo.io/quick-reference/glossary/#component)路径（target）。
+*挂载*（mount）是一种配置对象，它把文件路径（source）映射到 Hugo [*统一文件系统*](/docs/hugo/quick-reference/05-glossary/#unified-file-system)中的[*组件*](/docs/hugo/quick-reference/05-glossary/#component)路径（target）。
 
 如果你定义了一个或多个挂载来把文件系统路径映射到组件路径，就不要再使用这些旧版配置项：`archetypeDir`、`assetDir`、`contentDir`、`dataDir`、`i18nDir`、`layoutDir` 或 `staticDir`。
 
@@ -551,7 +551,7 @@ module:
 ```
 
 `source`
-:   （`string`）挂载的源目录。对于主项目，它可以是相对于项目的路径或绝对路径，也可以是[符号链接](https://gohugo.io/getting-started/directory-structure/#symbolic-links)。对于其他模块，它必须相对于模块根目录，且不能解析到模块之外的路径。
+:   （`string`）挂载的源目录。对于主项目，它可以是相对于项目的路径或绝对路径，也可以是[符号链接](/docs/hugo/getting-started/02-directory-structure/#symbolic-links)。对于其他模块，它必须相对于模块根目录，且不能解析到模块之外的路径。
     **v0.152.2 新增**
 
     例外是以 `node_modules/` 开头的路径。当模块挂载这样的路径时，Hugo 会先在模块内查找，然后在项目根目录下查找。这允许模块使用安装在项目中的 npm 包。例如：
@@ -594,7 +594,7 @@ module:
     对于主项目之外的模块，如果源是符号链接，或位于一个本身是符号链接的目录之下，Hugo 会忽略该挂载。对于以 `node_modules/` 开头、且 Hugo 在项目根目录下找到的路径，Hugo 允许那些解析到项目内路径的符号链接（例如 pnpm 创建的链接），并忽略那些解析到项目外路径的链接。
 
 `target`
-:   （`string`）挂载在 Hugo [统一文件系统](https://gohugo.io/quick-reference/glossary/#unified-file-system)中的位置。它必须以 Hugo 的某个[组件](https://gohugo.io/quick-reference/glossary/#component)目录开头：archetypes、assets、content、data、i18n、layouts 或 static。例如 `content/blog`。
+:   （`string`）挂载在 Hugo [统一文件系统](/docs/hugo/quick-reference/05-glossary/#unified-file-system)中的位置。它必须以 Hugo 的某个[组件](/docs/hugo/quick-reference/05-glossary/#component)目录开头：archetypes、assets、content、data、i18n、layouts 或 static。例如 `content/blog`。
 
 `disableWatch`
 :   （`bool`）是否在监视模式下禁用对此挂载的监视。默认为 `false`。
@@ -605,7 +605,7 @@ module:
 
 `files`
 :   **v0.153.0 新增**
-:   （`[]string`）定义要包含或排除的文件的 [glob 切片](https://gohugo.io/quick-reference/glossary/#glob-slice)。
+:   （`[]string`）定义要包含或排除的文件的 [glob 切片](/docs/hugo/quick-reference/05-glossary/#glob-slice)。
 
 `includeFiles`
 :   **v0.153.0 已废弃**
@@ -617,7 +617,7 @@ module:
 
 `sites`
 :   **v0.153.0 新增**
-:   （`map`）用于为该挂载定义[站点矩阵](https://gohugo.io/quick-reference/glossary/#sites-matrix)和[站点补集](https://gohugo.io/quick-reference/glossary/#sites-complements)的映射。与 `content`、`layouts` 挂载相关，在多主机模式下也与 `static` 挂载相关。对于 `static` 和 `layouts`，只支持 `matrix` 关键字。
+:   （`map`）用于为该挂载定义[站点矩阵](/docs/hugo/quick-reference/05-glossary/#sites-matrix)和[站点补集](/docs/hugo/quick-reference/05-glossary/#sites-complements)的映射。与 `content`、`layouts` 挂载相关，在多主机模式下也与 `static` 挂载相关。对于 `static` 和 `layouts`，只支持 `matrix` 关键字。
 
 ### 示例
 

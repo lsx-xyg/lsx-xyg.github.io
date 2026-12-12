@@ -18,7 +18,7 @@ title: "ByLanguage"
 2. 日期（降序）
 3. LinkTitle（升序）
 
-几乎从不需要此方法。已经包含多种语言的页面集合，例如 `Page` 对象上 [`Rotate`](https://gohugo.io/methods/page/rotate/)、[`Translations`](https://gohugo.io/methods/page/translations/) 或 [`AllTranslations`](https://gohugo.io/methods/page/alltranslations/) 方法返回的集合，已经按语言权重排序。
+几乎从不需要此方法。已经包含多种语言的页面集合，例如 `Page` 对象上 [`Rotate`](/docs/hugo/methods/page/rotate/)、[`Translations`](/docs/hugo/methods/page/translations/) 或 [`AllTranslations`](/docs/hugo/methods/page/alltranslations/) 方法返回的集合，已经按语言权重排序。
 
 这个刻意构造的示例聚合所有站点的页面，然后按语言排序：
 

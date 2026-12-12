@@ -18,7 +18,7 @@ weight: 23
 
 ## 用法
 
-`strings.Title` 函数返回给定字符串，转为标题大小写。默认情况下 Hugo 遵循[美联社体例手册](https://www.apstylebook.com/)发布的字母大写规则。要改用其他规则，请修改项目配置中的 [`titleCaseStyle`](https://gohugo.io/configuration/all/#title-case-style) 设置。
+`strings.Title` 函数返回给定字符串，转为标题大小写。默认情况下 Hugo 遵循[美联社体例手册](https://www.apstylebook.com/)发布的字母大写规则。要改用其他规则，请修改项目配置中的 [`titleCaseStyle`](/docs/hugo/configuration/02-all/#title-case-style) 设置。
 
 ## 示例
 

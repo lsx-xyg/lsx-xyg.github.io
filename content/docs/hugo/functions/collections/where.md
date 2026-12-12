@@ -31,10 +31,10 @@ collections.Where SLICE KEY [OPERATOR] VALUE
 ## 参数
 
 `SLICE`
-:   （`[]any`）[页面集合](https://gohugo.io/quick-reference/glossary/#page-collection)或由[映射](https://gohugo.io/quick-reference/glossary/#map)组成的[切片](https://gohugo.io/quick-reference/glossary/#slice)。
+:   （`[]any`）[页面集合](/docs/hugo/quick-reference/05-glossary/#page-collection)或由[映射](/docs/hugo/quick-reference/05-glossary/#map)组成的[切片](/docs/hugo/quick-reference/05-glossary/#slice)。
 
 `KEY`
-:   （`string`）要与 `VALUE` 比较的页面值或映射值的键。对于页面集合，常用的比较键有 `Section`、`Type` 和 `Params`。要与页面 `Params` 映射中的成员比较，请按下面所示[链式](https://gohugo.io/quick-reference/glossary/#chain)连接子键：
+:   （`string`）要与 `VALUE` 比较的页面值或映射值的键。对于页面集合，常用的比较键有 `Section`、`Type` 和 `Params`。要与页面 `Params` 映射中的成员比较，请按下面所示[链式](/docs/hugo/quick-reference/05-glossary/#chain)连接子键：
 
 ```
 {{ $result := collections.Where site.RegularPages "Params.foo" "bar" }}
@@ -77,7 +77,7 @@ collections.Where SLICE KEY [OPERATOR] VALUE
     :   报告给定字段值（一个切片）是否与 `VALUE` 有一个或多个公共元素。
 
     `like`
-    :   报告给定字段值是否匹配 `VALUE` 指定的[正则表达式](https://gohugo.io/quick-reference/glossary/#regular-expression)。使用 `like` 运算符比较 `string` 值。把其他数据类型与正则表达式比较时，`like` 运算符返回 `false`。
+    :   报告给定字段值是否匹配 `VALUE` 指定的[正则表达式](/docs/hugo/quick-reference/05-glossary/#regular-expression)。使用 `like` 运算符比较 `string` 值。把其他数据类型与正则表达式比较时，`like` 运算符返回 `false`。
 
 `VALUE`
 :   （`any`）用于比较的值。要比较的值必须具有可比较的数据类型。例如：
@@ -106,7 +106,7 @@ collections.Where SLICE KEY [OPERATOR] VALUE
 
 ### 字符串比较
 
-把给定字段的值与 [`string`](https://gohugo.io/quick-reference/glossary/#string) 比较：
+把给定字段的值与 [`string`](/docs/hugo/quick-reference/05-glossary/#string) 比较：
 
 ```
 {{ $pages := collections.Where site.RegularPages "Section" "eq" "books" }}
@@ -115,7 +115,7 @@ collections.Where SLICE KEY [OPERATOR] VALUE
 
 ### 数字比较
 
-把给定字段的值与 [`int`](https://gohugo.io/quick-reference/glossary/#int) 或 [`float`](https://gohugo.io/quick-reference/glossary/#float) 比较：
+把给定字段的值与 [`int`](/docs/hugo/quick-reference/05-glossary/#int) 或 [`float`](/docs/hugo/quick-reference/05-glossary/#float) 比较：
 
 ```
 {{ $books := collections.Where site.RegularPages "Section" "eq" "books" }}
@@ -130,7 +130,7 @@ collections.Where SLICE KEY [OPERATOR] VALUE
 
 ### 布尔比较
 
-把给定字段的值与 [`bool`](https://gohugo.io/quick-reference/glossary/#bool) 比较：
+把给定字段的值与 [`bool`](/docs/hugo/quick-reference/05-glossary/#bool) 比较：
 
 ```
 {{ $books := collections.Where site.RegularPages "Section" "eq" "books" }}
@@ -143,7 +143,7 @@ collections.Where SLICE KEY [OPERATOR] VALUE
 
 ### 成员比较
 
-把 [`scalar`](https://gohugo.io/quick-reference/glossary/#scalar) 与 [`slice`](https://gohugo.io/quick-reference/glossary/#slice) 比较，返回 `color` 页面参数为 `red` 或 `yellow` 的页面：
+把 [`scalar`](/docs/hugo/quick-reference/05-glossary/#scalar) 与 [`slice`](/docs/hugo/quick-reference/05-glossary/#slice) 比较，返回 `color` 页面参数为 `red` 或 `yellow` 的页面：
 
 ```
 {{ $fruit := collections.Where site.RegularPages "Section" "eq" "fruit" }}
@@ -188,11 +188,11 @@ Go 的 [`regexp`](https://pkg.go.dev/regexp) 包实现 [RE2 语法](https://gith
 
 ### 日期比较
 
-比较预定义的 front matter 日期，或在 front matter 的 `params` 键下指定为[自定义页面参数](https://gohugo.io/content-management/front-matter/#parameters)的自定义日期。函数比较 [`time.Time`](https://gohugo.io/quick-reference/data-types/#dates-and-times) 值时，按其所代表的时刻比较，与时区无关。
+比较预定义的 front matter 日期，或在 front matter 的 `params` 键下指定为[自定义页面参数](/docs/hugo/content-management/03-front-matter/#parameters)的自定义日期。函数比较 [`time.Time`](/docs/hugo/quick-reference/01-data-types/#dates-and-times) 值时，按其所代表的时刻比较，与时区无关。
 
 #### 预定义日期
 
-共有四个预定义 front matter 日期：[`date`](https://gohugo.io/content-management/front-matter/#date)、[`publishDate`](https://gohugo.io/content-management/front-matter/#publishdate)、[`lastmod`](https://gohugo.io/content-management/front-matter/#lastmod) 和 [`expiryDate`](https://gohugo.io/content-management/front-matter/#expirydate)。无论 front matter 使用 TOML、YAML 还是 JSON 格式，它们都是 `time.Time` 值，因此可以进行精确比较。
+共有四个预定义 front matter 日期：[`date`](/docs/hugo/content-management/03-front-matter/#date)、[`publishDate`](/docs/hugo/content-management/03-front-matter/#publishdate)、[`lastmod`](/docs/hugo/content-management/03-front-matter/#lastmod) 和 [`expiryDate`](/docs/hugo/content-management/03-front-matter/#expirydate)。无论 front matter 使用 TOML、YAML 还是 JSON 格式，它们都是 `time.Time` 值，因此可以进行精确比较。
 
 返回当前年份之前创建的页面：
 
@@ -224,7 +224,7 @@ eventDate = 2024-04-01
 {{ $futureEvents := collections.Where $events "Params.eventDate" "gt" now }}
 ```
 
-JSON 或 YAML front matter 中的自定义日期，以及 TOML front matter 中加引号的自定义日期，都是字符串。把字符串与 `time.Time` 值比较时，无论使用何种运算符，都不会匹配任何页面。要比较这些日期，请遍历页面，并用 [`time.AsTime`](https://gohugo.io/functions/time/astime/) 函数转换每个日期：
+JSON 或 YAML front matter 中的自定义日期，以及 TOML front matter 中加引号的自定义日期，都是字符串。把字符串与 `time.Time` 值比较时，无论使用何种运算符，都不会匹配任何页面。要比较这些日期，请遍历页面，并用 [`time.AsTime`](/docs/hugo/functions/time/astime/) 函数转换每个日期：
 
 ```
 {{ $events := collections.Where site.RegularPages "Type" "events" }}
@@ -265,7 +265,7 @@ JSON 或 YAML front matter 中的自定义日期，以及 TOML front matter 中�
 
 ### 可移植的分区比较
 
-为避免在模块中硬编码分区名称，可以把 `Section` 字段的值与 `Site` 对象的 [`MainSections`](https://gohugo.io/methods/site/mainsections/) 方法返回的切片比较：
+为避免在模块中硬编码分区名称，可以把 `Section` 字段的值与 `Site` 对象的 [`MainSections`](/docs/hugo/methods/site/mainsections/) 方法返回的切片比较：
 
 ```
 {{ $pages := collections.Where site.RegularPages "Section" "in" site.MainSections }}
@@ -392,7 +392,7 @@ content/
 </ul>
 ```
 
-在不等测试中排除具有未定义字段的页面：使用 [`collections.Complement`](https://gohugo.io/functions/collections/complement/) 函数移除 `nil` 比较返回的页面：
+在不等测试中排除具有未定义字段的页面：使用 [`collections.Complement`](/docs/hugo/functions/collections/complement/) 函数移除 `nil` 比较返回的页面：
 
 ```
 {{ $p1 := collections.Where site.RegularPages "Params.exclude" "ne" true }}

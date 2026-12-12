@@ -8,7 +8,7 @@ weight: 21
 
 把字符串声明为安全的 CSS、HTML、属性、JavaScript 或 URL。
 
-本组共 6 个函数。官方同组函数另见 [Hugo 文档 functions/safe](https://gohugo.io/functions/safe/)。
+本组共 6 个函数。官方同组函数另见 [Hugo 文档 functions/safe](/docs/hugo/functions/safe/)。
 
 | 函数 |
 | --- |

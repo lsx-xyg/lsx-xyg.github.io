@@ -17,9 +17,9 @@ weight: 12
 
 `transform.ToMath` 函数返回把以 LaTeX 语法书写的数学标记渲染为 HTML 的结果。Hugo 内置了 [KaTeX](https://katex.org/) 渲染引擎的实例，无需另外安装。
 
-可以在[直通（passthrough）渲染钩子](https://gohugo.io/render-hooks/passthrough/)中调用本函数，在构建站点时渲染数学标记，而不必在客户端用 MathJax 或 KaTeX 渲染。
+可以在[直通（passthrough）渲染钩子](/docs/hugo/render-hooks/07-passthrough/)中调用本函数，在构建站点时渲染数学标记，而不必在客户端用 MathJax 或 KaTeX 渲染。
 
-Hugo 会把结果缓存到内存和 [`misc`](https://gohugo.io/configuration/caches/#misc) 文件缓存中，因此即使跨多次构建，用相同参数多次调用该函数的开销也很小。
+Hugo 会把结果缓存到内存和 [`misc`](/docs/hugo/configuration/04-caches/#misc) 文件缓存中，因此即使跨多次构建，用相同参数多次调用该函数的开销也很小。
 
 默认情况下，Hugo 把数学标记渲染为 [MathML](https://developer.mozilla.org/en-US/docs/Web/MathML)，显示结果不需要任何 CSS。
 
@@ -109,7 +109,7 @@ $$C_p[\ce{H2O(l)}] = \pu{75.3 J // mol K}$$
 在直通渲染钩子中，于模板内处理错误：
 
 第 1 步
-:   在项目配置中启用并配置 Goldmark 的[直通扩展](https://gohugo.io/configuration/markup/#passthrough)。直通扩展会原样保留分隔片段内的 Markdown 源码，包括分隔符本身。
+:   在项目配置中启用并配置 Goldmark 的[直通扩展](/docs/hugo/configuration/12-markup/#passthrough)。直通扩展会原样保留分隔片段内的 Markdown 源码，包括分隔符本身。
 
     `hugo.yaml`
 

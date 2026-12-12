@@ -12,7 +12,7 @@ title: "Render"
 返回值
 :   template.HTML
 
-`Page` 对象上的 `Render` 方法以给定页面作为[上下文](https://gohugo.io/quick-reference/glossary/#context)渲染一个[视图模板](https://gohugo.io/templates/types/#view)，或使用可选的 context 参数。
+`Page` 对象上的 `Render` 方法以给定页面作为[上下文](/docs/hugo/quick-reference/05-glossary/#context)渲染一个[视图模板](/docs/hugo/templates/03-types/#view)，或使用可选的 context 参数。
 
 [v0.164.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.164.0)
 
@@ -22,7 +22,7 @@ title: "Render"
 
 此方法现在接受一个可选的 `CONTEXT` 参数。
 
-`VIEW` 参数是一个 *view* 模板的名称，可选地以斜杠分隔的目录路径作为前缀。不要包含文件扩展名。Hugo 通过[模板查找顺序](https://gohugo.io/templates/lookup-order/)解析模板，因此同一个 `VIEW` 值可能映射到不同的模板，具体取决于正在渲染的页面。
+`VIEW` 参数是一个 *view* 模板的名称，可选地以斜杠分隔的目录路径作为前缀。不要包含文件扩展名。Hugo 通过[模板查找顺序](/docs/hugo/templates/02-lookup-order/)解析模板，因此同一个 `VIEW` 值可能映射到不同的模板，具体取决于正在渲染的页面。
 
 默认情况下，Hugo 在渲染模板时把 `Page` 对象作为上下文（圆点）传递。要传递不同的上下文，请提供可选的 `CONTEXT` 参数。
 
@@ -120,11 +120,11 @@ layouts/_views/summary.html
 
 ## 注释
 
-虽然类似于 [`partial`](https://gohugo.io/functions/partials/include/) 函数，但有关键区别。
+虽然类似于 [`partial`](/docs/hugo/functions/partials/include/) 函数，但有关键区别。
 
 | `Render` 方法 | `partials.Include` 函数 |
 | --- | --- |
 | 默认情况下，`Page` 对象是上下文。你可以传入可选的 `CONTEXT` 参数替换它，从而可以传入对象、切片、map 和标量的组合。 | 没有默认上下文。你可以传入可选的 `CONTEXT` 参数，从而可以传入对象、切片、map 和标量的组合。 |
-| Hugo 通过[模板查找顺序](https://gohugo.io/templates/lookup-order/)自动解析模板，可针对任何页面类型、内容类型、逻辑路径、语言或输出格式。 | Hugo 搜索匹配模板时不考虑当前页面类型、内容类型、逻辑路径、语言或输出格式。 |
+| Hugo 通过[模板查找顺序](/docs/hugo/templates/02-lookup-order/)自动解析模板，可针对任何页面类型、内容类型、逻辑路径、语言或输出格式。 | Hugo 搜索匹配模板时不考虑当前页面类型、内容类型、逻辑路径、语言或输出格式。 |
 | 你可以把模板放在 `layouts` 目录内的任意层级。 | 你必须把模板放在 `layouts/_partials` 目录内。 |
-| 没有缓存变体。 | [`partials.IncludeCached`](https://gohugo.io/functions/partials/includecached/) 函数是缓存变体。 |
+| 没有缓存变体。 | [`partials.IncludeCached`](/docs/hugo/functions/partials/includecached/) 函数是缓存变体。 |

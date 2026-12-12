@@ -14,7 +14,7 @@ title: "BundleType"
 
 ## 用法
 
-`Page` 对象上的 `BundleType` 方法：如果页面是[branch bundle](https://gohugo.io/quick-reference/glossary/#branch-bundle) 返回 `branch`，如果是[leaf bundle](https://gohugo.io/quick-reference/glossary/#leaf-bundle) 返回 `leaf`，如果页面不是[页面包](https://gohugo.io/content-management/organization/#page-bundles) 则返回空字符串。
+`Page` 对象上的 `BundleType` 方法：如果页面是[branch bundle](/docs/hugo/quick-reference/05-glossary/#branch-bundle) 返回 `branch`，如果是[leaf bundle](/docs/hugo/quick-reference/05-glossary/#leaf-bundle) 返回 `leaf`，如果页面不是[页面包](/docs/hugo/content-management/04-organization/#page-bundles) 则返回空字符串。
 
 ## 示例
 

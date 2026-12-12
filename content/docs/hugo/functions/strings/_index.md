@@ -8,7 +8,7 @@ weight: 1
 
 处理字符串：查找、替换、裁剪、大小写、截断、统计等。
 
-本组共 32 个函数。官方同组函数另见 [Hugo 文档 functions/strings](https://gohugo.io/functions/strings/)。
+本组共 32 个函数。官方同组函数另见 [Hugo 文档 functions/strings](/docs/hugo/functions/strings/)。
 
 | 函数 |
 | --- |

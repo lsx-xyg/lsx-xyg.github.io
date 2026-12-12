@@ -7,4 +7,4 @@ weight: 4
 
 对给定资源的内容进行加密哈希。
 
-参见 [`resources.Fingerprint`](https://gohugo.io/functions/resources/fingerprint/) 函数。
+参见 [`resources.Fingerprint`](/docs/hugo/functions/resources/fingerprint/) 函数。

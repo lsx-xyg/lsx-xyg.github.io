@@ -38,8 +38,8 @@ title: "hugo completion"
 
 ### 另请参见
 
-- [hugo](https://gohugo.io/commands/hugo/) - 构建你的项目
-- [hugo completion bash](https://gohugo.io/commands/hugo_completion_bash/) - 为 bash 生成自动补全脚本
-- [hugo completion fish](https://gohugo.io/commands/hugo_completion_fish/) - 为 fish 生成自动补全脚本
-- [hugo completion powershell](https://gohugo.io/commands/hugo_completion_powershell/) - 为 powershell 生成自动补全脚本
-- [hugo completion zsh](https://gohugo.io/commands/hugo_completion_zsh/) - 为 zsh 生成自动补全脚本
+- [hugo](/docs/hugo/commands/hugo/) - 构建你的项目
+- [hugo completion bash](/docs/hugo/commands/hugo_completion_bash/) - 为 bash 生成自动补全脚本
+- [hugo completion fish](/docs/hugo/commands/hugo_completion_fish/) - 为 fish 生成自动补全脚本
+- [hugo completion powershell](/docs/hugo/commands/hugo_completion_powershell/) - 为 powershell 生成自动补全脚本
+- [hugo completion zsh](/docs/hugo/commands/hugo_completion_zsh/) - 为 zsh 生成自动补全脚本

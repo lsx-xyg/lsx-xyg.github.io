@@ -23,7 +23,7 @@ title: "Version"
 在 `Version` 对象上使用这些方法。
 
 `IsDefault`
-:   (`bool`) 报告这是否为[默认版本](https://gohugo.io/quick-reference/glossary/#default-version)。
+:   (`bool`) 报告这是否为[默认版本](/docs/hugo/quick-reference/05-glossary/#default-version)。
 
     ```
     {{ site.Version.IsDefault }} → true

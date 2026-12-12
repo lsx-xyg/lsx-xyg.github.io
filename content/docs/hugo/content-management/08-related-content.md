@@ -35,10 +35,10 @@ layouts/\_partials/related.html
 :   （`page`）要为其查找相关内容的页面。指定选项映射时必需。
 
 `namedSlices`
-:   （`slice`）要搜索的关键词，用 [`keyVals`](https://gohugo.io/functions/collections/keyvals/) 函数表示为 `KeyValues` 的切片。
+:   （`slice`）要搜索的关键词，用 [`keyVals`](/docs/hugo/functions/collections/keyvals/) 函数表示为 `KeyValues` 的切片。
 
 `fragments`
-:   （`slice`）一个特殊关键词列表，用于配置为 "fragments" 类型的索引。它将匹配文档的[片段](https://gohugo.io/quick-reference/glossary/#fragment)标识符。
+:   （`slice`）一个特殊关键词列表，用于配置为 "fragments" 类型的索引。它将匹配文档的[片段](/docs/hugo/quick-reference/05-glossary/#fragment)标识符。
 
 一个使用上述所有选项的虚构示例：
 
@@ -133,4 +133,4 @@ hugo.json
 
 ## 配置
 
-参见[配置相关内容](https://gohugo.io/configuration/related-content/)。
+参见[配置相关内容](/docs/hugo/configuration/24-related-content/)。

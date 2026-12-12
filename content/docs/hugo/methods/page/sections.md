@@ -12,7 +12,7 @@ title: "Sections"
 返回值
 :   page.Pages
 
-`Page` 对象上的 `Sections` 方法可用于这些[页面类型](https://gohugo.io/quick-reference/glossary/#page-kind)：`home`、`section` 和 `taxonomy`。这些页面类型的模板在[上下文](https://gohugo.io/quick-reference/glossary/#context)中收到一个页面[集合](https://gohugo.io/quick-reference/glossary/#collection)，按[默认排序顺序](https://gohugo.io/quick-reference/glossary/#default-sort-order)排列。
+`Page` 对象上的 `Sections` 方法可用于这些[页面类型](/docs/hugo/quick-reference/05-glossary/#page-kind)：`home`、`section` 和 `taxonomy`。这些页面类型的模板在[上下文](/docs/hugo/quick-reference/05-glossary/#context)中收到一个页面[集合](/docs/hugo/quick-reference/05-glossary/#collection)，按[默认排序顺序](/docs/hugo/quick-reference/05-glossary/#default-sort-order)排列。
 
 使用这个内容结构：
 

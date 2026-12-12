@@ -71,17 +71,17 @@ defaultContentRoleInSubdir = false
 ```
 
 `defaultContentRole`
-:   （`string`）项目的[默认角色](https://gohugo.io/quick-reference/glossary/#default-role)。当定义了一个或多个角色时，此值必须匹配某个已定义的角色名称。
+:   （`string`）项目的[默认角色](/docs/hugo/quick-reference/05-glossary/#default-role)。当定义了一个或多个角色时，此值必须匹配某个已定义的角色名称。
 
 `defaultContentRoleInSubdir`
-:   （`bool`）是否把默认内容角色发布到与 [`defaultContentRole`](https://gohugo.io/configuration/roles/#defaultcontentrole) 匹配的子目录中。默认为 `false`。
+:   （`bool`）是否把默认内容角色发布到与 [`defaultContentRole`](/docs/hugo/configuration/25-roles/#defaultcontentrole) 匹配的子目录中。默认为 `false`。
 
 ## 角色设置
 
 用以下设置定义 Hugo 如何排列角色。
 
 `weight`
-:   （`int`）角色[权重](https://gohugo.io/quick-reference/glossary/#weight)。当设置为非零值时，这是该角色的主要排序标准。
+:   （`int`）角色[权重](/docs/hugo/quick-reference/05-glossary/#weight)。当设置为非零值时，这是该角色的主要排序标准。
 
 ## 排序顺序
 

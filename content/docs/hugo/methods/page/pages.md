@@ -12,7 +12,7 @@ title: "Pages"
 返回值
 :   page.Pages
 
-`Page` 对象上的 `Pages` 方法可用于这些[页面类型](https://gohugo.io/quick-reference/glossary/#page-kind)：`home`、`section`、`taxonomy` 和 `term`。这些页面类型的模板在[上下文](https://gohugo.io/quick-reference/glossary/#context)中收到一个页面[集合](https://gohugo.io/quick-reference/glossary/#collection)，按[默认排序顺序](https://gohugo.io/quick-reference/glossary/#default-sort-order)排列。
+`Page` 对象上的 `Pages` 方法可用于这些[页面类型](/docs/hugo/quick-reference/05-glossary/#page-kind)：`home`、`section`、`taxonomy` 和 `term`。这些页面类型的模板在[上下文](/docs/hugo/quick-reference/05-glossary/#context)中收到一个页面[集合](/docs/hugo/quick-reference/05-glossary/#collection)，按[默认排序顺序](/docs/hugo/quick-reference/05-glossary/#default-sort-order)排列。
 
 在模板中遍历页面集合：
 
@@ -79,9 +79,9 @@ lessons/lesson-2/resources/task-list.md
 lessons/lesson-2/resources/worksheet.md
 ```
 
-在最后一个示例中，集合包含了 resources 子目录中的页面。该目录不是[section](https://gohugo.io/quick-reference/glossary/#section)——它不含 `_index.md` 文件。其内容属于 lesson-2 section。
+在最后一个示例中，集合包含了 resources 子目录中的页面。该目录不是[section](/docs/hugo/quick-reference/05-glossary/#section)——它不含 `_index.md` 文件。其内容属于 lesson-2 section。
 
-与 `Site` 对象一起使用时，`Pages` 方法递归返回站点内的所有页面。参见[详情](https://gohugo.io/methods/site/pages/)。
+与 `Site` 对象一起使用时，`Pages` 方法递归返回站点内的所有页面。参见[详情](/docs/hugo/methods/site/pages/)。
 
 ```
 {{ range site.Pages.ByTitle }}

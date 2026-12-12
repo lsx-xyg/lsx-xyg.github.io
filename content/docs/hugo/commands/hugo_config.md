@@ -49,5 +49,5 @@ hugo config [command] [flags]
 
 ### 另请参见
 
-- [hugo](https://gohugo.io/commands/hugo/) - 构建你的项目
-- [hugo config mounts](https://gohugo.io/commands/hugo_config_mounts/) - 打印已配置文件挂载
+- [hugo](/docs/hugo/commands/hugo/) - 构建你的项目
+- [hugo config mounts](/docs/hugo/commands/hugo_config_mounts/) - 打印已配置文件挂载

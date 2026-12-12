@@ -12,7 +12,7 @@ weight: 2
 
 ## 用法
 
-`block` 语句定义一个模板并在原地执行，相当于先用 [`define`](https://gohugo.io/functions/go-template/define/) 语句定义模板，再用 [`template`](https://gohugo.io/functions/go-template/template/) 语句在原地执行。例如下面的代码使用了 `block` 语句：
+`block` 语句定义一个模板并在原地执行，相当于先用 [`define`](/docs/hugo/functions/go-template/define/) 语句定义模板，再用 [`template`](/docs/hugo/functions/go-template/template/) 语句在原地执行。例如下面的代码使用了 `block` 语句：
 
 ```
 {{ block "name" . }} T1 {{ end }}
@@ -25,7 +25,7 @@ weight: 2
 {{ template "name" . }}
 ```
 
-在[基础](https://gohugo.io/templates/types/#base)模板中用 `block` 语句定义页面某个区块的默认内容。要替换默认内容，可在另一个模板中用 `define` 语句重新定义该区块。
+在[基础](/docs/hugo/templates/03-types/#base)模板中用 `block` 语句定义页面某个区块的默认内容。要替换默认内容，可在另一个模板中用 `define` 语句重新定义该区块。
 
 更多信息参见 Go 的 [`text/template`](https://pkg.go.dev/text/template) 文档。
 

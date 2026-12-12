@@ -8,7 +8,7 @@ weight: 25
 
 英文单词的单复数转换与人类可读化。
 
-本组共 3 个函数。官方同组函数另见 [Hugo 文档 functions/inflect](https://gohugo.io/functions/inflect/)。
+本组共 3 个函数。官方同组函数另见 [Hugo 文档 functions/inflect](/docs/hugo/functions/inflect/)。
 
 | 函数 |
 | --- |

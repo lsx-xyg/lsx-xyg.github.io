@@ -20,7 +20,7 @@ weight: 12
 
 `collections.Intersect` 函数返回两个给定切片的公共元素，顺序与第一个切片相同。返回的切片不含重复元素。
 
-要把过滤条件按逻辑 `AND` 组合，可以把本函数与 [`collections.Where`](https://gohugo.io/functions/collections/where/) 函数搭配使用；要按逻辑 `OR` 组合，请使用 [`collections.Union`](https://gohugo.io/functions/collections/union/) 函数。
+要把过滤条件按逻辑 `AND` 组合，可以把本函数与 [`collections.Where`](/docs/hugo/functions/collections/where/) 函数搭配使用；要按逻辑 `OR` 组合，请使用 [`collections.Union`](/docs/hugo/functions/collections/union/) 函数。
 
 ## 示例
 

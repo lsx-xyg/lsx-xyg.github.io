@@ -7,7 +7,7 @@ weight: 7
 
 配置部署到 Amazon S3、Azure Blob Storage 或 Google Cloud Storage。
 
-此配置仅在运行 `hugo deploy` 时相关。参见[详情](https://gohugo.io/host-and-deploy/deploy-with-hugo/)。
+此配置仅在运行 `hugo deploy` 时相关。参见[详情](/docs/hugo/host-and-deploy/12-deploy-with-hugo/)。
 
 ## 顶层设置
 
@@ -79,16 +79,16 @@ deployment:
 :   （`int`）要删除的最大文件数，或 `-1` 表示禁用。默认为 `256`。
 
 `matchers`
-:   （`[]*Matcher`）一个[匹配器](https://gohugo.io/configuration/deployment/#matchers-1)切片。
+:   （`[]*Matcher`）一个[匹配器](/docs/hugo/configuration/07-deployment/#matchers-1)切片。
 
 `order`
-:   （`[]string`）一个有序的[正则表达式](https://gohugo.io/quick-reference/glossary/#regular-expression)切片，决定上传优先级（从左到右）。不匹配任何表达式的文件最后以任意顺序上传。
+:   （`[]string`）一个有序的[正则表达式](/docs/hugo/quick-reference/05-glossary/#regular-expression)切片，决定上传优先级（从左到右）。不匹配任何表达式的文件最后以任意顺序上传。
 
 `target`
-:   （`string`）目标部署[名称](https://gohugo.io/configuration/deployment/#name)。默认为第一个目标。
+:   （`string`）目标部署[名称](/docs/hugo/configuration/07-deployment/#name)。默认为第一个目标。
 
 `targets`
-:   （`[]*Target`）一个[目标](https://gohugo.io/configuration/deployment/#targets-1)切片。
+:   （`[]*Target`）一个[目标](/docs/hugo/configuration/07-deployment/#targets-1)切片。
 
 `workers`
 :   （`int`）上传文件时使用的并发工作线程数。默认为 `10`。
@@ -101,13 +101,13 @@ deployment:
 :   （`string`）CloudFront 分发 ID，适用于使用 Amazon Web Services CloudFront CDN 的情况。部署此目标时 Hugo 会使 CDN 失效。
 
 `exclude`
-:   （`string`）匹配部署到此目标时要排除的文件的[glob 模式](https://gohugo.io/quick-reference/glossary/#glob-pattern)。未通过 include/exclude 过滤的本地文件不会上传，未通过这些过滤的远程文件不会被删除。
+:   （`string`）匹配部署到此目标时要排除的文件的[glob 模式](/docs/hugo/quick-reference/05-glossary/#glob-pattern)。未通过 include/exclude 过滤的本地文件不会上传，未通过这些过滤的远程文件不会被删除。
 
 `googleCloudCDNOrigin`
 :   （`string`）部署此目标时要使其失效的 Google Cloud 项目和 CDN 源，格式为 `<project>/<origin>`。
 
 `include`
-:   （`string`）匹配部署到此目标时要包含的文件的[glob 模式](https://gohugo.io/quick-reference/glossary/#glob-pattern)。未通过 include/exclude 过滤的本地文件不会上传，未通过这些过滤的远程文件不会被删除。
+:   （`string`）匹配部署到此目标时要包含的文件的[glob 模式](/docs/hugo/quick-reference/05-glossary/#glob-pattern)。未通过 include/exclude 过滤的本地文件不会上传，未通过这些过滤的远程文件不会被删除。
 
 `name`
 :   （`string`）此目标的任意名称。
@@ -116,7 +116,7 @@ deployment:
 :   （`bool`）是否把名为 `<dir>/index.html` 的文件映射到远程的 `<dir>`（根 `index.html` 除外）。这对键值云存储（如 Amazon S3、Google Cloud Storage、Azure Blob Storage）很有用，可使规范 URL 与对象键对齐。默认为 `false`。
 
 `url`
-:   （`string`）部署的[目标 URL](https://gohugo.io/configuration/deployment/#destination-urls)。
+:   （`string`）部署的[目标 URL](/docs/hugo/configuration/07-deployment/#destination-urls)。
 
 ## 匹配器
 
@@ -138,7 +138,7 @@ deployment:
 :   （`bool`）文件在上传前是否应进行 gzip 压缩。如果是，`ContentEncoding` 字段会自动设为 `gzip`。默认为 `false`。
 
 `pattern`
-:   （`string`）用于匹配路径的[正则表达式](https://gohugo.io/quick-reference/glossary/#regular-expression)。匹配前路径会转换为使用正斜杠（`/`）。
+:   （`string`）用于匹配路径的[正则表达式](/docs/hugo/quick-reference/05-glossary/#regular-expression)。匹配前路径会转换为使用正斜杠（`/`）。
 
 ## 目标 URL
 

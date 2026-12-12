@@ -12,7 +12,7 @@ title: "Data"
 返回值
 :   map
 
-`Data` 方法返回由 [`resources.GetRemote`](https://gohugo.io/functions/resources/getremote/)、[`css.Build`](https://gohugo.io/functions/css/build/) 和 [`js.Build`](https://gohugo.io/functions/js/build/) 函数生成的资源的补充信息。
+`Data` 方法返回由 [`resources.GetRemote`](/docs/hugo/functions/resources/getremote/)、[`css.Build`](/docs/hugo/functions/css/build/) 和 [`js.Build`](/docs/hugo/functions/js/build/) 函数生成的资源的补充信息。
 
 ## 示例
 
@@ -43,7 +43,7 @@ title: "Data"
 
 `Artifacts`
 :   [v0.165.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.165.0)
-:   (`slice`) 适用于 `css.Build` 和 `js.Build` 函数返回的资源，是作为构建一部分发布的额外输出文件（如 source map 和 esbuild 的 `file` 加载器发出的文件）组成的切片。切片中每个元素提供 `MediaType`、`Permalink` 和 `RelPermalink` 方法。参见 [`css.Build`](https://gohugo.io/functions/css/build/#artifacts) 和 [`js.Build`](https://gohugo.io/functions/js/build/#artifacts) 文档的 Artifacts 小节。
+:   (`slice`) 适用于 `css.Build` 和 `js.Build` 函数返回的资源，是作为构建一部分发布的额外输出文件（如 source map 和 esbuild 的 `file` 加载器发出的文件）组成的切片。切片中每个元素提供 `MediaType`、`Permalink` 和 `RelPermalink` 方法。参见 [`css.Build`](/docs/hugo/functions/css/build/#artifacts) 和 [`js.Build`](/docs/hugo/functions/js/build/#artifacts) 文档的 Artifacts 小节。
 
 `ContentLength`
 :   (`int`) 内容长度，单位为字节。
@@ -52,7 +52,7 @@ title: "Data"
 :   (`string`) 内容类型。
 
 `Headers`
-:   (`map[string][]string`) 一个响应头 map，与传给 `resources.GetRemote` 函数的 [`responseHeaders`](https://gohugo.io/functions/resources/getremote/#responseheaders) 选项中所请求的头相匹配。头名称匹配不区分大小写。大多数情况下每个头键有一个值。
+:   (`map[string][]string`) 一个响应头 map，与传给 `resources.GetRemote` 函数的 [`responseHeaders`](/docs/hugo/functions/resources/getremote/#responseheaders) 选项中所请求的头相匹配。头名称匹配不区分大小写。大多数情况下每个头键有一个值。
 
 `Status`
 :   (`string`) HTTP 状态文本。

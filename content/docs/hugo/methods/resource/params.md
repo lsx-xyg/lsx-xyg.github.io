@@ -12,7 +12,7 @@ title: "Params"
 返回值
 :   map
 
-把 `Params` 方法与[页面资源](https://gohugo.io/quick-reference/glossary/#page-resource)一起使用。它不适用于[全局资源](https://gohugo.io/quick-reference/glossary/#global-resource)或[远程资源](https://gohugo.io/quick-reference/glossary/#remote-resource)。
+把 `Params` 方法与[页面资源](/docs/hugo/quick-reference/05-glossary/#page-resource)一起使用。它不适用于[全局资源](/docs/hugo/quick-reference/05-glossary/#global-resource)或[远程资源](/docs/hugo/quick-reference/05-glossary/#remote-resource)。
 
 使用这个内容结构：
 
@@ -97,4 +97,4 @@ Hugo 渲染结果：
 </figure>
 ```
 
-更多信息参见[页面资源](https://gohugo.io/content-management/page-resources/)一节。
+更多信息参见[页面资源](/docs/hugo/content-management/05-page-resources/)一节。

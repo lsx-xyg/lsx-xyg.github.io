@@ -14,13 +14,13 @@ weight: 1
 Hugo 提供两种版本：标准版（standard）和部署版（deploy）。除非你需要直接从 Hugo 部署站点，否则使用标准版。
 
 [v0.159.2 新增](https://github.com/gohugoio/hugo/releases/tag/v0.159.2)
-部署版包含标准版的所有功能，并增加了将[站点部署](https://gohugo.io/host-and-deploy/deploy-with-hugo/)到 Google Cloud Storage 存储桶、AWS S3 存储桶或 Azure Storage 容器的能力。
+部署版包含标准版的所有功能，并增加了将[站点部署](/docs/hugo/host-and-deploy/12-deploy-with-hugo/)到 Google Cloud Storage 存储桶、AWS S3 存储桶或 Azure Storage 容器的能力。
 
 [v0.170.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.170.0)
 
 扩展版（extended）和扩展/部署版（extended/deploy）已不再提供，也不再需要。
 
-这些版本过去提供 WebP 图片编码和内置的 LibSass 转译器。现在标准版和部署版都支持 WebP 图片编码，并且 Hugo 使用 [Dart Sass](https://gohugo.io/functions/css/sass/#dart-sass) 将 Sass 转译为 CSS。如果你以前使用扩展版，请改用标准版；如果以前使用扩展/部署版，请改用部署版。
+这些版本过去提供 WebP 图片编码和内置的 LibSass 转译器。现在标准版和部署版都支持 WebP 图片编码，并且 Hugo 使用 [Dart Sass](/docs/hugo/functions/css/sass/#dart-sass) 将 Sass 转译为 CSS。如果你以前使用扩展版，请改用标准版；如果以前使用扩展/部署版，请改用部署版。
 
 ## 前置条件
 
@@ -29,17 +29,17 @@ Hugo 并非每个项目都需要 Git、Go 或 Dart Sass，但许多项目会使�
 如果你计划执行以下任何任务，请安装 [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)：
 
 - 从源代码构建 Hugo
-- 使用 [Hugo 模块](https://gohugo.io/hugo-modules/)
+- 使用 [Hugo 模块](/docs/hugo/hugo-modules/)
 - 将主题安装为 Git 子模块
-- 从本地 Git 仓库访问[提交信息](https://gohugo.io/methods/page/gitinfo/)
-- 使用某个[托管指南](https://gohugo.io/host-and-deploy/deployment-methods/#push-to-a-git-repository)将站点部署到 [CI/CD](https://gohugo.io/quick-reference/glossary/#cicd) 平台
+- 从本地 Git 仓库访问[提交信息](/docs/hugo/methods/page/gitinfo/)
+- 使用某个[托管指南](/docs/hugo/host-and-deploy/15-deployment-methods/#push-to-a-git-repository)将站点部署到 [CI/CD](/docs/hugo/quick-reference/05-glossary/#cicd) 平台
 
 如果你计划执行以下任一任务，请安装 [Go](https://go.dev/doc/install)：
 
 - 从源代码构建 Hugo
 - 使用 Hugo 模块
 
-安装 [Dart Sass](https://gohugo.io/functions/css/sass/#dart-sass) 以将 Sass 转译为 CSS。
+安装 [Dart Sass](/docs/hugo/functions/css/sass/#dart-sass) 以将 Sass 转译为 CSS。
 
 ## 预编译二进制文件
 

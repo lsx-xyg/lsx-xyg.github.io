@@ -15,11 +15,11 @@ weight: 5
 
 ## 用法
 
-`collections.D` 函数使用给定的[种子](https://gohugo.io/quick-reference/glossary/#seed)值，在半开[区间](https://gohugo.io/quick-reference/glossary/#interval) `[0, HIGH)` 内返回已排序且不重复的随机整数切片。返回切片的元素个数为 `N` 与 `HIGH` 中较小者。函数使用 J. S. Vitter 的 [Method D](https://getkerf.wordpress.com/2016/03/30/the-best-algorithm-no-one-knows-about/) 算法进行顺序随机抽样。
+`collections.D` 函数使用给定的[种子](/docs/hugo/quick-reference/05-glossary/#seed)值，在半开[区间](/docs/hugo/quick-reference/05-glossary/#interval) `[0, HIGH)` 内返回已排序且不重复的随机整数切片。返回切片的元素个数为 `N` 与 `HIGH` 中较小者。函数使用 J. S. Vitter 的 [Method D](https://getkerf.wordpress.com/2016/03/30/the-best-algorithm-no-one-knows-about/) 算法进行顺序随机抽样。
 
 每次以相同参数调用函数时，都会返回相同的整数。要得到不同的整数集合，请改变种子值。
 
-若要从页面集合中随机选择页面，可以把返回的整数用作索引。这比使用 [`collections.Shuffle`](https://gohugo.io/functions/collections/shuffle/) 函数更快。
+若要从页面集合中随机选择页面，可以把返回的整数用作索引。这比使用 [`collections.Shuffle`](/docs/hugo/functions/collections/shuffle/) 函数更快。
 
 ## 参数
 
@@ -62,7 +62,7 @@ weight: 5
 {{ collections.D 6 42 7 }} → [0 1 2 3 4 5 6]
 ```
 
-把[一年中的第几天](https://gohugo.io/methods/time/yearday/)作为种子值，渲染五个随机页面的列表：
+把[一年中的第几天](/docs/hugo/methods/time/yearday/)作为种子值，渲染五个随机页面的列表：
 
 ```
 <ul>

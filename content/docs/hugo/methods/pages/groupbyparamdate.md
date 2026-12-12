@@ -14,11 +14,11 @@ title: "GroupByParamDate"
 
 ## 用法
 
-[布局字符串](https://gohugo.io/methods/pages/groupbyparamdate/#layout-string)的格式与 [`time.Format`](https://gohugo.io/functions/time/format/) 函数的布局字符串格式相同。生成的分组键会按语言和区域[本地化](https://gohugo.io/quick-reference/glossary/#localization)。
+[布局字符串](/docs/hugo/methods/pages/groupbyparamdate/#layout-string)的格式与 [`time.Format`](/docs/hugo/functions/time/format/) 函数的布局字符串格式相同。生成的分组键会按语言和区域[本地化](/docs/hugo/quick-reference/05-glossary/#localization)。
 
 对于可选的排序顺序，指定 `asc` 表示升序，或 `desc` 表示降序。
 
-使用 `GroupByParamDate` 方法按[自定义日期参数](https://gohugo.io/content-management/front-matter/#parameters)分组。要按保留的日期字段分组，请使用相应的分组方法：[`GroupByDate`](https://gohugo.io/methods/pages/groupbydate/)、[`GroupByExpiryDate`](https://gohugo.io/methods/pages/groupbyexpirydate/)、[`GroupByLastmod`](https://gohugo.io/methods/pages/groupbylastmod/) 或 [`GroupByPublishDate`](https://gohugo.io/methods/pages/groupbypublishdate/)。
+使用 `GroupByParamDate` 方法按[自定义日期参数](/docs/hugo/content-management/03-front-matter/#parameters)分组。要按保留的日期字段分组，请使用相应的分组方法：[`GroupByDate`](/docs/hugo/methods/pages/groupbydate/)、[`GroupByExpiryDate`](/docs/hugo/methods/pages/groupbyexpirydate/)、[`GroupByLastmod`](/docs/hugo/methods/pages/groupbylastmod/) 或 [`GroupByPublishDate`](/docs/hugo/methods/pages/groupbypublishdate/)。
 
 自 [v0.169.0](https://github.com/gohugoio/hugo/releases/tag/v0.169.0) 起已弃用
 
@@ -101,4 +101,4 @@ Mon Jan 2 15:04:05 MST 2006
 {{ $t }} → Jan 27, 2023 11:44 PM -08:00
 ```
 
-`MST` 组件打印日期/时间的[时区](https://gohugo.io/quick-reference/glossary/#time-zone)缩写，如 `PST` 或 `CET`。如果日期/时间有[时区偏移](https://gohugo.io/quick-reference/glossary/#time-zone-offset)但没有时区，则该组件打印偏移量，如 `-0800`。由带偏移量的字符串创建的日期/时间是否有时区，可能取决于运行 Hugo 的系统时区。
+`MST` 组件打印日期/时间的[时区](/docs/hugo/quick-reference/05-glossary/#time-zone)缩写，如 `PST` 或 `CET`。如果日期/时间有[时区偏移](/docs/hugo/quick-reference/05-glossary/#time-zone-offset)但没有时区，则该组件打印偏移量，如 `-0800`。由带偏移量的字符串创建的日期/时间是否有时区，可能取决于运行 Hugo 的系统时区。

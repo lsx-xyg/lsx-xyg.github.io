@@ -11,7 +11,7 @@ weight: 10
 
 extended 与 extended/deploy 版本已不再提供，也不再需要。
 
-这两个版本曾提供 WebP 图像编码和内置的 LibSass 转译器。现在标准版与 deploy 版都支持 WebP 图像编码，Hugo 也改用 [Dart Sass](https://gohugo.io/functions/css/sass/#dart-sass) 把 Sass 转译为 CSS。此前使用 extended 版的，改用标准版即可；此前使用 extended/deploy 版的，改用 deploy 版。
+这两个版本曾提供 WebP 图像编码和内置的 LibSass 转译器。现在标准版与 deploy 版都支持 WebP 图像编码，Hugo 也改用 [Dart Sass](/docs/hugo/functions/css/sass/#dart-sass) 把 Sass 转译为 CSS。此前使用 extended 版的，改用标准版即可；此前使用 extended/deploy 版的，改用 deploy 版。
 
 自 v0.171.0 起，`hugo.IsExtended` 函数始终返回 `true`。
 

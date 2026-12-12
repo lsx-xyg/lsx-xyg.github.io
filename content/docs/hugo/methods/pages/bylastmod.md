@@ -12,7 +12,7 @@ title: "ByLastmod"
 返回值
 :   page.Pages
 
-按最后修改日期排序时，取值由你的[项目配置](https://gohugo.io/configuration/front-matter/#dates)决定，默认为 front matter 中的 `lastmod` 字段。
+按最后修改日期排序时，取值由你的[项目配置](/docs/hugo/configuration/08-front-matter/#dates)决定，默认为 front matter 中的 `lastmod` 字段。
 
 ```
 {{ range .Pages.ByLastmod }}

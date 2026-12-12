@@ -24,7 +24,7 @@ weight: 5
 - 在你于模板中书写的引号之间，Hugo 仍会转义 `&`、`"` 等特殊字符，但保留 `\n` 这类转义序列不变。
 - 在 `onclick` 这类事件处理属性中，Hugo 仍会为属性转义引号、& 等字符。
 
-只能对可信来源的内容使用该函数，因为 Hugo 不会检查内容中是否含不安全的值。Hugo 如何转义、每种安全数据类型如何影响转义，见[安全类型](https://gohugo.io/quick-reference/data-types/#safe-types)。另见 [Go 文档](https://pkg.go.dev/html/template#JSStr)。
+只能对可信来源的内容使用该函数，因为 Hugo 不会检查内容中是否含不安全的值。Hugo 如何转义、每种安全数据类型如何影响转义，见[安全类型](/docs/hugo/quick-reference/01-data-types/#safe-types)。另见 [Go 文档](https://pkg.go.dev/html/template#JSStr)。
 
 ## 示例
 

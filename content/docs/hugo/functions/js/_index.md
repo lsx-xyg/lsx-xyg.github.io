@@ -8,7 +8,7 @@ weight: 28
 
 用 esbuild 打包、转译、压缩脚本，用 Babel 转译，多模板共享批次构建。
 
-本组共 3 个函数。官方同组函数另见 [Hugo 文档 functions/js](https://gohugo.io/functions/js/)。
+本组共 3 个函数。官方同组函数另见 [Hugo 文档 functions/js](/docs/hugo/functions/js/)。
 
 | 函数 |
 | --- |

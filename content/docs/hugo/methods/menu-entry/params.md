@@ -12,7 +12,7 @@ title: "Params"
 返回值
 :   hmaps.Params
 
-当你在[项目配置](https://gohugo.io/content-management/menus/)或[front matter](https://gohugo.io/content-management/menus/#define-in-front-matter)中定义菜单条目时，可以包含 `params` 键为条目附加额外信息。例如：
+当你在[项目配置](/docs/hugo/content-management/11-menus/)或[front matter](/docs/hugo/content-management/11-menus/#define-in-front-matter)中定义菜单条目时，可以包含 `params` 键为条目附加额外信息。例如：
 
 hugo.
 
@@ -107,4 +107,4 @@ Hugo 渲染结果：
 </ul>
 ```
 
-更多信息参见[菜单模板](https://gohugo.io/templates/menu/#menu-entry-parameters)一节。
+更多信息参见[菜单模板](/docs/hugo/templates/07-menu/#menu-entry-parameters)一节。

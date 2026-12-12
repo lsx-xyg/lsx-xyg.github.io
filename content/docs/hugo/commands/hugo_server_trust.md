@@ -38,4 +38,4 @@ hugo server trust [flags] [args]
 
 ### 另请参见
 
-- [hugo server](https://gohugo.io/commands/hugo_server/) - 启动内置 Web 服务器
+- [hugo server](/docs/hugo/commands/hugo_server/) - 启动内置 Web 服务器

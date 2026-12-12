@@ -15,15 +15,15 @@ weight: 4
 
 ## 用法
 
-`resources.ExecuteAsTemplate` 函数返回由模板创建的资源，模板以给定上下文解析并执行。`RESOURCE` 提供模板内容，`CONTEXT` 是传入模板的[上下文](https://gohugo.io/quick-reference/glossary/#context)，`TARGETPATH` 是发布资源的路径，相对于[站点根目录](https://gohugo.io/quick-reference/glossary/#site-root)。
+`resources.ExecuteAsTemplate` 函数返回由模板创建的资源，模板以给定上下文解析并执行。`RESOURCE` 提供模板内容，`CONTEXT` 是传入模板的[上下文](/docs/hugo/quick-reference/05-glossary/#context)，`TARGETPATH` 是发布资源的路径，相对于[站点根目录](/docs/hugo/quick-reference/05-glossary/#site-root)。
 
-本函数适用于[全局资源](https://gohugo.io/quick-reference/glossary/#global-resource)、[页面资源](https://gohugo.io/quick-reference/glossary/#page-resource)和[远程资源](https://gohugo.io/quick-reference/glossary/#remote-resource)。
+本函数适用于[全局资源](/docs/hugo/quick-reference/05-glossary/#global-resource)、[页面资源](/docs/hugo/quick-reference/05-glossary/#page-resource)和[远程资源](/docs/hugo/quick-reference/05-glossary/#remote-resource)。
 
-模板必须以资源的形式提供，因此不能直接使用 `layouts` 目录中的文件。请把文件放在 `assets` 目录或[页面包](https://gohugo.io/quick-reference/glossary/#page-bundle)中，或用 [`resources.FromString`](https://gohugo.io/functions/resources/fromstring/) 函数从字符串创建资源。
+模板必须以资源的形式提供，因此不能直接使用 `layouts` 目录中的文件。请把文件放在 `assets` 目录或[页面包](/docs/hugo/quick-reference/05-glossary/#page-bundle)中，或用 [`resources.FromString`](/docs/hugo/functions/resources/fromstring/) 函数从字符串创建资源。
 
-Hugo 不会转义模板输出的值。如果模板输出内容文件中的值（例如标题或 front matter 字段），内容作者就可能向发布文件中注入代码。在把结果作为 HTML 发布前，请让每个值先经过 [`transform.HTMLEscape`](https://gohugo.io/functions/transform/htmlescape/) 函数；作为 JavaScript 发布前，先经过 [`encoding.Jsonify`](https://gohugo.io/functions/encoding/jsonify/) 函数。不要在 CSS 中输出这些值。
+Hugo 不会转义模板输出的值。如果模板输出内容文件中的值（例如标题或 front matter 字段），内容作者就可能向发布文件中注入代码。在把结果作为 HTML 发布前，请让每个值先经过 [`transform.HTMLEscape`](/docs/hugo/functions/transform/htmlescape/) 函数；作为 JavaScript 发布前，先经过 [`encoding.Jsonify`](/docs/hugo/functions/encoding/jsonify/) 函数。不要在 CSS 中输出这些值。
 
-调用资源的 [`Publish`](https://gohugo.io/methods/resource/publish/)、[`Permalink`](https://gohugo.io/methods/resource/permalink/) 或 [`RelPermalink`](https://gohugo.io/methods/resource/relpermalink/) 方法，或把资源传给 [`resources.Publish`](https://gohugo.io/functions/resources/publish/) 函数时，Hugo 会把资源发布到目标路径。
+调用资源的 [`Publish`](/docs/hugo/methods/resource/publish/)、[`Permalink`](/docs/hugo/methods/resource/permalink/) 或 [`RelPermalink`](/docs/hugo/methods/resource/relpermalink/) 方法，或把资源传给 [`resources.Publish`](/docs/hugo/functions/resources/publish/) 函数时，Hugo 会把资源发布到目标路径。
 
 Hugo 会以资源和目标路径（而非上下文）为键在内存中缓存结果。若用相同的资源和目标路径、但不同的上下文再次调用本函数，会返回缓存中的资源。请为每个上下文使用唯一的目标路径。
 

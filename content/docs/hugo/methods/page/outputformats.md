@@ -12,9 +12,9 @@ title: "OutputFormats"
 返回值
 :   []OutputFormat
 
-*输出格式*是一组设置，定义 Hugo 在构建期间如何渲染文件。例如，`html`、`json` 和 `rss` 是内置输出格式。你可以创建多个输出格式，并根据[*页面类型*](https://gohugo.io/quick-reference/glossary/#page-kind)控制它们的生成，或为特定页面启用一种或多种输出格式。
+*输出格式*是一组设置，定义 Hugo 在构建期间如何渲染文件。例如，`html`、`json` 和 `rss` 是内置输出格式。你可以创建多个输出格式，并根据[*页面类型*](/docs/hugo/quick-reference/05-glossary/#page-kind)控制它们的生成，或为特定页面启用一种或多种输出格式。
 
-`Page` 对象上的 `OutputFormats` 方法返回 `OutputFormat` 对象切片，每个对象代表为该页面启用的一种输出格式。参见[详情](https://gohugo.io/configuration/output-formats/)。
+`Page` 对象上的 `OutputFormats` 方法返回 `OutputFormat` 对象切片，每个对象代表为该页面启用的一种输出格式。参见[详情](/docs/hugo/configuration/17-output-formats/)。
 
 ## 方法
 
@@ -22,7 +22,7 @@ title: "OutputFormats"
 
 `Canonical`
 :   [v0.154.4 新增](https://github.com/gohugoio/hugo/releases/tag/v0.154.4)
-:   (`page.OutputFormat`) 返回当前页面的[规范输出格式](https://gohugo.io/quick-reference/glossary/#canonical-output-format)（如果已定义）。捕获对象后，可使用其任何[相关方法](https://gohugo.io/methods/output-format/)。
+:   (`page.OutputFormat`) 返回当前页面的[规范输出格式](/docs/hugo/quick-reference/05-glossary/#canonical-output-format)（如果已定义）。捕获对象后，可使用其任何[相关方法](/docs/hugo/methods/output-format/)。
 
     ```
     {{ with site.Home.OutputFormats.Canonical }}
@@ -37,7 +37,7 @@ title: "OutputFormats"
     ```
 
 `Get`
-:   (`page.OutputFormat`) 返回具有给定标识符的 `OutputFormat` 对象。捕获对象后，可使用其任何[相关方法](https://gohugo.io/methods/output-format/)。
+:   (`page.OutputFormat`) 返回具有给定标识符的 `OutputFormat` 对象。捕获对象后，可使用其任何[相关方法](/docs/hugo/methods/output-format/)。
 
     ```
     {{ with site.Home.OutputFormats.Get "rss" }}
@@ -53,7 +53,7 @@ title: "OutputFormats"
 
 ## 示例
 
-此示例渲染一个 `link` 元素，指向当前页面的[规范输出格式](https://gohugo.io/quick-reference/glossary/#canonical-output-format)：
+此示例渲染一个 `link` 元素，指向当前页面的[规范输出格式](/docs/hugo/quick-reference/05-glossary/#canonical-output-format)：
 
 ```
 {{ with .OutputFormats.Canonical }}
@@ -69,4 +69,4 @@ title: "OutputFormats"
 {{ end }}
 ```
 
-请阅读[链接到输出格式](https://gohugo.io/configuration/output-formats/#link-to-output-formats)一节，以理解上面写法的重要性。
+请阅读[链接到输出格式](/docs/hugo/configuration/17-output-formats/#link-to-output-formats)一节，以理解上面写法的重要性。

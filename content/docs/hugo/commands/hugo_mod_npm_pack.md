@@ -17,7 +17,7 @@ title: "hugo mod npm pack"
 
 源条目从模块根目录下的 package.hugo.json 或 package.json 中读取；若两者都存在，优先使用 package.hugo.json。
 
-更多信息请参阅 [Node.js 依赖](https://gohugo.io/hugo-modules/nodejs-dependencies/)。
+更多信息请参阅 [Node.js 依赖](/docs/hugo/hugo-modules/04-nodejs-dependencies/)。
 
 ```
 hugo mod npm pack [flags] [args]
@@ -53,4 +53,4 @@ hugo mod npm pack [flags] [args]
 
 ### 另请参见
 
-- [hugo mod npm](https://gohugo.io/commands/hugo_mod_npm/) - 各种 npm 辅助命令
+- [hugo mod npm](/docs/hugo/commands/hugo_mod_npm/) - 各种 npm 辅助命令

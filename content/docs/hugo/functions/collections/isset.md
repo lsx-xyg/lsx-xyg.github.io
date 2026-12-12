@@ -18,7 +18,7 @@ weight: 13
 
 ## 用法
 
-`collections.IsSet` 函数报告给定映射或切片中是否存在特定键或索引。即使键的值为假值（例如 `false` 或 `0`），只要键存在，函数也返回 `true`。需要检测具有假值的键时，请使用本函数，而不是 [`if`](https://gohugo.io/functions/go-template/if/) 或 [`with`](https://gohugo.io/functions/go-template/with/) 语句。
+`collections.IsSet` 函数报告给定映射或切片中是否存在特定键或索引。即使键的值为假值（例如 `false` 或 `0`），只要键存在，函数也返回 `true`。需要检测具有假值的键时，请使用本函数，而不是 [`if`](/docs/hugo/functions/go-template/if/) 或 [`with`](/docs/hugo/functions/go-template/with/) 语句。
 
 函数匹配映射键时区分大小写。Hugo 会把站点参数与页面参数的键转为小写，因此传入这些映射时请使用小写键。
 

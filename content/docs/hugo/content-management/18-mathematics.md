@@ -30,14 +30,14 @@ KL(y^∣∣y)=∑c=1My^clog⁡y^cycJS(y^∣∣y)=12(KL(y∣∣y+y^2)+KL(y^∣∣
 
 一个方程或表达式是行内显示还是块级显示，取决于包围数学标记的定界符。定界符成对定义，每对由一个开始定界符和一个结束定界符组成。开始和结束定界符可以相同，也可以不同。
 
-你可以配置 Hugo 使用 MathJax 或 KaTeX 显示引擎在客户端渲染数学标记，也可以在构建项目时用 [`transform.ToMath`](https://gohugo.io/functions/transform/tomath/) 函数渲染标记。本页描述第一种方法。
+你可以配置 Hugo 使用 MathJax 或 KaTeX 显示引擎在客户端渲染数学标记，也可以在构建项目时用 [`transform.ToMath`](/docs/hugo/functions/transform/tomath/) 函数渲染标记。本页描述第一种方法。
 
 ## 设置
 
 按照以下说明，用 LaTeX 标记在 Markdown 中包含数学方程和表达式。
 
 **第 1 步**
-:   在项目配置中启用并配置 Goldmark 的 [passthrough 扩展](https://gohugo.io/configuration/markup/#passthrough)。passthrough 扩展会在带定界符的文本片段中保留原始 Markdown，包括定界符本身。
+:   在项目配置中启用并配置 Goldmark 的 [passthrough 扩展](/docs/hugo/configuration/12-markup/#passthrough)。passthrough 扩展会在带定界符的文本片段中保留原始 Markdown，包括定界符本身。
 
     hugo.yaml
 
@@ -112,11 +112,11 @@ params:
 }
 ```
 
-    上面的配置会在每个页面上启用数学渲染，除非你在 front matter 中把 `math` 参数设为 `false`。要按需启用数学渲染，可在项目配置中把 `math` 参数设为 `false`，并在 front matter 中把 `math` 参数设为 `true`。在 *基础*模板中使用此参数，如[第 3 步](https://gohugo.io/content-management/mathematics/#step-3)所示。
+    上面的配置会在每个页面上启用数学渲染，除非你在 front matter 中把 `math` 参数设为 `false`。要按需启用数学渲染，可在项目配置中把 `math` 参数设为 `false`，并在 front matter 中把 `math` 参数设为 `true`。在 *基础*模板中使用此参数，如[第 3 步](/docs/hugo/content-management/18-mathematics/#step-3)所示。
 
     上面的配置排除了使用 `$...$` 定界符对来表示行内方程。虽然你可以把这个定界符对添加到配置和 JavaScript 中，但在数学上下文之外使用 `$` 符号时必须双重转义，以避免意外的格式化。
 
-    详见[行内定界符](https://gohugo.io/content-management/mathematics/#inline-delimiters)一节。
+    详见[行内定界符](/docs/hugo/content-management/18-mathematics/#inline-delimiters)一节。
 
     要禁用行内片段的 passthrough，可从配置中省略 `inline` 键：
 
@@ -173,7 +173,7 @@ markup:
 }
 ```
 
-    你可以定义自己的开始和结束定界符，只要它们与[第 2 步](https://gohugo.io/content-management/mathematics/#step-2)中设置的定界符匹配即可。
+    你可以定义自己的开始和结束定界符，只要它们与[第 2 步](/docs/hugo/content-management/18-mathematics/#step-2)中设置的定界符匹配即可。
 
     hugo.yaml
 
@@ -233,7 +233,7 @@ markup:
 ```
 
 **第 2 步**
-:   创建一个 *partial* 模板来加载 MathJax 或 KaTeX。下面的例子加载 MathJax，或者你可以按[引擎](https://gohugo.io/content-management/mathematics/#engines)一节所述使用 KaTeX。
+:   创建一个 *partial* 模板来加载 MathJax 或 KaTeX。下面的例子加载 MathJax，或者你可以按[引擎](/docs/hugo/content-management/18-mathematics/#engines)一节所述使用 KaTeX。
 
     layouts/\_partials/math.html
 
@@ -354,7 +354,7 @@ I will give you \\$2 if you can solve $y = x^2$.
 
 MathJax 和 KaTeX 都是开源 JavaScript 显示引擎。
 
-要使用 KaTeX 代替 MathJax，把[第 2 步](https://gohugo.io/content-management/mathematics/#step-2)中的 *partial* 模板替换为：
+要使用 KaTeX 代替 MathJax，把[第 2 步](/docs/hugo/content-management/18-mathematics/#step-2)中的 *partial* 模板替换为：
 
 layouts/\_partials/math.html
 
@@ -390,4 +390,4 @@ MathJax 和 KaTeX 都提供对化学方程式的支持。例如：
 $$C_p[\ce{H2O(l)}] = \pu{75.3 J // mol K}$$
 ```
 
-如上面[第 2 步](https://gohugo.io/content-management/mathematics/#step-2)所示，MathJax 无需额外配置即可支持化学方程式。要为 KaTeX 添加化学支持，请按 KaTeX [文档](https://katex.org/docs/libs)启用 mhchem 扩展。
+如上面[第 2 步](/docs/hugo/content-management/18-mathematics/#step-2)所示，MathJax 无需额外配置即可支持化学方程式。要为 KaTeX 添加化学支持，请按 KaTeX [文档](https://katex.org/docs/libs)启用 mhchem 扩展。

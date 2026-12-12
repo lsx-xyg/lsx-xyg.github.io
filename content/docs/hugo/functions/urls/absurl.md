@@ -18,7 +18,7 @@ weight: 2
 
 ## 用法
 
-`urls.AbsURL` 函数返回绝对 URL。函数根据给定输入和项目配置中的 [`baseURL`](https://gohugo.io/configuration/all/#baseurl) 构造 URL：
+`urls.AbsURL` 函数返回绝对 URL。函数根据给定输入和项目配置中的 [`baseURL`](/docs/hugo/configuration/02-all/#baseurl) 构造 URL：
 
 - 如果输入不以斜杠（`/`）开头，函数把输入追加到 `baseURL` 之后。
 - 如果输入以斜杠开头，函数把输入追加到 `baseURL` 的协议与主机之后，忽略 `baseURL` 的路径部分。
@@ -26,7 +26,7 @@ weight: 2
 
 多数情况下应省略开头的斜杠，这样结果中才会包含 `baseURL` 的路径部分。
 
-在多语言项目中，若要添加语言前缀，请使用 [`urls.AbsLangURL`](https://gohugo.io/functions/urls/abslangurl/) 函数。
+在多语言项目中，若要添加语言前缀，请使用 [`urls.AbsLangURL`](/docs/hugo/functions/urls/abslangurl/) 函数。
 
 ## 示例
 

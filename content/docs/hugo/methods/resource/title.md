@@ -16,7 +16,7 @@ title: "Title"
 
 ## 全局资源
 
-对于[全局资源](https://gohugo.io/quick-reference/glossary/#global-resource)，`Title` 方法返回资源相对于 `assets` 目录的路径。
+对于[全局资源](/docs/hugo/quick-reference/05-glossary/#global-resource)，`Title` 方法返回资源相对于 `assets` 目录的路径。
 
 ```
 assets/
@@ -32,7 +32,7 @@ assets/
 
 ## 页面资源
 
-对于[页面资源](https://gohugo.io/quick-reference/glossary/#page-resource)，如果你在 front matter 的 `resources` 数组中创建了元素，`Title` 方法返回 `title` 参数的值。
+对于[页面资源](/docs/hugo/quick-reference/05-glossary/#page-resource)，如果你在 front matter 的 `resources` 数组中创建了元素，`Title` 方法返回 `title` 参数的值。
 
 ```
 content/
@@ -106,7 +106,7 @@ content/
 
 ## 远程资源
 
-对于[远程资源](https://gohugo.io/quick-reference/glossary/#remote-resource)，`Title` 方法返回一个经过哈希处理的文件名。
+对于[远程资源](/docs/hugo/quick-reference/05-glossary/#remote-resource)，`Title` 方法返回一个经过哈希处理的文件名。
 
 ```
 {{ with resources.GetRemote "https://example.org/images/a.jpg" }}

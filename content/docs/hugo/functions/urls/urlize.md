@@ -20,9 +20,9 @@ weight: 12
 
 `urls.URLize` 函数返回经过清理、可用于 URL 的给定字符串。函数把每段连续空白替换为连字符，去掉首尾空白，并删除大部分标点；随后把结果转为小写，并对非 ASCII 字符做百分号编码。
 
-若要在编码前移除重音符号，请在项目配置中把 [`removePathAccents`](https://gohugo.io/configuration/all/#removepathaccents) 设为 `true`。若要保留原有大小写，请把 [`disablePathToLower`](https://gohugo.io/configuration/all/#disablepathtolower) 设为 `true`。
+若要在编码前移除重音符号，请在项目配置中把 [`removePathAccents`](/docs/hugo/configuration/02-all/#removepathaccents) 设为 `true`。若要保留原有大小写，请把 [`disablePathToLower`](/docs/hugo/configuration/02-all/#disablepathtolower) 设为 `true`。
 
-若要清理字符串以便用在 HTML `id` 属性中，请改用 [`urls.Anchorize`](https://gohugo.io/functions/urls/anchorize/) 函数。
+若要清理字符串以便用在 HTML `id` 属性中，请改用 [`urls.Anchorize`](/docs/hugo/functions/urls/anchorize/) 函数。
 
 ## 示例
 

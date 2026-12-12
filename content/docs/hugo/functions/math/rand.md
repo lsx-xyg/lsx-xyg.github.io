@@ -15,7 +15,7 @@ weight: 22
 
 ## 用法
 
-`math.Rand` 函数返回半开[区间](https://gohugo.io/quick-reference/glossary/#interval) `[0.0, 1.0)` 内的伪随机数。可以把它与其他函数组合，在给定区间内生成随机整数或浮点数，见[示例](https://gohugo.io/functions/math/rand/#examples)。
+`math.Rand` 函数返回半开[区间](/docs/hugo/quick-reference/05-glossary/#interval) `[0.0, 1.0)` 内的伪随机数。可以把它与其他函数组合，在给定区间内生成随机整数或浮点数，见[示例](/docs/hugo/functions/math/rand/#examples)。
 
 ## 示例
 

@@ -9,9 +9,9 @@ weight: 5
 
 ## 概述
 
-*页面资源*是[*页面包*](https://gohugo.io/quick-reference/glossary/#page-bundle)内除索引文件之外的文件，Hugo 不会把它渲染为页面。通过拥有该包的 `Page` 对象上的 `Resources` 方法访问页面资源。
+*页面资源*是[*页面包*](/docs/hugo/quick-reference/05-glossary/#page-bundle)内除索引文件之外的文件，Hugo 不会把它渲染为页面。通过拥有该包的 `Page` 对象上的 `Resources` 方法访问页面资源。
 
-[页面包](https://gohugo.io/content-management/organization/#page-bundles)决定哪个页面拥有每个页面资源。leaf bundle 拥有其目录和子目录中的所有文件。branch bundle 拥有其目录中以及本身不是 bundle 的子目录中的文件，但内容文件除外（它们是页面）。考虑如下内容结构：
+[页面包](/docs/hugo/content-management/04-organization/#page-bundles)决定哪个页面拥有每个页面资源。leaf bundle 拥有其目录和子目录中的所有文件。branch bundle 拥有其目录中以及本身不是 bundle 的子目录中的文件，但内容文件除外（它们是页面）。考虑如下内容结构：
 
 ```
 content/
@@ -29,11 +29,11 @@ content/
 └── _index.md
 ```
 
-`post-1` 页面拥有 `images/a.jpg`、`images/b.jpg`、`data/books.json` 和 `notes.md`。`posts` 章节页面拥有 `banner.jpg`。一个页面不能直接访问另一个页面的页面资源，但你可以用 [`GetPage`](https://gohugo.io/methods/page/getpage/) 方法获取另一个页面，然后调用它的 `Resources` 方法。
+`post-1` 页面拥有 `images/a.jpg`、`images/b.jpg`、`data/books.json` 和 `notes.md`。`posts` 章节页面拥有 `banner.jpg`。一个页面不能直接访问另一个页面的页面资源，但你可以用 [`GetPage`](/docs/hugo/methods/page/getpage/) 方法获取另一个页面，然后调用它的 `Resources` 方法。
 
 ## 页面、全局和远程资源
 
-Hugo 有三种[资源](https://gohugo.io/quick-reference/glossary/#resource)。页面资源是页面包中的文件，[全局资源](https://gohugo.io/quick-reference/glossary/#global-resource)是 `assets` 目录中的文件，[远程资源](https://gohugo.io/quick-reference/glossary/#remote-resource)是远程服务器上的文件。用 `Page` 对象上的 `Resources` 方法获取页面资源，用 [`resources`](https://gohugo.io/functions/resources/) 函数获取全局和远程资源。
+Hugo 有三种[资源](/docs/hugo/quick-reference/05-glossary/#resource)。页面资源是页面包中的文件，[全局资源](/docs/hugo/quick-reference/05-glossary/#global-resource)是 `assets` 目录中的文件，[远程资源](/docs/hugo/quick-reference/05-glossary/#remote-resource)是远程服务器上的文件。用 `Page` 对象上的 `Resources` 方法获取页面资源，用 [`resources`](/docs/hugo/functions/resources/) 函数获取全局和远程资源。
 
 例如，在渲染 `post-1` 页面时，这些调用返回不同的文件：
 
@@ -42,11 +42,11 @@ Hugo 有三种[资源](https://gohugo.io/quick-reference/glossary/#resource)。�
 {{ resources.Get "images/a.jpg" }} → assets/images/a.jpg
 ```
 
-两者都返回一个具有相同方法的 [`Resource`](https://gohugo.io/methods/resource/) 对象。
+两者都返回一个具有相同方法的 [`Resource`](/docs/hugo/methods/resource/) 对象。
 
 ## 资源类型
 
-每个页面资源都有一个[资源类型](https://gohugo.io/quick-reference/glossary/#resource-type)，即其[媒体类型](https://gohugo.io/quick-reference/glossary/#media-type)的主要类型。用 `Resource` 对象上的 [`ResourceType`](https://gohugo.io/methods/resource/resourcetype/) 方法获取资源类型。例如，这个页面包中的文件具有以下资源类型：
+每个页面资源都有一个[资源类型](/docs/hugo/quick-reference/05-glossary/#resource-type)，即其[媒体类型](/docs/hugo/quick-reference/05-glossary/#media-type)的主要类型。用 `Resource` 对象上的 [`ResourceType`](/docs/hugo/methods/resource/resourcetype/) 方法获取资源类型。例如，这个页面包中的文件具有以下资源类型：
 
 ```
 content/
@@ -59,7 +59,7 @@ content/
     └── trailer.mp4    <-- 资源类型 = video
 ```
 
-leaf bundle 中的内容文件（如 `snippet.md`）的资源类型为 `page`。Hugo 不会把它渲染为页面，但你可以用资源上的 [`Content`](https://gohugo.io/methods/resource/content/) 方法渲染其内容。内容文件包括 Markdown、HTML、AsciiDoc、Pandoc、reStructuredText 和 Emacs Org Mode 文件，由 [`contentTypes`](https://gohugo.io/configuration/content-types/) 配置定义。默认情况下，安全策略禁止 HTML 和 Emacs Org Mode [内容格式](https://gohugo.io/content-management/formats/)。
+leaf bundle 中的内容文件（如 `snippet.md`）的资源类型为 `page`。Hugo 不会把它渲染为页面，但你可以用资源上的 [`Content`](/docs/hugo/methods/resource/content/) 方法渲染其内容。内容文件包括 Markdown、HTML、AsciiDoc、Pandoc、reStructuredText 和 Emacs Org Mode 文件，由 [`contentTypes`](/docs/hugo/configuration/06-content-types/) 配置定义。默认情况下，安全策略禁止 HTML 和 Emacs Org Mode [内容格式](/docs/hugo/content-management/02-formats/)。
 
 对于资源类型为 `page` 的页面资源，front matter 是可选的。如果你省略 front matter，Hugo 会检查文件的第一个非空白字符，以确定文件是否以 front matter 开头。如果文件以以下任一字符开头，Hugo 就认为它有 front matter：
 
@@ -83,20 +83,20 @@ content/example/snippet.md
 
 ## 发布
 
-Hugo 把每个页面资源发布到相对于拥有它的页面的[发布路径](https://gohugo.io/quick-reference/glossary/#publication-path)。例如，Hugo 把 `content/posts/post-1/images/a.jpg` 发布到 `public` 目录中的 `posts/post-1/images/a.jpg`。
+Hugo 把每个页面资源发布到相对于拥有它的页面的[发布路径](/docs/hugo/quick-reference/05-glossary/#publication-path)。例如，Hugo 把 `content/posts/post-1/images/a.jpg` 发布到 `public` 目录中的 `posts/post-1/images/a.jpg`。
 
-默认情况下，Hugo 会发布每个页面资源（内容文件除外），即使没有模板使用它。要只发布模板使用的页面资源，可在 front matter 中把 `publishResources` [构建选项](https://gohugo.io/content-management/build-options/)设为 `false`。这样，Hugo 只在你调用页面资源的 [`Permalink`](https://gohugo.io/methods/resource/permalink/)、[`RelPermalink`](https://gohugo.io/methods/resource/relpermalink/) 或 [`Publish`](https://gohugo.io/methods/resource/publish/) 方法，或把它传给 [`resources.Publish`](https://gohugo.io/functions/resources/publish/) 函数时才发布它。
+默认情况下，Hugo 会发布每个页面资源（内容文件除外），即使没有模板使用它。要只发布模板使用的页面资源，可在 front matter 中把 `publishResources` [构建选项](/docs/hugo/content-management/14-build-options/)设为 `false`。这样，Hugo 只在你调用页面资源的 [`Permalink`](/docs/hugo/methods/resource/permalink/)、[`RelPermalink`](/docs/hugo/methods/resource/relpermalink/) 或 [`Publish`](/docs/hugo/methods/resource/publish/) 方法，或把它传给 [`resources.Publish`](/docs/hugo/functions/resources/publish/) 函数时才发布它。
 
 ## 示例
 
 对页面的 `Resources` 对象使用以下方法获取一个或多个页面资源：
 
-- [`ByType`](https://gohugo.io/methods/page/resources/#bytype)
-- [`Get`](https://gohugo.io/methods/page/resources/#get)
-- [`GetMatch`](https://gohugo.io/methods/page/resources/#getmatch)
-- [`Match`](https://gohugo.io/methods/page/resources/#match)
+- [`ByType`](/docs/hugo/methods/page/resources/#bytype)
+- [`Get`](/docs/hugo/methods/page/resources/#get)
+- [`GetMatch`](/docs/hugo/methods/page/resources/#getmatch)
+- [`Match`](/docs/hugo/methods/page/resources/#match)
 
-然后使用任何适用的 `Resource` 方法来返回值或执行操作。这些例子使用[概述](https://gohugo.io/content-management/page-resources/#overview)中描述的 `post-1` 页面包。
+然后使用任何适用的 `Resource` 方法来返回值或执行操作。这些例子使用[概述](/docs/hugo/content-management/05-page-resources/#overview)中描述的 `post-1` 页面包。
 
 这个例子渲染单张图片，如果文件不存在则抛出错误：
 
@@ -150,16 +150,16 @@ Hugo 把每个页面资源发布到相对于拥有它的页面的[发布路径](
 用拥有页面资源的页面的 front matter 中的 `resources` 数组，设置每个页面资源的名称、标题和参数。数组的每个元素都是一个映射，具有以下键：
 
 `src`
-:   （`string`）必需。一个[glob 模式](https://gohugo.io/quick-reference/glossary/#glob-pattern)，通过相对于页面包的文件路径匹配一个或多个页面资源。匹配不区分大小写。
+:   （`string`）必需。一个[glob 模式](/docs/hugo/quick-reference/05-glossary/#glob-pattern)，通过相对于页面包的文件路径匹配一个或多个页面资源。匹配不区分大小写。
 
 `name`
-:   （`string`）设置 [`Name`](https://gohugo.io/methods/resource/name/) 方法返回的值。支持 `:counter` 占位符。你可以用新名称与 `Get`、`GetMatch` 和 `Match` 方法一起使用。
+:   （`string`）设置 [`Name`](/docs/hugo/methods/resource/name/) 方法返回的值。支持 `:counter` 占位符。你可以用新名称与 `Get`、`GetMatch` 和 `Match` 方法一起使用。
 
 `title`
-:   （`string`）设置 [`Title`](https://gohugo.io/methods/resource/title/) 方法返回的值。支持 `:counter` 占位符。如果未设置，标题是相对于页面包的文件路径，或内容文件 front matter 中的 `title`。
+:   （`string`）设置 [`Title`](/docs/hugo/methods/resource/title/) 方法返回的值。支持 `:counter` 占位符。如果未设置，标题是相对于页面包的文件路径，或内容文件 front matter 中的 `title`。
 
 `params`
-:   （`map`）由 [`Params`](https://gohugo.io/methods/resource/params/) 方法返回的自定义参数映射。
+:   （`map`）由 [`Params`](/docs/hugo/methods/resource/params/) 方法返回的自定义参数映射。
 
 Hugo 按顺序应用这些元素。对于 `name` 和 `title`，Hugo 使用第一个匹配页面资源的元素，并忽略后面的匹配。对于 `params`，Hugo 合并每个匹配元素的映射，对于重复的键，后面的元素优先。把最具体的 `src` 模式放在前面。
 
@@ -351,9 +351,9 @@ public/
 
 要把 Markdown 链接和图片目标地址解析到正确位置，可使用链接和图片渲染钩子，通过 `Get` 方法获取页面资源，然后调用它的 `RelPermalink` 方法。
 
-默认情况下，Hugo 使用[内置链接渲染钩子](https://gohugo.io/render-hooks/links/#embedded-render-hook)和[内置图片渲染钩子](https://gohugo.io/render-hooks/images/#embedded-render-hook)来解析这些目标地址。如果你的项目或其模块定义了自定义链接或图片渲染钩子，Hugo 会改用它们。
+默认情况下，Hugo 使用[内置链接渲染钩子](/docs/hugo/render-hooks/06-links/#embedded-render-hook)和[内置图片渲染钩子](/docs/hugo/render-hooks/05-images/#embedded-render-hook)来解析这些目标地址。如果你的项目或其模块定义了自定义链接或图片渲染钩子，Hugo 会改用它们。
 
-要改变此行为，可把 [`renderHooks.link.useEmbedded`](https://gohugo.io/configuration/markup/#renderhookslinkuseembedded) 或 [`renderHooks.image.useEmbedded`](https://gohugo.io/configuration/markup/#renderhooksimageuseembedded) 设为 `always` 或 `never`。
+要改变此行为，可把 [`renderHooks.link.useEmbedded`](/docs/hugo/configuration/12-markup/#renderhookslinkuseembedded) 或 [`renderHooks.image.useEmbedded`](/docs/hugo/configuration/12-markup/#renderhooksimageuseembedded) 设为 `always` 或 `never`。
 
 要每种语言都发布一次共享页面资源，可在项目配置中启用复制：
 

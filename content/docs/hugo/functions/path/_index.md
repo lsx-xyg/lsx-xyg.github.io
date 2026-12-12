@@ -8,7 +8,7 @@ weight: 7
 
 拆解与拼接文件路径，不访问文件系统。
 
-本组共 7 个函数。官方同组函数另见 [Hugo 文档 functions/path](https://gohugo.io/functions/path/)。
+本组共 7 个函数。官方同组函数另见 [Hugo 文档 functions/path](/docs/hugo/functions/path/)。
 
 | 函数 |
 | --- |

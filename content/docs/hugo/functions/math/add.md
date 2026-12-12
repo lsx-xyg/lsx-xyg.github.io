@@ -18,7 +18,7 @@ weight: 3
 
 ## 用法
 
-`math.Add` 函数返回把一个或多个数字加到第一个数字上的结果。若其中任意数字是 [`float`](https://gohugo.io/quick-reference/glossary/#float)，结果为 `float`。
+`math.Add` 函数返回把一个或多个数字加到第一个数字上的结果。若其中任意数字是 [`float`](/docs/hugo/quick-reference/05-glossary/#float)，结果为 `float`。
 
 也可以用本函数连接字符串。
 

@@ -14,9 +14,9 @@ title: "Store"
 
 ## 用法
 
-`Shortcode` 对象上的 `Store` 方法返回一个持久的数据结构，用于存储和操作带键的值，作用域为当前短代码。要使用不同的[作用域](https://gohugo.io/methods/shortcode/store/#scope)创建数据结构，请使用其他函数或方法。
+`Shortcode` 对象上的 `Store` 方法返回一个持久的数据结构，用于存储和操作带键的值，作用域为当前短代码。要使用不同的[作用域](/docs/hugo/methods/shortcode/store/#scope)创建数据结构，请使用其他函数或方法。
 
-随着 [`collections.NewScratch`](https://gohugo.io/functions/collections/newscratch/) 函数的引入，以及初始化后[给模板变量赋值](https://go.dev/doc/go1.11#texttemplatepkgtexttemplate)的能力，短代码中的 `Store` 方法基本上已过时。
+随着 [`collections.NewScratch`](/docs/hugo/functions/collections/newscratch/) 函数的引入，以及初始化后[给模板变量赋值](https://go.dev/doc/go1.11#texttemplatepkgtexttemplate)的能力，短代码中的 `Store` 方法基本上已过时。
 
 ### 方法
 
@@ -45,15 +45,15 @@ title: "Store"
 
 ### 作用域
 
-用于创建数据结构的函数或方法决定了它的[作用域](https://gohugo.io/quick-reference/glossary/#scope)。例如，使用 `Page` 对象上的 `Store` 方法可创建作用域为该页面的数据结构。
+用于创建数据结构的函数或方法决定了它的[作用域](/docs/hugo/quick-reference/05-glossary/#scope)。例如，使用 `Page` 对象上的 `Store` 方法可创建作用域为该页面的数据结构。
 
 | 作用域 | 方法或函数 |
 | --- | --- |
-| page | [`PAGE.Store`](https://gohugo.io/methods/page/store/) |
-| site | [`SITE.Store`](https://gohugo.io/methods/site/store/) |
-| global | [`hugo.Store`](https://gohugo.io/functions/hugo/store/) |
-| local | [`collections.NewScratch`](https://gohugo.io/functions/collections/newscratch/) |
-| shortcode | [`SHORTCODE.Store`](https://gohugo.io/methods/shortcode/store/) |
+| page | [`PAGE.Store`](/docs/hugo/methods/page/store/) |
+| site | [`SITE.Store`](/docs/hugo/methods/site/store/) |
+| global | [`hugo.Store`](/docs/hugo/functions/hugo/store/) |
+| local | [`collections.NewScratch`](/docs/hugo/functions/collections/newscratch/) |
+| shortcode | [`SHORTCODE.Store`](/docs/hugo/methods/shortcode/store/) |
 
 ## 示例
 

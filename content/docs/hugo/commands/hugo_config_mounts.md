@@ -42,4 +42,4 @@ hugo config mounts [flags] [args]
 
 ### 另请参见
 
-- [hugo config](https://gohugo.io/commands/hugo_config/) - 显示项目配置
+- [hugo config](/docs/hugo/commands/hugo_config/) - 显示项目配置

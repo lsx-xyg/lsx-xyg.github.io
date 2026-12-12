@@ -14,7 +14,7 @@ title: "Rotate"
 
 [v0.153.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.153.0)
 
-页面对象上的 rotate 方法返回一个页面集合，这些页面沿指定[维度](https://gohugo.io/quick-reference/glossary/#dimension)变化，同时保持其他维度不变。结果包括当前页面，并按指定维度的规则排序。例如，沿[语言](https://gohugo.io/quick-reference/glossary/#language)旋转返回共享当前页面[版本](https://gohugo.io/quick-reference/glossary/#version)和[角色](https://gohugo.io/quick-reference/glossary/#role)的所有语言变体。
+页面对象上的 rotate 方法返回一个页面集合，这些页面沿指定[维度](/docs/hugo/quick-reference/05-glossary/#dimension)变化，同时保持其他维度不变。结果包括当前页面，并按指定维度的规则排序。例如，沿[语言](/docs/hugo/quick-reference/05-glossary/#language)旋转返回共享当前页面[版本](/docs/hugo/quick-reference/05-glossary/#version)和[角色](/docs/hugo/quick-reference/05-glossary/#role)的所有语言变体。
 
 `DIMENSION` 参数必须是 `language`、`version` 或 `role` 之一。
 

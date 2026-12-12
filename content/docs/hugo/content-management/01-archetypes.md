@@ -9,7 +9,7 @@ weight: 1
 
 ## 概述
 
-一个内容文件由 [front matter](https://gohugo.io/quick-reference/glossary/#front-matter) 和标记组成。标记通常是 Markdown，但 Hugo 也支持其它[内容格式](https://gohugo.io/quick-reference/glossary/#content-format)。Front matter 可以是 TOML、YAML 或 JSON。
+一个内容文件由 [front matter](/docs/hugo/quick-reference/05-glossary/#front-matter) 和标记组成。标记通常是 Markdown，但 Hugo 也支持其它[内容格式](/docs/hugo/quick-reference/05-glossary/#content-format)。Front matter 可以是 TOML、YAML 或 JSON。
 
 `hugo new content` 命令使用原型作为模板，在 `content` 目录中创建一个新文件。这是默认原型：
 
@@ -45,7 +45,7 @@ title = '{{ replace .File.ContentBaseName `-` ` ` | title }}'
 }
 ```
 
-创建新内容时，Hugo 会求值原型中的[模板动作](https://gohugo.io/quick-reference/glossary/#template-action)。例如：
+创建新内容时，Hugo 会求值原型中的[模板动作](/docs/hugo/quick-reference/05-glossary/#template-action)。例如：
 
 ```
 hugo new content posts/my-first-post.md
@@ -85,7 +85,7 @@ title = 'My First Post'
 }
 ```
 
-你可以为一种或多种[内容类型](https://gohugo.io/quick-reference/glossary/#content-type)创建原型。例如，posts 使用一个原型，其它所有内容使用默认原型：
+你可以为一种或多种[内容类型](/docs/hugo/quick-reference/05-glossary/#content-type)创建原型。例如，posts 使用一个原型，其它所有内容使用默认原型：
 
 ```
 archetypes/
@@ -114,25 +114,25 @@ hugo new content posts/my-first-post.md
 
 ## 函数与上下文
 
-你可以在原型中使用任何模板[函数](https://gohugo.io/quick-reference/glossary/#function)。如上所示，默认原型使用 [`strings.Replace`](https://gohugo.io/functions/strings/replace/) 函数在填充 front matter 的标题时把连字符替换为空格。
+你可以在原型中使用任何模板[函数](/docs/hugo/quick-reference/05-glossary/#function)。如上所示，默认原型使用 [`strings.Replace`](/docs/hugo/functions/strings/replace/) 函数在填充 front matter 的标题时把连字符替换为空格。
 
-原型接收以下[上下文](https://gohugo.io/quick-reference/glossary/#context)：
+原型接收以下[上下文](/docs/hugo/quick-reference/05-glossary/#context)：
 
 `Date`
 :   （`string`）当前日期和时间，按 RFC3339 格式格式化。
 
 `File`
-:   （`hugolib.fileInfo`）返回当前页面的[文件信息](https://gohugo.io/methods/page/file/)。
+:   （`hugolib.fileInfo`）返回当前页面的[文件信息](/docs/hugo/methods/page/file/)。
 
 `Type`
-:   （`string`）从顶层目录名推断的[内容类型](https://gohugo.io/quick-reference/glossary/#content-type)，或由传给 `hugo new content` 命令的 `--kind` 标志指定。
+:   （`string`）从顶层目录名推断的[内容类型](/docs/hugo/quick-reference/05-glossary/#content-type)，或由传给 `hugo new content` 命令的 `--kind` 标志指定。
 
 `Site`
 :   （`page.Site`）当前的 `Site` 对象。
 
 ## 日期格式
 
-要以不同格式插入日期和时间，使用 [`time.Now`](https://gohugo.io/functions/time/now/) 函数：
+要以不同格式插入日期和时间，使用 [`time.Now`](/docs/hugo/functions/time/now/) 函数：
 
 archetypes/default.md
 
@@ -200,11 +200,11 @@ One or more practical examples, each within a fenced code block.
 Additional information to clarify as needed.
 ```
 
-虽然你可以在内容正文中包含[模板动作](https://gohugo.io/quick-reference/glossary/#template-action)，但请记住 Hugo 只求值一次——即在内容创建时。在大多数情况下，应把模板动作放在[模板](https://gohugo.io/quick-reference/glossary/#template)中，让 Hugo 在每次[构建](https://gohugo.io/quick-reference/glossary/#build)站点时都求值这些动作。
+虽然你可以在内容正文中包含[模板动作](/docs/hugo/quick-reference/05-glossary/#template-action)，但请记住 Hugo 只求值一次——即在内容创建时。在大多数情况下，应把模板动作放在[模板](/docs/hugo/quick-reference/05-glossary/#template)中，让 Hugo 在每次[构建](/docs/hugo/quick-reference/05-glossary/#build)站点时都求值这些动作。
 
 ## Leaf Bundle
 
-你也可以为 [leaf bundle](https://gohugo.io/quick-reference/glossary/#leaf-bundle) 创建原型。
+你也可以为 [leaf bundle](/docs/hugo/quick-reference/05-glossary/#leaf-bundle) 创建原型。
 
 例如，在一个摄影站点中，你可能有一个用于画廊的章节（内容类型）。每个画廊都是一个 leaf bundle，包含内容和图片。
 

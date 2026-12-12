@@ -18,6 +18,6 @@ Hugo 灵活的框架、多语言支持和分类法系统，使其非常适合以
 
 在开发过程中，你可以使用 Hugo 内置的 Web 服务器，实时查看内容、结构、行为和呈现方式的更改。随后可将站点部署到你的托管服务，或将更改推送到 Git 提供商以进行自动构建和部署。
 
-你可以使用[模块](https://gohugo.io/hugo-modules/)（包括主题），通过公共或私有的 Git 仓库与其他项目共享内容、资源、数据、翻译、模板和配置。
+你可以使用[模块](/docs/hugo/hugo-modules/)（包括主题），通过公共或私有的 Git 仓库与其他项目共享内容、资源、数据、翻译、模板和配置。
 
-进一步了解 Hugo 的[特性](https://gohugo.io/about/features/)、[隐私保护](https://gohugo.io/configuration/privacy/)和[安全模型](https://gohugo.io/about/security/)。
+进一步了解 Hugo 的[特性](/docs/hugo/about/02-features/)、[隐私保护](/docs/hugo/configuration/23-privacy/)和[安全模型](/docs/hugo/about/03-security/)。

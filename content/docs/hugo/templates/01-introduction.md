@@ -7,9 +7,9 @@ weight: 1
 
 Hugo 模板语法简介。
 
-*模板*是位于[*统一文件系统*](https://gohugo.io/quick-reference/glossary/#unified-file-system)的 `layouts` 目录中、包含[*模板动作*](https://gohugo.io/quick-reference/glossary/#template-action)的文件。
+*模板*是位于[*统一文件系统*](/docs/hugo/quick-reference/05-glossary/#unified-file-system)的 `layouts` 目录中、包含[*模板动作*](/docs/hugo/quick-reference/05-glossary/#template-action)的文件。
 
-模板使用[变量](https://gohugo.io/templates/introduction/#variables)、[函数](https://gohugo.io/functions/)和[方法](https://gohugo.io/methods/)将你的内容、资源和数据转换为已发布的页面。
+模板使用[变量](/docs/hugo/templates/01-introduction/#variables)、[函数](/docs/hugo/functions/)和[方法](/docs/hugo/methods/)将你的内容、资源和数据转换为已发布的页面。
 
 Hugo 使用 Go 的 [`text/template`](https://pkg.go.dev/text/template) 和 [`html/template`](https://pkg.go.dev/html/template) 包。
 
@@ -25,11 +25,11 @@ Hugo 使用 Go 的 [`text/template`](https://pkg.go.dev/text/template) 和 [`htm
 <p>The product of {{ $v1 }} and {{ $v2 }} is {{ mul $v1 $v2 }}.</p>
 ```
 
-虽然 HTML 模板最常见，但你可以为任何[输出格式](https://gohugo.io/quick-reference/glossary/#output-format)创建模板，包括 CSV、JSON、RSS 和纯文本。
+虽然 HTML 模板最常见，但你可以为任何[输出格式](/docs/hugo/quick-reference/05-glossary/#output-format)创建模板，包括 CSV、JSON、RSS 和纯文本。
 
 ## 上下文
 
-在创建模板之前，需要理解的最重要概念是*上下文*，即传递给每个模板的数据。这些数据可能是一个简单的值，但更常见的是[对象](https://gohugo.io/quick-reference/glossary/#object)及其关联的[方法](https://gohugo.io/quick-reference/glossary/#method)。
+在创建模板之前，需要理解的最重要概念是*上下文*，即传递给每个模板的数据。这些数据可能是一个简单的值，但更常见的是[对象](/docs/hugo/quick-reference/05-glossary/#object)及其关联的[方法](/docs/hugo/quick-reference/05-glossary/#method)。
 
 例如，一个*页面*模板接收一个 `Page` 对象，而 `Page` 对象提供了返回数值或执行操作的方法。
 
@@ -43,9 +43,9 @@ layouts/page.html
 <h2>{{ .Title }}</h2>
 ```
 
-在上面的例子中，点号表示 `Page` 对象，我们调用它的 [`Title`](https://gohugo.io/methods/page/title/) 方法来返回[front matter](https://gohugo.io/content-management/front-matter/)中定义的标题。
+在上面的例子中，点号表示 `Page` 对象，我们调用它的 [`Title`](/docs/hugo/methods/page/title/) 方法来返回[front matter](/docs/hugo/content-management/03-front-matter/)中定义的标题。
 
-当前上下文可能在模板内部发生变化。例如，在模板顶部上下文可能是一个 `Page` 对象，但我们在 [`range`](https://gohugo.io/functions/go-template/range/) 或 [`with`](https://gohugo.io/functions/go-template/with/) 块内将上下文重新绑定到另一个值或对象。
+当前上下文可能在模板内部发生变化。例如，在模板顶部上下文可能是一个 `Page` 对象，但我们在 [`range`](/docs/hugo/functions/go-template/range/) 或 [`with`](/docs/hugo/functions/go-template/with/) 块内将上下文重新绑定到另一个值或对象。
 
 layouts/page.html
 
@@ -61,7 +61,7 @@ layouts/page.html
 {{ end }}
 ```
 
-在上面的例子中，当我们遍历[切片](https://gohugo.io/quick-reference/glossary/#slice)时，上下文随之变化。第一次迭代时上下文是 "foo"，第二次迭代时上下文是 "bar"。在 `with` 块内部，上下文是 "baz"。Hugo 将上述模板渲染为：
+在上面的例子中，当我们遍历[切片](/docs/hugo/quick-reference/05-glossary/#slice)时，上下文随之变化。第一次迭代时上下文是 "foo"，第二次迭代时上下文是 "bar"。在 `with` 块内部，上下文是 "baz"。Hugo 将上述模板渲染为：
 
 ```
 <h2>My Page Title</h2>
@@ -94,7 +94,7 @@ Hugo 将其渲染为：
 
 在上面的例子中，成对出现的左、右花括号表示模板动作的开始和结束——模板动作是模板中的数据求值或控制结构。
 
-模板动作可以包含字面量（[布尔值](https://gohugo.io/quick-reference/glossary/#boolean)、[字符串](https://gohugo.io/quick-reference/glossary/#string)、[整数](https://gohugo.io/quick-reference/glossary/#integer)和[浮点数](https://gohugo.io/quick-reference/glossary/#float)）、[当前上下文](https://gohugo.io/templates/introduction/#current-context)、[变量](https://gohugo.io/templates/introduction/#variables)、[函数](https://gohugo.io/templates/introduction/#functions)、[方法](https://gohugo.io/templates/introduction/#methods)以及 [`nil`](https://gohugo.io/templates/introduction/#nil) 关键字。
+模板动作可以包含字面量（[布尔值](/docs/hugo/quick-reference/05-glossary/#boolean)、[字符串](/docs/hugo/quick-reference/05-glossary/#string)、[整数](/docs/hugo/quick-reference/05-glossary/#integer)和[浮点数](/docs/hugo/quick-reference/05-glossary/#float)）、[当前上下文](/docs/hugo/templates/01-introduction/#current-context)、[变量](/docs/hugo/templates/01-introduction/#variables)、[函数](/docs/hugo/templates/01-introduction/#functions)、[方法](/docs/hugo/templates/01-introduction/#methods)以及 [`nil`](/docs/hugo/templates/01-introduction/#nil) 关键字。
 
 layouts/page.html
 
@@ -151,25 +151,25 @@ HTML 输出中的空白通常是无害的，但在以下情况下可能会改变
 
 - 在 `a` 和 `span` 等行内元素之间，空白会被渲染为可见的空格。
 - 在 `pre` 元素内，浏览器会保留空白。
-- 在以[Markdown 记法](https://gohugo.io/content-management/shortcodes/#notation)调用的*短代码*模板中，Hugo 会把输出当作 Markdown 渲染。缩进四个或更多空格的行可能变成代码块，而空行会结束一个 HTML 块。
+- 在以[Markdown 记法](/docs/hugo/content-management/07-shortcodes/#notation)调用的*短代码*模板中，Hugo 会把输出当作 Markdown 渲染。缩进四个或更多空格的行可能变成代码块，而空行会结束一个 HTML 块。
 
 ### 引号字符
 
 Hugo 模板使用不同的引号字符来定义文本和字符的处理方式。
 
-双引号用于[解释型字符串字面量](https://gohugo.io/quick-reference/glossary/#interpreted-string-literal)。这些字面量把反斜杠解释为特殊指令：
+双引号用于[解释型字符串字面量](/docs/hugo/quick-reference/05-glossary/#interpreted-string-literal)。这些字面量把反斜杠解释为特殊指令：
 
 ```
 {{ "Hello world\u0021" }} → Hello world!
 ```
 
-反引号用于[原始字符串字面量](https://gohugo.io/quick-reference/glossary/#raw-string-literal)。这些字面量忽略反斜杠，逐字对待每个字符：
+反引号用于[原始字符串字面量](/docs/hugo/quick-reference/05-glossary/#raw-string-literal)。这些字面量忽略反斜杠，逐字对待每个字符：
 
 ```
 {{ `Hello world\u0021` }} → Hello world\u0021
 ```
 
-单引号用于 [rune 字面量](https://gohugo.io/quick-reference/glossary/#rune-literal)。与字符串不同，这些字面量用数值形式的 Unicode 值表示单个字符：
+单引号用于 [rune 字面量](/docs/hugo/quick-reference/05-glossary/#rune-literal)。与字符串不同，这些字面量用数值形式的 Unicode 值表示单个字符：
 
 ```
 {{ '!' }} → 33
@@ -179,7 +179,7 @@ Hugo 模板使用不同的引号字符来定义文本和字符的处理方式。
 
 ### 管道
 
-在模板动作内部，你可以把一个值[管道](https://gohugo.io/quick-reference/glossary/#pipe)传递给函数或方法。被管道传递的值会成为函数或方法的最后一个参数。例如，下面是等价的：
+在模板动作内部，你可以把一个值[管道](/docs/hugo/quick-reference/05-glossary/#pipe)传递给函数或方法。被管道传递的值会成为函数或方法的最后一个参数。例如，下面是等价的：
 
 ```
 {{ strings.ToLower "Hugo" }} → hugo
@@ -222,7 +222,7 @@ Hugo 模板使用不同的引号字符来定义文本和字符的处理方式。
 }}
 ```
 
-你也可以把[原始字符串字面量](https://gohugo.io/quick-reference/glossary/#raw-string-literal)拆分为两行或更多行。例如，下面是等价的：
+你也可以把[原始字符串字面量](/docs/hugo/quick-reference/05-glossary/#raw-string-literal)拆分为两行或更多行。例如，下面是等价的：
 
 ```
 {{ $msg := "This is line one.\nThis is line two." }}
@@ -256,9 +256,9 @@ This is line two.`
 
 ## 变量
 
-变量是用户定义的、以美元符号（`$`）开头的[标识符](https://gohugo.io/quick-reference/glossary/#identifier)，表示任意[数据类型](https://gohugo.io/quick-reference/data-types/)的值，在模板动作中初始化或赋值。例如，`$foo` 和 `$bar` 都是变量。
+变量是用户定义的、以美元符号（`$`）开头的[标识符](/docs/hugo/quick-reference/05-glossary/#identifier)，表示任意[数据类型](/docs/hugo/quick-reference/01-data-types/)的值，在模板动作中初始化或赋值。例如，`$foo` 和 `$bar` 都是变量。
 
-变量可以包含[标量](https://gohugo.io/quick-reference/glossary/#scalar)、[切片](https://gohugo.io/quick-reference/glossary/#slice)、[映射](https://gohugo.io/quick-reference/glossary/#map)或[对象](https://gohugo.io/quick-reference/glossary/#object)。
+变量可以包含[标量](/docs/hugo/quick-reference/05-glossary/#scalar)、[切片](/docs/hugo/quick-reference/05-glossary/#slice)、[映射](/docs/hugo/quick-reference/05-glossary/#map)或[对象](/docs/hugo/quick-reference/05-glossary/#object)。
 
 使用 `:=` 初始化变量，使用 `=` 给已初始化的变量赋值。例如：
 
@@ -272,7 +272,7 @@ This is line two.`
 
 在 `if`、`range` 或 `with` 块内部初始化的变量，其作用域限于该块；在这些块之外初始化的变量，其作用域为整个模板。
 
-对于表示切片或映射的变量，使用 [`index`](https://gohugo.io/functions/collections/indexfunction/) 函数返回所需的值。
+对于表示切片或映射的变量，使用 [`index`](/docs/hugo/functions/collections/indexfunction/) 函数返回所需的值。
 
 ```
 {{ $slice := slice "foo" "bar" "baz" }}
@@ -284,7 +284,7 @@ This is line two.`
 
 切片和数组从零开始计数；元素 0 是第一个元素。
 
-对于表示映射或对象的变量，[链接](https://gohugo.io/quick-reference/glossary/#chain)标识符以返回所需的值或访问所需的方法。
+对于表示映射或对象的变量，[链接](/docs/hugo/quick-reference/05-glossary/#chain)标识符以返回所需的值或访问所需的方法。
 
 ```
 {{ $map := dict "a" "foo" "b" "bar" "c" "baz" }}
@@ -300,15 +300,15 @@ This is line two.`
 
 在模板动作中使用时，函数接受一个或多个参数并返回一个值。与方法不同，函数不与对象关联。
 
-Go 的 `text/template` 和 `html/template` 包提供了一小组通用函数、运算符和语句。详情参见函数文档中的 [go-templates](https://gohugo.io/functions/go-template/) 部分。
+Go 的 `text/template` 和 `html/template` 包提供了一小组通用函数、运算符和语句。详情参见函数文档中的 [go-templates](/docs/hugo/functions/go-template/) 部分。
 
-Hugo 提供了数百个按命名空间分类的自定义[函数](https://gohugo.io/functions/)。例如，`strings` 命名空间包含下面这些及其它函数：
+Hugo 提供了数百个按命名空间分类的自定义[函数](/docs/hugo/functions/)。例如，`strings` 命名空间包含下面这些及其它函数：
 
 | 函数 | 别名 |
 | --- | --- |
-| [`strings.ToLower`](https://gohugo.io/functions/strings/tolower/) | `lower` |
-| [`strings.ToUpper`](https://gohugo.io/functions/strings/toupper/) | `upper` |
-| [`strings.Replace`](https://gohugo.io/functions/strings/replace/) | `replace` |
+| [`strings.ToLower`](/docs/hugo/functions/strings/tolower/) | `lower` |
+| [`strings.ToUpper`](/docs/hugo/functions/strings/toupper/) | `upper` |
+| [`strings.Replace`](/docs/hugo/functions/strings/replace/) | `replace` |
 
 如上所示，常用函数都有别名。在模板中使用别名可以缩短代码。例如，下面是等价的：
 
@@ -327,17 +327,17 @@ Hugo 提供了数百个按命名空间分类的自定义[函数](https://gohugo.
 
 在模板动作中使用并与对象关联时，方法接受零个或多个参数，要么返回一个值，要么执行一个操作。
 
-最常被访问的对象是 [`Page`](https://gohugo.io/methods/page/) 和 [`Site`](https://gohugo.io/methods/site/) 对象。下面是每个对象可用[方法](https://gohugo.io/methods/)的一小部分示例。
+最常被访问的对象是 [`Page`](/docs/hugo/methods/page/) 和 [`Site`](/docs/hugo/methods/site/) 对象。下面是每个对象可用[方法](/docs/hugo/methods/)的一小部分示例。
 
 | 对象 | 方法 | 描述 |
 | --- | --- | --- |
-| `Page` | [`Date`](https://gohugo.io/methods/page/date/) | 返回给定页面的日期。 |
-| `Page` | [`Params`](https://gohugo.io/methods/page/params/) | 返回给定页面 front matter 中定义的自定义参数映射。 |
-| `Page` | [`Title`](https://gohugo.io/methods/page/title/) | 返回给定页面的标题。 |
-| `Site` | [`Params`](https://gohugo.io/methods/site/params/) | 返回项目配置中定义的自定义参数映射。 |
-| `Site` | [`Title`](https://gohugo.io/methods/site/title/) | 返回项目配置中定义的标题。 |
+| `Page` | [`Date`](/docs/hugo/methods/page/date/) | 返回给定页面的日期。 |
+| `Page` | [`Params`](/docs/hugo/methods/page/params/) | 返回给定页面 front matter 中定义的自定义参数映射。 |
+| `Page` | [`Title`](/docs/hugo/methods/page/title/) | 返回给定页面的标题。 |
+| `Site` | [`Params`](/docs/hugo/methods/site/params/) | 返回项目配置中定义的自定义参数映射。 |
+| `Site` | [`Title`](/docs/hugo/methods/site/title/) | 返回项目配置中定义的标题。 |
 
-用点号（`.`）把方法链接到其对象，如下所示，并记住开头的点号表示[当前上下文](https://gohugo.io/templates/introduction/#current-context)。
+用点号（`.`）把方法链接到其对象，如下所示，并记住开头的点号表示[当前上下文](/docs/hugo/templates/01-introduction/#current-context)。
 
 layouts/page.html
 
@@ -353,7 +353,7 @@ layouts/page.html
 {{ .Title }} → My Page Title
 ```
 
-要从任意上下文访问 `Site` 对象，可使用全局 [`site`](https://gohugo.io/functions/global/site/) 函数，然后把方法链接到返回的对象上：
+要从任意上下文访问 `Site` 对象，可使用全局 [`site`](/docs/hugo/functions/global/site/) 函数，然后把方法链接到返回的对象上：
 
 layouts/page.html
 
@@ -398,7 +398,7 @@ adjacent whitespace removed.
 
 你不能把一条注释嵌套在另一条注释中。
 
-要打印 HTML 注释，可把一个字符串传入 [`safe.HTML`](https://gohugo.io/functions/safe/html/) 函数。例如：
+要打印 HTML 注释，可把一个字符串传入 [`safe.HTML`](/docs/hugo/functions/safe/html/) 函数。例如：
 
 ```
 {{ "<!-- I am an HTML comment. -->" | safeHTML }}
@@ -407,7 +407,7 @@ adjacent whitespace removed.
 
 ## 引入
 
-使用 [`partial`](https://gohugo.io/functions/partials/include/) 函数引入一个或多个 Hugo [内置模板](https://gohugo.io/templates/embedded/)：
+使用 [`partial`](/docs/hugo/functions/partials/include/) 函数引入一个或多个 Hugo [内置模板](/docs/hugo/templates/10-embedded/)：
 
 ```
 {{ partial "google_analytics.html" . }}
@@ -417,7 +417,7 @@ adjacent whitespace removed.
 {{ partial "twitter_cards.html" . }}
 ```
 
-使用 [`partial`](https://gohugo.io/functions/partials/include/) 或 [`partialCached`](https://gohugo.io/functions/partials/includecached/) 函数引入一个或多个 [partial 模板](https://gohugo.io/templates/types/#partial)：
+使用 [`partial`](/docs/hugo/functions/partials/include/) 或 [`partialCached`](/docs/hugo/functions/partials/includecached/) 函数引入一个或多个 [partial 模板](/docs/hugo/templates/03-types/#partial)：
 
 ```
 {{ partial "breadcrumbs.html" . }}
@@ -434,7 +434,7 @@ adjacent whitespace removed.
 
 ### 条件块
 
-参见 [`if`](https://gohugo.io/functions/go-template/if/)、[`else`](https://gohugo.io/functions/go-template/else/) 和 [`end`](https://gohugo.io/functions/go-template/end/) 的文档。
+参见 [`if`](/docs/hugo/functions/go-template/if/)、[`else`](/docs/hugo/functions/go-template/else/) 和 [`end`](/docs/hugo/functions/go-template/end/) 的文档。
 
 ```
 {{ $var := 42 }}
@@ -451,7 +451,7 @@ adjacent whitespace removed.
 
 ### 逻辑运算符
 
-参见 [`and`](https://gohugo.io/functions/go-template/and/) 和 [`or`](https://gohugo.io/functions/go-template/or/) 的文档。
+参见 [`and`](/docs/hugo/functions/go-template/and/) 和 [`or`](/docs/hugo/functions/go-template/or/) 的文档。
 
 ```
 {{ $v1 := true }}
@@ -472,7 +472,7 @@ adjacent whitespace removed.
 
 ### 循环
 
-参见 [`range`](https://gohugo.io/functions/go-template/range/)、[`else`](https://gohugo.io/functions/go-template/else/) 和 [`end`](https://gohugo.io/functions/go-template/end/) 的文档。
+参见 [`range`](/docs/hugo/functions/go-template/range/)、[`else`](/docs/hugo/functions/go-template/else/) 和 [`end`](/docs/hugo/functions/go-template/end/) 的文档。
 
 ```
 {{ $s := slice "foo" "bar" "baz" }}
@@ -495,7 +495,7 @@ adjacent whitespace removed.
 
 ### 重新绑定上下文
 
-参见 [`with`](https://gohugo.io/functions/go-template/with/)、[`else`](https://gohugo.io/functions/go-template/else/) 和 [`end`](https://gohugo.io/functions/go-template/end/) 的文档。
+参见 [`with`](/docs/hugo/functions/go-template/with/)、[`else`](/docs/hugo/functions/go-template/else/) 和 [`end`](/docs/hugo/functions/go-template/end/) 的文档。
 
 ```
 {{ $var := "foo" }}
@@ -522,7 +522,7 @@ adjacent whitespace removed.
 
 ### 访问站点参数
 
-参见 `Site` 对象上 [`Params`](https://gohugo.io/methods/site/params/) 方法的文档。
+参见 `Site` 对象上 [`Params`](/docs/hugo/methods/site/params/) 方法的文档。
 
 给定如下项目配置：
 
@@ -591,7 +591,7 @@ hugo.json
 
 ### 访问页面参数
 
-参见 `Page` 对象上 [`Params`](https://gohugo.io/methods/page/params/) 方法的文档。
+参见 `Page` 对象上 [`Params`](/docs/hugo/methods/page/params/) 方法的文档。
 
 作为示例，考虑如下 front matter：
 
@@ -638,9 +638,9 @@ title = 'Annual conference'
 }
 ```
 
-`title` 和 `date` 字段是保留的 [front matter 字段](https://gohugo.io/content-management/front-matter/#fields)，而 `params` 键下的字段是自定义字段。
+`title` 和 `date` 字段是保留的 [front matter 字段](/docs/hugo/content-management/03-front-matter/#fields)，而 `params` 键下的字段是自定义字段。
 
-在需要时，通过[链接](https://gohugo.io/quick-reference/glossary/#chain)[标识符](https://gohugo.io/quick-reference/glossary/#identifier)来访问自定义字段：
+在需要时，通过[链接](/docs/hugo/quick-reference/05-glossary/#chain)[标识符](/docs/hugo/quick-reference/05-glossary/#identifier)来访问自定义字段：
 
 ```
 {{ .Params.display_related }} → true
@@ -648,7 +648,7 @@ title = 'Annual conference'
 {{ .Params.author.name }} → John Smith
 ```
 
-在上面的模板示例中，每个键都是有效的标识符。例如，没有任何键包含连字符。要访问一个不是有效标识符的键，可使用 [`index`](https://gohugo.io/functions/collections/indexfunction/) 函数：
+在上面的模板示例中，每个键都是有效的标识符。例如，没有任何键包含连字符。要访问一个不是有效标识符的键，可使用 [`index`](/docs/hugo/functions/collections/indexfunction/) 函数：
 
 ```
 {{ index .Params "key-with-hyphens" }} → must use index function

@@ -14,11 +14,11 @@ title: "GetPage"
 
 ## 用法
 
-`Site` 对象上的 `GetPage` 方法返回具有给定[逻辑路径](https://gohugo.io/quick-reference/glossary/#logical-path)的页面，路径相对于 `content` 目录。`Page` 对象上的 [`GetPage`](https://gohugo.io/methods/page/getpage/) 方法也接受相对于当前页面的路径。
+`Site` 对象上的 `GetPage` 方法返回具有给定[逻辑路径](/docs/hugo/quick-reference/05-glossary/#logical-path)的页面，路径相对于 `content` 目录。`Page` 对象上的 [`GetPage`](/docs/hugo/methods/page/getpage/) 方法也接受相对于当前页面的路径。
 
 如果路径不含斜杠且 Hugo 未找到页面，该方法会搜索具有相同基本名称的页面。如果有多个页面具有相同基本名称，Hugo 会抛出错误并使构建失败。
 
-如果[路径解析](https://gohugo.io/content-management/organization/#path-resolution)规则未找到页面，该方法返回 `nil`。
+如果[路径解析](/docs/hugo/content-management/04-organization/#path-resolution)规则未找到页面，该方法返回 `nil`。
 
 在多语言项目中，该方法返回当前语言的页面。要获取其他语言的页面，请如下所示查询 `Sites` 对象。
 
@@ -87,7 +87,7 @@ layouts/home.html
 {{ end }}
 ```
 
-渲染 `content/headless/index.md` 处[无头包](https://gohugo.io/quick-reference/glossary/#headless-bundle)中的图像：
+渲染 `content/headless/index.md` 处[无头包](/docs/hugo/quick-reference/05-glossary/#headless-bundle)中的图像：
 
 layouts/home.html
 

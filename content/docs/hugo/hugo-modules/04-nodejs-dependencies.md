@@ -17,7 +17,7 @@ weight: 4
 
 ## 整合依赖
 
-运行 [`hugo mod npm pack`](https://gohugo.io/commands/hugo_mod_npm_pack/) 收集所有模块的 Node 依赖，并把它们写入 `packages/hugoautogen/package.json`。Hugo 还会在你项目根目录的 `package.json` 中添加一个指向这个自动生成包的 `workspaces` 条目。
+运行 [`hugo mod npm pack`](/docs/hugo/commands/hugo_mod_npm_pack/) 收集所有模块的 Node 依赖，并把它们写入 `packages/hugoautogen/package.json`。Hugo 还会在你项目根目录的 `package.json` 中添加一个指向这个自动生成包的 `workspaces` 条目。
 
 生成的项目结构：
 

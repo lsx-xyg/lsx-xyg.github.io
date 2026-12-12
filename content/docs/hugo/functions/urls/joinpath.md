@@ -19,7 +19,7 @@ weight: 4
 
 如果第一个元素是绝对 URL，函数会把其余元素连接到它的路径上，并保留其查询字符串和片段。若第一个元素不是合法 URL，构建会失败。
 
-与 [`path.Join`](https://gohugo.io/functions/path/join/) 函数不同，`urls.JoinPath` 会保留连续的起始斜杠。
+与 [`path.Join`](/docs/hugo/functions/path/join/) 函数不同，`urls.JoinPath` 会保留连续的起始斜杠。
 
 ## 参数
 

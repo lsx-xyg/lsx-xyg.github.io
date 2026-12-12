@@ -12,7 +12,7 @@ weight: 6
 
 ## 用法
 
-`else` 语句为 [`if`](https://gohugo.io/functions/go-template/if/)、[`with`](https://gohugo.io/functions/go-template/with/) 和 [`range`](https://gohugo.io/functions/go-template/range/) 语句开始一个备选分支。当传给 `if` 或 `with` 的表达式为假，或传给 `range` 的集合为空时，Hugo 执行该备选分支。
+`else` 语句为 [`if`](/docs/hugo/functions/go-template/if/)、[`with`](/docs/hugo/functions/go-template/with/) 和 [`range`](/docs/hugo/functions/go-template/range/) 语句开始一个备选分支。当传给 `if` 或 `with` 的表达式为假，或传给 `range` 的集合为空时，Hugo 执行该备选分支。
 
 用 `else if` 或 `else with` 可以在同一个块中检查多个条件。
 

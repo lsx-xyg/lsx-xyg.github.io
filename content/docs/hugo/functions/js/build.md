@@ -20,15 +20,15 @@ weight: 3
 
 可以用下列选项对打包后的 JavaScript 代码做进一步处理：
 
-- 设置 [`target`](https://gohugo.io/functions/js/build/#target) 选项，转换语法以兼容目标浏览器。
-- 设置 [`minify`](https://gohugo.io/functions/js/build/#minify) 选项，压缩 JavaScript 代码。
-- 设置 [`sourceMap`](https://gohugo.io/functions/js/build/#sourcemap) 选项，生成 source map。
+- 设置 [`target`](/docs/hugo/functions/js/build/#target) 选项，转换语法以兼容目标浏览器。
+- 设置 [`minify`](/docs/hugo/functions/js/build/#minify) 选项，压缩 JavaScript 代码。
+- 设置 [`sourceMap`](/docs/hugo/functions/js/build/#sourcemap) 选项，生成 source map。
 
-你也可以不用选项映射，而是把目标路径作为第一个参数传入，效果等同于设置 [`targetPath`](https://gohugo.io/functions/js/build/#targetpath) 选项。
+你也可以不用选项映射，而是把目标路径作为第一个参数传入，效果等同于设置 [`targetPath`](/docs/hugo/functions/js/build/#targetpath) 选项。
 
 ### 导入路径
 
-每个被导入的文件都必须位于[统一文件系统](https://gohugo.io/quick-reference/glossary/#unified-file-system)的 `assets` 目录中，或位于[文件系统访问](https://gohugo.io/functions/js/build/#file-system-access)所述的允许位置内的 Node 包中。
+每个被导入的文件都必须位于[统一文件系统](/docs/hugo/quick-reference/05-glossary/#unified-file-system)的 `assets` 目录中，或位于[文件系统访问](/docs/hugo/functions/js/build/#file-system-access)所述的允许位置内的 Node 包中。
 
 #### assets 目录中的文件
 
@@ -56,11 +56,11 @@ import { greet } from 'js/lib';
 import data from 'js/data.json';
 ```
 
-当某次导入解析到某个模块 `assets` 目录中的文件时，Hugo 会在你项目的 `assets` 目录中写一个 `jsconfig.json` 文件。该文件建立导入路径映射，便于代码编辑器解析。若不想让 Hugo 写这个文件，可在项目配置中把 [`noJSConfigInAssets`](https://gohugo.io/configuration/build/#nojsconfiginassets) 设为 `true`。
+当某次导入解析到某个模块 `assets` 目录中的文件时，Hugo 会在你项目的 `assets` 目录中写一个 `jsconfig.json` 文件。该文件建立导入路径映射，便于代码编辑器解析。若不想让 Hugo 写这个文件，可在项目配置中把 [`noJSConfigInAssets`](/docs/hugo/configuration/03-build/#nojsconfiginassets) 设为 `true`。
 
 #### Node 包
 
-要导入 Node 包，使用包名即可。构建项目前先运行 `npm install` 安装该包。Hugo 会读取包中的 `package.json` 文件来查找入口，规则见 [`mainFields`](https://gohugo.io/functions/js/build/#mainfields) 选项。
+要导入 Node 包，使用包名即可。构建项目前先运行 `npm install` 安装该包。Hugo 会读取包中的 `package.json` 文件来查找入口，规则见 [`mainFields`](/docs/hugo/functions/js/build/#mainfields) 选项。
 
 assets/js/main.js
 
@@ -68,7 +68,7 @@ assets/js/main.js
 import * as React from 'react';
 ```
 
-如果你开发的模块依赖 Node 包，请用 [`hugo mod npm pack`](https://gohugo.io/commands/hugo_mod_npm_pack/) 命令把项目及其各模块的 npm 依赖汇总起来。
+如果你开发的模块依赖 Node 包，请用 [`hugo mod npm pack`](/docs/hugo/commands/hugo_mod_npm_pack/) 命令把项目及其各模块的 npm 依赖汇总起来。
 
 #### Node 包中的文件
 
@@ -87,9 +87,9 @@ import * as ReactDOM from 'react-dom/client';
 除主输出文件之外，Hugo 还可能在构建中发布其他文件：
 
 - 由 `file` 加载器复制到输出目录的文件，例如字体和图片
-- source map，当 [`sourceMap`](https://gohugo.io/functions/js/build/#sourcemap) 选项为 `external` 或 `linked` 时
+- source map，当 [`sourceMap`](/docs/hugo/functions/js/build/#sourcemap) 选项为 `external` 或 `linked` 时
 
-要访问这些文件，在返回的资源上调用 [`Data`](https://gohugo.io/methods/resource/data/) 方法。得到的映射中含 `Artifacts` 键，其值为切片，每个文件对应一个产物。每个产物上有下列方法：
+要访问这些文件，在返回的资源上调用 [`Data`](/docs/hugo/methods/resource/data/) 方法。得到的映射中含 `Artifacts` 键，其值为切片，每个文件对应一个产物。每个产物上有下列方法：
 
 `MediaType`
 :   （`media.Type`）返回该文件的媒体类型。
@@ -102,7 +102,7 @@ import * as ReactDOM from 'react-dom/client';
 
 ### 文件系统访问
 
-该函数从 `assets` 目录之外可导入的文件，受限于 [`security.node.permissions.allowRead`](https://gohugo.io/configuration/security/#nodepermissionsallowread) 中的路径。默认是项目目录（含其 `node_modules` 目录）。要从其他位置导入文件，例如 monorepo 中上级目录的 `node_modules`，请把这些路径加入列表。
+该函数从 `assets` 目录之外可导入的文件，受限于 [`security.node.permissions.allowRead`](/docs/hugo/configuration/27-security/#nodepermissionsallowread) 中的路径。默认是项目目录（含其 `node_modules` 目录）。要从其他位置导入文件，例如 monorepo 中上级目录的 `node_modules`，请把这些路径加入列表。
 
 ## 选项
 
@@ -113,7 +113,7 @@ import * as ReactDOM from 'react-dom/client';
 
 `importContext`
 :   自 v0.165.0 起可用
-:   （`resource.ResourceGetter`）解析 `import` 语句时使用的[资源获取器](https://gohugo.io/quick-reference/glossary/#resource-getter)。Hugo 会先按语句中书写的路径在这个上下文中查找，再回退到文件系统。
+:   （`resource.ResourceGetter`）解析 `import` 语句时使用的[资源获取器](/docs/hugo/quick-reference/05-glossary/#resource-getter)。Hugo 会先按语句中书写的路径在这个上下文中查找，再回退到文件系统。
 
 `targetPath`
 :   （`string`）资源的目标路径，相对于 `public` 目录。未设置时，目标路径默认为资源原路径，扩展名改为 `.js`。
@@ -365,11 +365,11 @@ public/js/main.js
 })();
 ```
 
-除非把 [`minify`](https://gohugo.io/functions/js/build/#minify) 选项设为 `true`，生成的 JavaScript 代码会在每个源文件内容前加一条注释。被导入文件的注释中包含它在构建机器上的绝对路径。生产环境下，`fingerprint` 函数会给文件名加上哈希，例如 `main.ca26eae2…7436.js`。
+除非把 [`minify`](/docs/hugo/functions/js/build/#minify) 选项设为 `true`，生成的 JavaScript 代码会在每个源文件内容前加一条注释。被导入文件的注释中包含它在构建机器上的绝对路径。生产环境下，`fingerprint` 函数会给文件名加上哈希，例如 `main.ca26eae2…7436.js`。
 
 ### 打包、转译与压缩
 
-下列示例用多个[选项](https://gohugo.io/functions/js/build/#options)完成打包、转换和压缩：
+下列示例用多个[选项](/docs/hugo/functions/js/build/#options)完成打包、转换和压缩：
 
 layouts/\_partials/js.html
 
@@ -405,7 +405,7 @@ layouts/\_partials/js.html
 
 ### 为图片渲染预加载链接
 
-下列示例用返回资源的[产物](https://gohugo.io/functions/js/build/#artifacts)，为构建发布的每个图片文件渲染一条预加载链接：
+下列示例用返回资源的[产物](/docs/hugo/functions/js/build/#artifacts)，为构建发布的每个图片文件渲染一条预加载链接：
 
 layouts/\_partials/js.html
 

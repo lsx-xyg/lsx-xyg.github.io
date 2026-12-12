@@ -52,4 +52,4 @@ Hugo 把页面渲染为：
 <img id="img-001" src="https://gohugo.io/images/b.jpg" width="600" height="400" alt="">
 ```
 
-在上面的 *shortcode* 模板中，[`with`](https://gohugo.io/functions/go-template/with/) 语句用于创建条件块。请记住 `with` 语句把上下文（圆点）绑定到其表达式。在 `with` 块内，短代码方法调用前要加 `$` 以访问传入模板的顶层上下文。
+在上面的 *shortcode* 模板中，[`with`](/docs/hugo/functions/go-template/with/) 语句用于创建条件块。请记住 `with` 语句把上下文（圆点）绑定到其表达式。在 `with` 块内，短代码方法调用前要加 `$` 以访问传入模板的顶层上下文。

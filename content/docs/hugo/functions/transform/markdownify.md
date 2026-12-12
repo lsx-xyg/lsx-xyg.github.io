@@ -20,9 +20,9 @@ weight: 8
 
 `transform.Markdownify` 函数返回渲染为 HTML 的给定 Markdown。
 
-如果渲染结果是单个段落，Hugo 会去掉外层的 `p` 标签以生成行内 HTML。若单个段落也要保留外层 `p` 标签，请改用 `Page` 对象的 [`RenderString`](https://gohugo.io/methods/page/renderstring/) 方法，并把 `display` 选项设为 `block`。
+如果渲染结果是单个段落，Hugo 会去掉外层的 `p` 标签以生成行内 HTML。若单个段落也要保留外层 `p` 标签，请改用 `Page` 对象的 [`RenderString`](/docs/hugo/methods/page/renderstring/) 方法，并把 `display` 选项设为 `block`。
 
-虽然 `transform.Markdownify` 函数在渲染 Markdown 时会遵循 [Markdown 渲染钩子](https://gohugo.io/render-hooks/)，但若渲染钩子需要访问 `.Page` 上下文，请改用 `RenderString` 方法。详见 issue [#9692](https://github.com/gohugoio/hugo/issues/9692)。
+虽然 `transform.Markdownify` 函数在渲染 Markdown 时会遵循 [Markdown 渲染钩子](/docs/hugo/render-hooks/)，但若渲染钩子需要访问 `.Page` 上下文，请改用 `RenderString` 方法。详见 issue [#9692](https://github.com/gohugoio/hugo/issues/9692)。
 
 ## 示例
 

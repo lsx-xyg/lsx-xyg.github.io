@@ -19,7 +19,7 @@ weight: 8
 
 ## 示例
 
-下面的例子比较两段 HTML 片段，再把差异交给 [`transform.Highlight`](https://gohugo.io/functions/transform/highlight/) 函数做语法高亮渲染：
+下面的例子比较两段 HTML 片段，再把差异交给 [`transform.Highlight`](/docs/hugo/functions/transform/highlight/) 函数做语法高亮渲染：
 
 ```
 {{ $want := `

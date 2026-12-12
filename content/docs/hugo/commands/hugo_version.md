@@ -41,4 +41,4 @@ hugo version [flags] [args]
 
 ### 另请参见
 
-- [hugo](https://gohugo.io/commands/hugo/) - 构建你的项目
+- [hugo](/docs/hugo/commands/hugo/) - 构建你的项目

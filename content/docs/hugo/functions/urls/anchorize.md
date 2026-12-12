@@ -18,9 +18,9 @@ weight: 3
 
 ## 用法
 
-`urls.Anchorize` 函数返回经过清理、可用于 HTML `id` 属性的给定字符串。清理策略与 Hugo 为标题生成 `id` 属性时相同，由项目配置中的 [`autoIDType`](https://gohugo.io/configuration/markup/#parserautoidtype) 设置决定，默认策略为 `github`。
+`urls.Anchorize` 函数返回经过清理、可用于 HTML `id` 属性的给定字符串。清理策略与 Hugo 为标题生成 `id` 属性时相同，由项目配置中的 [`autoIDType`](/docs/hugo/configuration/12-markup/#parserautoidtype) 设置决定，默认策略为 `github`。
 
-若要清理字符串以便用在 URL 中，请改用 [`urls.URLize`](https://gohugo.io/functions/urls/urlize/) 函数。
+若要清理字符串以便用在 URL 中，请改用 [`urls.URLize`](/docs/hugo/functions/urls/urlize/) 函数。
 
 ## 示例
 

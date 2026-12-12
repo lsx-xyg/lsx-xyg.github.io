@@ -138,7 +138,7 @@ frontend:
 ```
 
 Step 2
-:   在本地 Git 仓库根目录的项目配置文件中，把图像缓存位置设为 [`cacheDir`](https://gohugo.io/configuration/all/#cachedir)，如下所示。
+:   在本地 Git 仓库根目录的项目配置文件中，把图像缓存位置设为 [`cacheDir`](/docs/hugo/configuration/02-all/#cachedir)，如下所示。
 
     hugo.
 
@@ -170,7 +170,7 @@ caches:
 }
 ```
 
-    更多信息参见[配置文件缓存](https://gohugo.io/configuration/caches/)。
+    更多信息参见[配置文件缓存](/docs/hugo/configuration/04-caches/)。
 
 Step 3
 :   提交改动并推送到你的 GitHub 仓库。

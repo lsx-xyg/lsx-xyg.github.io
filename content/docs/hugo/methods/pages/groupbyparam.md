@@ -14,7 +14,7 @@ title: "GroupByParam"
 
 对于可选的排序顺序，指定 `asc` 表示升序，或 `desc` 表示降序。
 
-使用 `GroupByParam` 方法按自定义字段分组。要按保留字段分组，请把相应 `Page` 方法的名称传给 [`GroupBy`](https://gohugo.io/methods/pages/groupby/) 方法。
+使用 `GroupByParam` 方法按自定义字段分组。要按保留字段分组，请把相应 `Page` 方法的名称传给 [`GroupBy`](/docs/hugo/methods/pages/groupby/) 方法。
 
 自 [v0.169.0](https://github.com/gohugoio/hugo/releases/tag/v0.169.0) 起已弃用
 

@@ -18,11 +18,11 @@ weight: 5
 
 ## 用法
 
-`time.Now` 函数把当前本地时间返回为 `time.Time` 值。返回值使用运行 Hugo 的系统时区，而不是项目配置中的 [`timeZone`](https://gohugo.io/configuration/all/#timezone) 设置。
+`time.Now` 函数把当前本地时间返回为 `time.Time` 值。返回值使用运行 Hugo 的系统时区，而不是项目配置中的 [`timeZone`](/docs/hugo/configuration/02-all/#timezone) 设置。
 
-返回值可以使用任意[时间方法](https://gohugo.io/methods/time/)。要格式化和[本地化](https://gohugo.io/quick-reference/glossary/#localization)返回值，把它传给 [`time.Format`](https://gohugo.io/functions/time/format/) 函数；要把它表示为其他时区的时间，传给 [`time.In`](https://gohugo.io/functions/time/in/) 函数。
+返回值可以使用任意[时间方法](/docs/hugo/methods/time/)。要格式化和[本地化](/docs/hugo/quick-reference/05-glossary/#localization)返回值，把它传给 [`time.Format`](/docs/hugo/functions/time/format/) 函数；要把它表示为其他时区的时间，传给 [`time.In`](/docs/hugo/functions/time/in/) 函数。
 
-要设定 Hugo 使用的当前时间（例如测试时），在 [`hugo build`](https://gohugo.io/commands/hugo_build/) 命令上使用 `--clock` 标志。
+要设定 Hugo 使用的当前时间（例如测试时），在 [`hugo build`](/docs/hugo/commands/hugo_build/) 命令上使用 `--clock` 标志。
 
 ## 示例
 

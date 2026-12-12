@@ -12,7 +12,7 @@ title: "Weight"
 返回值
 :   int
 
-`Page` 对象上的 `Weight` 方法返回 front matter 中定义的给定页面的[权重](https://gohugo.io/quick-reference/glossary/#weight)。
+`Page` 对象上的 `Weight` 方法返回 front matter 中定义的给定页面的[权重](/docs/hugo/quick-reference/05-glossary/#weight)。
 
 content/recipes/sushi.md
 

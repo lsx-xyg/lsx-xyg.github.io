@@ -14,7 +14,7 @@ title: "CurrentSection"
 
 *section* 是顶层内容目录，或任何包含 `_index.md` 文件的内容目录。
 
-[section 页面](https://gohugo.io/quick-reference/glossary/#section-page)、[分类法页面](https://gohugo.io/quick-reference/glossary/#taxonomy-page)、[术语页面](https://gohugo.io/quick-reference/glossary/#term-page)或首页的当前 section 就是其自身。
+[section 页面](/docs/hugo/quick-reference/05-glossary/#section-page)、[分类法页面](/docs/hugo/quick-reference/05-glossary/#taxonomy-page)、[术语页面](/docs/hugo/quick-reference/05-glossary/#term-page)或首页的当前 section 就是其自身。
 
 考虑这个内容结构：
 

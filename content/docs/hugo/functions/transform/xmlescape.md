@@ -26,7 +26,7 @@ weight: 14
 - `\n` → `&#xA;`
 - `\r` → `&#xD;`
 
-在 HTML 模板中打印结果时，Hugo 会对实体再次转义。要避免重复转义，请把结果传入 [`safe.HTML`](https://gohugo.io/functions/safe/html/) 函数。详见[安全类型](https://gohugo.io/quick-reference/data-types/#safe-types)。
+在 HTML 模板中打印结果时，Hugo 会对实体再次转义。要避免重复转义，请把结果传入 [`safe.HTML`](/docs/hugo/functions/safe/html/) 函数。详见[安全类型](/docs/hugo/quick-reference/01-data-types/#safe-types)。
 
 ## 示例
 

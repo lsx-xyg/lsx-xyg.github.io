@@ -7,9 +7,9 @@ weight: 6
 
 转换图片以改变其尺寸、形状和外观。
 
-Hugo 提供在构建过程中转换图片的方法。虽然 Hugo 可以把任何图片格式作为资源管理，但只有[可处理的图片](https://gohugo.io/quick-reference/glossary/#processable-image)才能用下面的方法进行转换。结果会被缓存，以确保后续构建保持快速。
+Hugo 提供在构建过程中转换图片的方法。虽然 Hugo 可以把任何图片格式作为资源管理，但只有[可处理的图片](/docs/hugo/quick-reference/05-glossary/#processable-image)才能用下面的方法进行转换。结果会被缓存，以确保后续构建保持快速。
 
-使用 [`reflect.IsImageResourceProcessable`](https://gohugo.io/functions/reflect/isimageresourceprocessable/) 函数验证图片是否可被处理。
+使用 [`reflect.IsImageResourceProcessable`](/docs/hugo/functions/reflect/isimageresourceprocessable/) 函数验证图片是否可被处理。
 
 ## 资源
 
@@ -17,7 +17,7 @@ Hugo 提供在构建过程中转换图片的方法。虽然 Hugo 可以把任何
 
 ### 页面资源
 
-*页面资源*是[*页面包*](https://gohugo.io/quick-reference/glossary/#page-bundle)内除索引文件之外的文件，Hugo 不会把它渲染为页面。通过拥有该包的 `Page` 对象上的 `Resources` 方法访问页面资源。
+*页面资源*是[*页面包*](/docs/hugo/quick-reference/05-glossary/#page-bundle)内除索引文件之外的文件，Hugo 不会把它渲染为页面。通过拥有该包的 `Page` 对象上的 `Resources` 方法访问页面资源。
 
 ```
 content/
@@ -35,7 +35,7 @@ content/
 
 ### 全局资源
 
-*全局资源*是[*统一文件系统*](https://gohugo.io/quick-reference/glossary/#unified-file-system)的 `assets` 目录中的文件。
+*全局资源*是[*统一文件系统*](/docs/hugo/quick-reference/05-glossary/#unified-file-system)的 `assets` 目录中的文件。
 
 ```
 assets/
@@ -61,7 +61,7 @@ assets/
 
 ## 渲染
 
-一旦把图片捕获为资源，就可以在模板中用 [`Permalink`](https://gohugo.io/methods/resource/permalink/)、[`RelPermalink`](https://gohugo.io/methods/resource/relpermalink/)、[`Width`](https://gohugo.io/methods/resource/width/) 和 [`Height`](https://gohugo.io/methods/resource/height/) 方法渲染它。
+一旦把图片捕获为资源，就可以在模板中用 [`Permalink`](/docs/hugo/methods/resource/permalink/)、[`RelPermalink`](/docs/hugo/methods/resource/relpermalink/)、[`Width`](/docs/hugo/methods/resource/width/) 和 [`Height`](/docs/hugo/methods/resource/height/) 方法渲染它。
 
 示例 1：如果资源未找到则抛出错误。
 
@@ -106,9 +106,9 @@ assets/
 
 使用这些函数判断 Hugo 对给定资源支持哪些操作。虽然 Hugo 把多种文件类型归类为图片资源，但它处理它们或提取元数据的能力因格式而异。
 
-- [`reflect.IsImageResource`](https://gohugo.io/functions/reflect/isimageresource/)：报告给定值是否为代表媒体类型所定义图片的 Resource 对象。
-- [`reflect.IsImageResourceProcessable`](https://gohugo.io/functions/reflect/isimageresourceprocessable/)：报告给定值是否为代表 Hugo 可提取尺寸并执行转换、缩放、裁剪或过滤等处理的图片的 Resource 对象。
-- [`reflect.IsImageResourceWithMeta`](https://gohugo.io/functions/reflect/isimageresourcewithmeta/)：报告给定值是否为代表 Hugo 可提取尺寸以及（如果存在）Exif、IPTC 和 XMP 数据的图片的 Resource 对象。
+- [`reflect.IsImageResource`](/docs/hugo/functions/reflect/isimageresource/)：报告给定值是否为代表媒体类型所定义图片的 Resource 对象。
+- [`reflect.IsImageResourceProcessable`](/docs/hugo/functions/reflect/isimageresourceprocessable/)：报告给定值是否为代表 Hugo 可提取尺寸并执行转换、缩放、裁剪或过滤等处理的图片的 Resource 对象。
+- [`reflect.IsImageResourceWithMeta`](/docs/hugo/functions/reflect/isimageresourcewithmeta/)：报告给定值是否为代表 Hugo 可提取尺寸以及（如果存在）Exif、IPTC 和 XMP 数据的图片的 Resource 对象。
 
 下表显示这些函数对各种文件格式返回的值。用它来判断在模板中调用特定方法前需要做哪些检查。
 
@@ -160,12 +160,12 @@ assets/
 
 | 方法 | 描述 |
 | --- | --- |
-| [`Crop`](https://gohugo.io/methods/resource/crop/) | 返回一个按给定处理规范裁剪的新图片资源。 |
-| [`Fill`](https://gohugo.io/methods/resource/fill/) | 返回一个按给定处理规范裁剪并缩放的新图片资源。 |
-| [`Filter`](https://gohugo.io/methods/resource/filter/) | 返回一个应用了一个或多个图片过滤器的新图片资源。 |
-| [`Fit`](https://gohugo.io/methods/resource/fit/) | 返回一个按给定处理规范缩小以适应的新图片资源。 |
-| [`Process`](https://gohugo.io/methods/resource/process/) | 返回一个按给定处理规范处理的新图片资源。 |
-| [`Resize`](https://gohugo.io/methods/resource/resize/) | 返回一个按给定处理规范缩放的新图片资源。 |
+| [`Crop`](/docs/hugo/methods/resource/crop/) | 返回一个按给定处理规范裁剪的新图片资源。 |
+| [`Fill`](/docs/hugo/methods/resource/fill/) | 返回一个按给定处理规范裁剪并缩放的新图片资源。 |
+| [`Filter`](/docs/hugo/methods/resource/filter/) | 返回一个应用了一个或多个图片过滤器的新图片资源。 |
+| [`Fit`](/docs/hugo/methods/resource/fit/) | 返回一个按给定处理规范缩小以适应的新图片资源。 |
+| [`Process`](/docs/hugo/methods/resource/process/) | 返回一个按给定处理规范处理的新图片资源。 |
+| [`Resize`](/docs/hugo/methods/resource/resize/) | 返回一个按给定处理规范缩放的新图片资源。 |
 
 ## 性能
 
@@ -173,9 +173,9 @@ assets/
 
 ### 缓存
 
-Hugo 按需处理图片并返回新的资源对象。为确保后续构建保持快速，Hugo 把结果缓存在项目配置[文件缓存](https://gohugo.io/configuration/caches/)部分指定的目录中。
+Hugo 按需处理图片并返回新的资源对象。为确保后续构建保持快速，Hugo 把结果缓存在项目配置[文件缓存](/docs/hugo/configuration/04-caches/)部分指定的目录中。
 
-如果你把站点部署到 [CI/CD](https://gohugo.io/quick-reference/glossary/#cicd) 平台，请遵循[托管指南](https://gohugo.io/host-and-deploy/deployment-methods/#push-to-a-git-repository)中特定于平台的说明，在构建之间持久化图片缓存。这些说明包括在项目配置中设置图片缓存的位置：
+如果你把站点部署到 [CI/CD](/docs/hugo/quick-reference/05-glossary/#cicd) 平台，请遵循[托管指南](/docs/hugo/host-and-deploy/15-deployment-methods/#push-to-a-git-repository)中特定于平台的说明，在构建之间持久化图片缓存。这些说明包括在项目配置中设置图片缓存的位置：
 
 ```
 [caches]
@@ -199,4 +199,4 @@ hugo build --gc
 
 ## 配置
 
-参见[配置图片处理](https://gohugo.io/configuration/imaging/)。
+参见[配置图片处理](/docs/hugo/configuration/10-imaging/)。

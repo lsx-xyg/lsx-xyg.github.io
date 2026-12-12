@@ -9,7 +9,7 @@ weight: 3
 
 ## 测试你的安装
 
-[安装](https://gohugo.io/installation/) Hugo 后，运行以下命令测试安装是否成功：
+[安装](/docs/hugo/installation/) Hugo 后，运行以下命令测试安装是否成功：
 
 ```
 hugo version
@@ -37,22 +37,22 @@ hugo server --help
 hugo build
 ```
 
-[`hugo build`](https://gohugo.io/commands/hugo/) 命令会构建你的项目，将文件发布到 `public` 目录。要将项目发布到其他目录，可使用 [`--destination`](https://gohugo.io/commands/hugo/#options) 标志，或在项目配置中设置 [`publishDir`](https://gohugo.io/configuration/all/#publishdir)。
+[`hugo build`](/docs/hugo/commands/hugo/) 命令会构建你的项目，将文件发布到 `public` 目录。要将项目发布到其他目录，可使用 [`--destination`](/docs/hugo/commands/hugo/#options) 标志，或在项目配置中设置 [`publishDir`](/docs/hugo/configuration/02-all/#publishdir)。
 
 Hugo 在构建项目之前不会清空 `public` 目录。现有文件会被覆盖，但不会被删除。这样做的目的是防止意外移除你在构建后可能添加到 `public` 目录中的文件。因此，`public` 目录可能包含来自上一次构建的草稿、未来或过期内容。
 
-根据你的需求，你可能希望在每次构建前手动清空 `public` 目录的内容，或使用 `--cleanDestinationDir` 命令行标志或 [`cleanDestinationDir`](https://gohugo.io/configuration/build/#clean-destination-directory) 配置选项，让 Hugo 自动移除陈旧文件。
+根据你的需求，你可能希望在每次构建前手动清空 `public` 目录的内容，或使用 `--cleanDestinationDir` 命令行标志或 [`cleanDestinationDir`](/docs/hugo/configuration/03-build/#clean-destination-directory) 配置选项，让 Hugo 自动移除陈旧文件。
 
 ## 草稿、未来和过期内容
 
-Hugo 允许你在内容的 [front matter](https://gohugo.io/content-management/front-matter/) 中设置 `draft`、`date`、`publishDate` 和 `expiryDate`。默认情况下，在以下情况下 Hugo 不会发布内容：
+Hugo 允许你在内容的 [front matter](/docs/hugo/content-management/03-front-matter/) 中设置 `draft`、`date`、`publishDate` 和 `expiryDate`。默认情况下，在以下情况下 Hugo 不会发布内容：
 
 - `draft` 值为 `true`
 - `date` 在未来
 - `publishDate` 在未来
 - `expiryDate` 在过去
 
-Hugo 会发布草稿、未来和过期[分支](https://gohugo.io/quick-reference/glossary/#branch)页面的后代页面。要阻止这些后代页面被发布，可使用 [`cascade`](https://gohugo.io/content-management/front-matter/#cascade) front matter 字段，将[构建选项](https://gohugo.io/content-management/build-options/)级联到后代页面。
+Hugo 会发布草稿、未来和过期[分支](/docs/hugo/quick-reference/05-glossary/#branch)页面的后代页面。要阻止这些后代页面被发布，可使用 [`cascade`](/docs/hugo/content-management/03-front-matter/#cascade) front matter 字段，将[构建选项](/docs/hugo/content-management/14-build-options/)级联到后代页面。
 
 你可以在运行 `hugo build` 或 `hugo server` 时使用命令行标志覆盖默认行为：
 
@@ -72,7 +72,7 @@ hugo build --buildFuture    # 或 -F
 hugo server
 ```
 
-[`hugo server`](https://gohugo.io/commands/hugo_server/) 命令会构建你的项目，并使用一个最小的 HTTP 服务器提供页面服务。当你运行 `hugo server` 时，它会显示本地站点的 URL：
+[`hugo server`](/docs/hugo/commands/hugo_server/) 命令会构建你的项目，并使用一个最小的 HTTP 服务器提供页面服务。当你运行 `hugo server` 时，它会显示本地站点的 URL：
 
 ```
 Web Server is available at http://localhost:1313/
@@ -124,7 +124,7 @@ public/
 
 在简单的托管环境中，你通常使用 `ftp`、`rsync` 或 `scp` 将文件传输到虚拟主机的根目录，`public` 目录中的内容就是你所需要的一切。
 
-我们大多数用户将站点部署到 [CI/CD](https://gohugo.io/quick-reference/glossary/#cicd) 平台，向远程 Git 仓库推送[注 1](#fn:1) 会触发构建和部署。更多信息请参阅[托管与部署](https://gohugo.io/host-and-deploy/)章节。
+我们大多数用户将站点部署到 [CI/CD](/docs/hugo/quick-reference/05-glossary/#cicd) 平台，向远程 Git 仓库推送[注 1](#fn:1) 会触发构建和部署。更多信息请参阅[托管与部署](/docs/hugo/host-and-deploy/)章节。
 
 ---
 

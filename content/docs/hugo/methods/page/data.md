@@ -12,11 +12,11 @@ title: "Data"
 返回值
 :   page.Data
 
-`Page` 对象上的 `Data` 方法为每种[页面类型](https://gohugo.io/quick-reference/glossary/#page-kind)返回独有的数据对象。
+`Page` 对象上的 `Data` 方法为每种[页面类型](/docs/hugo/quick-reference/05-glossary/#page-kind)返回独有的数据对象。
 
-`Data` 方法仅在[分类法](https://gohugo.io/quick-reference/glossary/#taxonomy)和[术语](https://gohugo.io/quick-reference/glossary/#term)模板中有用。
+`Data` 方法仅在[分类法](/docs/hugo/quick-reference/05-glossary/#taxonomy)和[术语](/docs/hugo/quick-reference/05-glossary/#term)模板中有用。
 
-未积极维护的主题可能仍在模板中使用 `.Data.Pages`。虽然这种语法仍然有效，但请改用以下方法之一：[`Pages`](https://gohugo.io/methods/page/pages/)、[`RegularPages`](https://gohugo.io/methods/page/regularpages/) 或 [`RegularPagesRecursive`](https://gohugo.io/methods/page/regularpagesrecursive/)。
+未积极维护的主题可能仍在模板中使用 `.Data.Pages`。虽然这种语法仍然有效，但请改用以下方法之一：[`Pages`](/docs/hugo/methods/page/pages/)、[`RegularPages`](/docs/hugo/methods/page/regularpages/) 或 [`RegularPagesRecursive`](/docs/hugo/methods/page/regularpagesrecursive/)。
 
 以下示例基于这份项目配置：
 
@@ -80,15 +80,15 @@ content/
 ```
 
 `Terms`
-:   (`page.Taxonomy`) 返回 `Taxonomy` 对象，由术语 map 及与各术语关联的[加权页面](https://gohugo.io/quick-reference/glossary/#weighted-page)组成。
+:   (`page.Taxonomy`) 返回 `Taxonomy` 对象，由术语 map 及与各术语关联的[加权页面](/docs/hugo/quick-reference/05-glossary/#weighted-page)组成。
 
 ```
 {{ $taxonomyObject := .Data.Terms }}
 ```
 
-捕获 `Taxonomy` 对象后，可使用任何[分类法方法](https://gohugo.io/methods/taxonomy/)对其加权页面进行排序、计数或取子集。
+捕获 `Taxonomy` 对象后，可使用任何[分类法方法](/docs/hugo/methods/taxonomy/)对其加权页面进行排序、计数或取子集。
 
-进一步了解[分类法模板](https://gohugo.io/templates/types/#taxonomy)。
+进一步了解[分类法模板](/docs/hugo/templates/03-types/#taxonomy)。
 
 ## 在术语模板中
 
@@ -115,4 +115,4 @@ content/
 {{ .Data.Term }} → suspense
 ```
 
-进一步了解[术语模板](https://gohugo.io/templates/types/#term)。
+进一步了解[术语模板](/docs/hugo/templates/03-types/#term)。

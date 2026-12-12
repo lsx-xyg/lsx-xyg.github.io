@@ -48,13 +48,13 @@ layouts/\_shortcodes/card.html
 </div>
 ```
 
-开始和结束短代码标签之间的内容可能包含前导和/或尾部换行，具体取决于其在 Markdown 中的位置。使用如上所示的 [`strings.TrimSpace`](https://pkg.go.dev/strings#TrimSpace) 或相关方法，或参照示例中的 [`strings.FindRE`](https://gohugo.io/functions/strings/findre/) 检查并处理空白。
+开始和结束短代码标签之间的内容可能包含前导和/或尾部换行，具体取决于其在 Markdown 中的位置。使用如上所示的 [`strings.TrimSpace`](https://pkg.go.dev/strings#TrimSpace) 或相关方法，或参照示例中的 [`strings.FindRE`](/docs/hugo/functions/strings/findre/) 检查并处理空白。
 
 在上面的示例中，`Inner` 返回的值是 Markdown，但它被当作纯文本渲染。请用以下任一方法把 Markdown 渲染为 HTML。
 
 ## 使用 RenderString
 
-让我们修改上面的示例，把 `Inner` 返回的值通过 `Page` 对象上的 [`RenderString`](https://gohugo.io/methods/page/renderstring/) 方法传递：
+让我们修改上面的示例，把 `Inner` 返回的值通过 `Page` 对象上的 [`RenderString`](/docs/hugo/methods/page/renderstring/) 方法传递：
 
 layouts/\_shortcodes/card.html
 
@@ -80,7 +80,7 @@ Hugo 渲染结果为：
 </div>
 ```
 
-你可以用 [`markdownify`](https://gohugo.io/functions/transform/markdownify/) 函数代替 `RenderString` 方法，但后者更灵活。参见[详情](https://gohugo.io/methods/page/renderstring/)。
+你可以用 [`markdownify`](/docs/hugo/functions/transform/markdownify/) 函数代替 `RenderString` 方法，但后者更灵活。参见[详情](/docs/hugo/methods/page/renderstring/)。
 
 ## 替代写法
 
@@ -132,7 +132,7 @@ markup:
 }
 ```
 
-如果内容由*你*掌控，此配置并不危险。更多请阅读 Hugo 的[安全模型](https://gohugo.io/about/security/)。
+如果内容由*你*掌控，此配置并不危险。更多请阅读 Hugo 的[安全模型](/docs/hugo/about/03-security/)。
 
 其次，因为我们把整个短代码当作 Markdown 渲染，必须遵守 [CommonMark](https://spec.commonmark.org/current/) 规范中关于[缩进](https://spec.commonmark.org/current/#indented-code-blocks)和包含[原始 HTML 块](https://spec.commonmark.org/current/#html-blocks)的规则。
 
@@ -169,4 +169,4 @@ layouts/\_shortcodes/card.html
  </div>
 ```
 
-使用[Markdown 记法](https://gohugo.io/content-management/shortcodes/#notation)调用短代码时，不要用 `RenderString` 或 `markdownify` 处理 `Inner` 值。
+使用[Markdown 记法](/docs/hugo/content-management/07-shortcodes/#notation)调用短代码时，不要用 `RenderString` 或 `markdownify` 处理 `Inner` 值。

@@ -17,11 +17,11 @@ weight: 3
 
 `lang.FormatNumber` 函数返回 `NUMBER` 的数值表示，四舍五入到 `PRECISION` 位小数，并按当前语言和区域格式化。
 
-Hugo 使用当前语言的 [`locale`](https://gohugo.io/configuration/all/#locale) 来本地化结果。若 locale 未设置或无法识别，Hugo 依次改用语言键、[`defaultContentLanguage`](https://gohugo.io/configuration/all/#defaultcontentlanguage)，最后是 `en`。回退到其他值时 Hugo 不会给出警告。
+Hugo 使用当前语言的 [`locale`](/docs/hugo/configuration/02-all/#locale) 来本地化结果。若 locale 未设置或无法识别，Hugo 依次改用语言键、[`defaultContentLanguage`](/docs/hugo/configuration/02-all/#defaultcontentlanguage)，最后是 `en`。回退到其他值时 Hugo 不会给出警告。
 
 Hugo 无法识别某些常见语言标签，例如 `zh-CN` 和 `zh-TW`。请改用带文字子标签的等效标签，例如 `zh-Hans-CN` 或 `zh-Hant-TW`。
 
-若要用自定义的负号、小数分隔符和分组分隔符格式化数字，请改用 [`lang.FormatNumberCustom`](https://gohugo.io/functions/lang/formatnumbercustom/) 函数。
+若要用自定义的负号、小数分隔符和分组分隔符格式化数字，请改用 [`lang.FormatNumberCustom`](/docs/hugo/functions/lang/formatnumbercustom/) 函数。
 
 ## 示例
 

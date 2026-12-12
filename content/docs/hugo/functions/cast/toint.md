@@ -24,7 +24,7 @@ weight: 2
 
 若输入为 `nil` 或空字符串，函数返回 `0`。
 
-带前导零的值是八进制（基 8）。转换十进制（基 10）数字的字符串表示时，请先去掉前导零，做法见[示例](https://gohugo.io/functions/cast/toint/#examples)。
+带前导零的值是八进制（基 8）。转换十进制（基 10）数字的字符串表示时，请先去掉前导零，做法见[示例](/docs/hugo/functions/cast/toint/#examples)。
 
 ## 示例
 

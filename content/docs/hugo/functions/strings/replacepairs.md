@@ -15,7 +15,7 @@ weight: 17
 
 ## 用法
 
-`strings.ReplacePairs` 函数返回给定字符串，借助旧/新字符串对组成的切片在一次扫描中完成多处替换。字符串对可以逐个作为参数传入，也可以放在一个切片里传入。这种做法比依次调用 [`strings.Replace`](https://gohugo.io/functions/strings/replace/) 函数更快。
+`strings.ReplacePairs` 函数返回给定字符串，借助旧/新字符串对组成的切片在一次扫描中完成多处替换。字符串对可以逐个作为参数传入，也可以放在一个切片里传入。这种做法比依次调用 [`strings.Replace`](/docs/hugo/functions/strings/replace/) 函数更快。
 
 由于函数只扫描一遍字符串，替换不会被递归应用。当多个旧字符串都能在同一位置匹配时，函数应用第一个匹配。要删除某个子串，把字符串对中的新值设为空字符串。
 
@@ -29,7 +29,7 @@ weight: 17
 | 切片元素个数为奇数 | 报错 |
 | 空切片 | 返回输入字符串 |
 | 输入为空字符串 | 返回空字符串 |
-| 旧字符串为空 | 返回输入字符串，新字符串被[交织](https://gohugo.io/quick-reference/glossary/#interleave)插入其中 |
+| 旧字符串为空 | 返回输入字符串，新字符串被[交织](/docs/hugo/quick-reference/05-glossary/#interleave)插入其中 |
 
 ### 性能
 

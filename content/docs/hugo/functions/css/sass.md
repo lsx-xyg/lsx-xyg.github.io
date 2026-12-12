@@ -18,11 +18,11 @@ weight: 5
 
 ## 用法
 
-`css.Sass` 函数返回把给定 Sass 资源转译为 CSS 后得到的资源。Sass 有两种语法形式——[SCSS](https://sass-lang.com/documentation/syntax#scss) 和[缩进式](https://sass-lang.com/documentation/syntax#the-indented-syntax)，Hugo 两者都支持。使用本函数前，必须先[安装 Dart Sass](https://gohugo.io/functions/css/sass/#dart-sass)。
+`css.Sass` 函数返回把给定 Sass 资源转译为 CSS 后得到的资源。Sass 有两种语法形式——[SCSS](https://sass-lang.com/documentation/syntax#scss) 和[缩进式](https://sass-lang.com/documentation/syntax#the-indented-syntax)，Hugo 两者都支持。使用本函数前，必须先[安装 Dart Sass](/docs/hugo/functions/css/sass/#dart-sass)。
 
-Hugo 会把结果缓存在内存中，并写入 [`assets`](https://gohugo.io/configuration/caches/#assets) 文件缓存（默认为 `resources/_gen` 目录）。在默认的 [`useResourceCacheWhen`](https://gohugo.io/configuration/build/#useresourcecachewhen) 设置下，Hugo 每次构建都会运行 Dart Sass，只有在找不到 Dart Sass 可执行文件时才从文件缓存读取结果。
+Hugo 会把结果缓存在内存中，并写入 [`assets`](/docs/hugo/configuration/04-caches/#assets) 文件缓存（默认为 `resources/_gen` 目录）。在默认的 [`useResourceCacheWhen`](/docs/hugo/configuration/03-build/#useresourcecachewhen) 设置下，Hugo 每次构建都会运行 Dart Sass，只有在找不到 Dart Sass 可执行文件时才从文件缓存读取结果。
 
-如果把 `resources` 目录提交到仓库，就不必在 [CI/CD](https://gohugo.io/quick-reference/glossary/#cicd) 平台上安装 Dart Sass，因为 Hugo 会从文件缓存读取结果。前提是以下两个条件同时成立：
+如果把 `resources` 目录提交到仓库，就不必在 [CI/CD](/docs/hugo/quick-reference/05-glossary/#cicd) 平台上安装 Dart Sass，因为 Hugo 会从文件缓存读取结果。前提是以下两个条件同时成立：
 
 - 你没有改变 `assets` 文件缓存的位置。
 - 你没有在项目配置中把 `useResourceCacheWhen` 设为 `never`。
@@ -51,11 +51,11 @@ Hugo 用 [Dart Sass](https://sass-lang.com/dart-sass/) 把 Sass 转译为 CSS。
 
 #### 生产环境
 
-多数 CI/CD 平台不包含 Dart Sass，因此除非按上文把 `resources` 目录提交到仓库，否则必须在构建工作流中、Hugo 构建项目之前安装它。示例可参见[托管指南](https://gohugo.io/host-and-deploy/deployment-methods/#push-to-a-git-repository)。
+多数 CI/CD 平台不包含 Dart Sass，因此除非按上文把 `resources` 目录提交到仓库，否则必须在构建工作流中、Hugo 构建项目之前安装它。示例可参见[托管指南](/docs/hugo/host-and-deploy/15-deployment-methods/#push-to-a-git-repository)。
 
 ### 文件系统访问
 
-Hugo 把本函数可从 `assets` 目录之外导入的文件限制在 [`security.node.permissions.allowRead`](https://gohugo.io/configuration/security/#nodepermissionsallowread) 所列的路径内。默认是项目目录，包含其中的 `node_modules` 目录。要从其他位置导入文件（例如 monorepo 中上级目录的 `node_modules`），请把这些路径加入列表。
+Hugo 把本函数可从 `assets` 目录之外导入的文件限制在 [`security.node.permissions.allowRead`](/docs/hugo/configuration/27-security/#nodepermissionsallowread) 所列的路径内。默认是项目目录，包含其中的 `node_modules` 目录。要从其他位置导入文件（例如 monorepo 中上级目录的 `node_modules`），请把这些路径加入列表。
 
 ## 选项
 
@@ -71,10 +71,10 @@ Hugo 把本函数可从 `assets` 目录之外导入的文件限制在 [`security
 
 `importContext`
 :   新增于 [v0.165.0](https://github.com/gohugoio/hugo/releases/tag/v0.165.0)
-:   （`resource.ResourceGetter`）解析 `@use` 和 `@import` 语句时使用的[资源获取器](https://gohugo.io/quick-reference/glossary/#resource-getter)。Hugo 先在这个上下文中查找，再回退到文件系统。上下文中的资源按语句中书写的路径匹配，也按 Sass 惯用的文件名变体匹配，例如前置下划线或 `.scss` 扩展名：`@use "sub/theme"` 可匹配名为 `sub/_theme.scss` 的资源。Hugo 不会按相对发起导入文件的路径来匹配。
+:   （`resource.ResourceGetter`）解析 `@use` 和 `@import` 语句时使用的[资源获取器](/docs/hugo/quick-reference/05-glossary/#resource-getter)。Hugo 先在这个上下文中查找，再回退到文件系统。上下文中的资源按语句中书写的路径匹配，也按 Sass 惯用的文件名变体匹配，例如前置下划线或 `.scss` 扩展名：`@use "sub/theme"` 可匹配名为 `sub/_theme.scss` 的资源。Hugo 不会按相对发起导入文件的路径来匹配。
 
 `includePaths`
-:   （`slice`）相对项目根目录的路径切片，转译器在解析 `@use` 和 `@import` 语句时会使用它们。每个路径都必须位于项目目录内。要从项目之外（例如 monorepo 中上级目录的 `node_modules`）导入文件，请把该目录加入 [`security.node.permissions.allowRead`](https://gohugo.io/configuration/security/#nodepermissionsallowread)，再用相对路径导入。
+:   （`slice`）相对项目根目录的路径切片，转译器在解析 `@use` 和 `@import` 语句时会使用它们。每个路径都必须位于项目目录内。要从项目之外（例如 monorepo 中上级目录的 `node_modules`）导入文件，请把该目录加入 [`security.node.permissions.allowRead`](/docs/hugo/configuration/27-security/#nodepermissionsallowread)，再用相对路径导入。
 
 ```
 {{ $opts := dict "includePaths" (slice "node_modules/my-package/scss") }}
@@ -278,7 +278,7 @@ params:
 {{ $r := resources.Get "sass/main.scss" | css.Sass $opts }}
 ```
 
-Hugo 会用正则表达式识别 `24px`、`#FF0000` 这类常见的带类型 CSS 值。用 [`css.Quoted`](https://gohugo.io/functions/css/quoted/) 或 [`css.Unquoted`](https://gohugo.io/functions/css/unquoted/) 函数可绕过这种类型推断，指定值的类型。
+Hugo 会用正则表达式识别 `24px`、`#FF0000` 这类常见的带类型 CSS 值。用 [`css.Quoted`](/docs/hugo/functions/css/quoted/) 或 [`css.Unquoted`](/docs/hugo/functions/css/unquoted/) 函数可绕过这种类型推断，指定值的类型。
 
 ## 示例
 
@@ -360,8 +360,8 @@ layouts/_partials/css.html
 `vars`
 :   把项目配置中的 `params.styles` 值传给 Sass 文件加载的 `hugo:vars` 模块。
 
-该模板用 [`hugo.IsDevelopment`](https://gohugo.io/functions/hugo/isdevelopment/) 函数区分开发与生产环境。运行 `hugo server` 命令时该函数返回 `true`，运行 `hugo build` 命令时返回 `false`，除非你设置了其他[环境](https://gohugo.io/quick-reference/glossary/#environment)。
+该模板用 [`hugo.IsDevelopment`](/docs/hugo/functions/hugo/isdevelopment/) 函数区分开发与生产环境。运行 `hugo server` 命令时该函数返回 `true`，运行 `hugo build` 命令时返回 `false`，除非你设置了其他[环境](/docs/hugo/quick-reference/05-glossary/#environment)。
 
 开发环境下，模板以调试为优化目标：展开的 CSS 易于阅读，source map 会把每条 CSS 规则映射到它在 Sass 文件中的位置。这两者对站点访客都没有用，而且都会增大发布文件的体积。
 
-生产环境下，模板以交付为优化目标：压缩后的 CSS 减小下载体积。[`resources.Fingerprint`](https://gohugo.io/functions/resources/fingerprint/) 函数会把内容哈希加入文件名，因此只有当内容变化时浏览器才会重新下载；它还会返回 [SRI](https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity) 哈希，供 `integrity` 属性校验文件。开发环境下模板跳过这一步，这样你修改 Sass 文件时文件名保持不变。
+生产环境下，模板以交付为优化目标：压缩后的 CSS 减小下载体积。[`resources.Fingerprint`](/docs/hugo/functions/resources/fingerprint/) 函数会把内容哈希加入文件名，因此只有当内容变化时浏览器才会重新下载；它还会返回 [SRI](https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity) 哈希，供 `integrity` 属性校验文件。开发环境下模板跳过这一步，这样你修改 Sass 文件时文件名保持不变。

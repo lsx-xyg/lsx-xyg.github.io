@@ -12,7 +12,7 @@ title: "Description"
 返回值
 :   string
 
-页面描述与[内容摘要](https://gohugo.io/content-management/summaries/)在概念上不同，它通常用于描述页面的元数据中。
+页面描述与[内容摘要](/docs/hugo/content-management/09-summaries/)在概念上不同，它通常用于描述页面的元数据中。
 
 content/recipes/sushi.md
 

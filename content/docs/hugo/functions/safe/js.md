@@ -24,9 +24,9 @@ weight: 4
 
 在 `onclick` 这类事件处理属性中，Hugo 仍会为属性转义引号、& 等字符。细节见 [Go 文档](https://pkg.go.dev/html/template#JS)。
 
-用 `safe.JS` 函数引入合法但不可信的 JSON 并不安全。正确做法是用 [`transform.Unmarshal`](https://gohugo.io/functions/transform/unmarshal/) 函数解析 JSON，再把得到的对象在 JavaScript 上下文中输出，Hugo 会把它转换为净化后的 JSON。
+用 `safe.JS` 函数引入合法但不可信的 JSON 并不安全。正确做法是用 [`transform.Unmarshal`](/docs/hugo/functions/transform/unmarshal/) 函数解析 JSON，再把得到的对象在 JavaScript 上下文中输出，Hugo 会把它转换为净化后的 JSON。
 
-只能对可信来源的内容使用该函数，因为 Hugo 不会检查内容中是否含不安全的值。Hugo 如何转义、每种安全数据类型如何影响转义，见[安全类型](https://gohugo.io/quick-reference/data-types/#safe-types)。
+只能对可信来源的内容使用该函数，因为 Hugo 不会检查内容中是否含不安全的值。Hugo 如何转义、每种安全数据类型如何影响转义，见[安全类型](/docs/hugo/quick-reference/01-data-types/#safe-types)。
 
 ## 示例
 

@@ -5,7 +5,7 @@ weight: 15
 
 # math.Min
 
-返回所有数字中的最小值。每个参数可以是数字或数字[切片](https://gohugo.io/quick-reference/glossary/#slice)。
+返回所有数字中的最小值。每个参数可以是数字或数字[切片](/docs/hugo/quick-reference/05-glossary/#slice)。
 
 语法
 :   math.Min VALUE...
@@ -15,7 +15,7 @@ weight: 15
 
 ## 用法
 
-`math.Min` 函数返回所有数字中的最小值。每个参数可以是数字或数字[切片](https://gohugo.io/quick-reference/glossary/#slice)。。
+`math.Min` 函数返回所有数字中的最小值。每个参数可以是数字或数字[切片](/docs/hugo/quick-reference/05-glossary/#slice)。。
 
 ## 示例
 

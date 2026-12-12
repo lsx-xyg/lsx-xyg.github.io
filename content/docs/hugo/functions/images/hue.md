@@ -15,7 +15,7 @@ weight: 12
 
 ## 用法
 
-`images.Hue` 函数返回一个旋转图像色相的图像滤镜。颜色的色相是其在色轮上的位置，以角度衡量，其中 `0` 为红色，`60` 为黄色，`120` 为绿色，`180` 为青色，`240` 为蓝色，`300` 为品红色。滤镜把图像中的每种颜色沿色轮旋转相同角度，不改变其明度或饱和度。若要用单一色相替换图像颜色，请改用 [`images.Colorize`](https://gohugo.io/functions/images/colorize/) 函数。
+`images.Hue` 函数返回一个旋转图像色相的图像滤镜。颜色的色相是其在色轮上的位置，以角度衡量，其中 `0` 为红色，`60` 为黄色，`120` 为绿色，`180` 为青色，`240` 为蓝色，`300` 为品红色。滤镜把图像中的每种颜色沿色轮旋转相同角度，不改变其明度或饱和度。若要用单一色相替换图像颜色，请改用 [`images.Colorize`](/docs/hugo/functions/images/colorize/) 函数。
 
 ## 参数
 
@@ -28,7 +28,7 @@ weight: 12
 {{ $filter := images.Hue -15 }}
 ```
 
-通过 [`images.Filter`](https://gohugo.io/functions/images/filter/) 函数应用滤镜：
+通过 [`images.Filter`](/docs/hugo/functions/images/filter/) 函数应用滤镜：
 
 ```
 {{ with resources.Get "images/original.jpg" }}
@@ -38,7 +38,7 @@ weight: 12
 {{ end }}
 ```
 
-通过 `Resource` 对象的 [`Filter`](https://gohugo.io/methods/resource/filter/) 方法应用滤镜：
+通过 `Resource` 对象的 [`Filter`](/docs/hugo/methods/resource/filter/) 方法应用滤镜：
 
 ```
 {{ with resources.Get "images/original.jpg" }}

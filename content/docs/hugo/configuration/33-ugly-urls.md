@@ -13,7 +13,7 @@ weight: 33
 https://example.org/section/article.html
 ```
 
-在默认配置下，Hugo 生成[漂亮 URL](https://gohugo.io/quick-reference/glossary/#pretty-url)。例如：
+在默认配置下，Hugo 生成[漂亮 URL](/docs/hugo/quick-reference/05-glossary/#pretty-url)。例如：
 
 ```
 https://example.org/section/article/

@@ -15,23 +15,23 @@ Hugo 在选择模板时会考虑以下标识符，按重要性从高到低排列
 
 | 标识符 | 描述 |
 | --- | --- |
-| 自定义布局（Custom layout） | front matter 中 [`layout`](https://gohugo.io/content-management/front-matter/#layout) 字段的值 |
-| 页面种类（Page kind） | [页面种类](https://gohugo.io/quick-reference/glossary/#page-kind)，为 `home`、`page`、`section`、`taxonomy`、`term` 之一 |
+| 自定义布局（Custom layout） | front matter 中 [`layout`](/docs/hugo/content-management/03-front-matter/#layout) 字段的值 |
+| 页面种类（Page kind） | [页面种类](/docs/hugo/quick-reference/05-glossary/#page-kind)，为 `home`、`page`、`section`、`taxonomy`、`term` 之一 |
 | 标准布局（Standard layout） | `single` 或 `list` |
-| 输出格式（Output format） | [输出格式](https://gohugo.io/quick-reference/glossary/#output-format)的名称，如 `html`、`rss` 或 `json` |
+| 输出格式（Output format） | [输出格式](/docs/hugo/quick-reference/05-glossary/#output-format)的名称，如 `html`、`rss` 或 `json` |
 | 标准布局（Standard layout） | `all` 模板 |
 | 语言（Language） | 语言键，如 `en` 或 `de` |
-| 媒体类型（Media type） | 与输出格式关联的[媒体类型](https://gohugo.io/configuration/media-types/)后缀，如 `html` 或 `xml` |
-| 页面路径（Page path） | 模板相对于页面[逻辑路径](https://gohugo.io/quick-reference/glossary/#logical-path)的位置 |
-| 内容类型（Content type） | front matter 中 [`type`](https://gohugo.io/content-management/front-matter/#type) 字段的值 |
+| 媒体类型（Media type） | 与输出格式关联的[媒体类型](/docs/hugo/configuration/13-media-types/)后缀，如 `html` 或 `xml` |
+| 页面路径（Page path） | 模板相对于页面[逻辑路径](/docs/hugo/quick-reference/05-glossary/#logical-path)的位置 |
+| 内容类型（Content type） | front matter 中 [`type`](/docs/hugo/content-management/03-front-matter/#type) 字段的值 |
 
-页面路径和内容类型标识符对应模板在 `layouts` 目录中的位置，如[目录结构](https://gohugo.io/templates/lookup-order/#directory-structure)一节所述。其它标识符是模板文件名的一部分，如[文件名](https://gohugo.io/templates/lookup-order/#file-names)一节所述。
+页面路径和内容类型标识符对应模板在 `layouts` 目录中的位置，如[目录结构](/docs/hugo/templates/02-lookup-order/#directory-structure)一节所述。其它标识符是模板文件名的一部分，如[文件名](/docs/hugo/templates/02-lookup-order/#file-names)一节所述。
 
-如果某个页面种类没有对应的模板，Hugo 会回退到[标准布局](https://gohugo.io/templates/types/#standard-layout)：先是 *single* 或 *list*，然后是 *all*。
+如果某个页面种类没有对应的模板，Hugo 会回退到[标准布局](/docs/hugo/templates/03-types/#standard-layout)：先是 *single* 或 *list*，然后是 *all*。
 
 每个页面种类标识符只适用于该页面种类。例如，Hugo 用 `taxonomy.html` 渲染 taxonomy（分类法）页面，但不渲染 term（术语）页面。要渲染 term 页面，需创建 `term.html`、`list.html` 或 `all.html` 模板。
 
-模板可以位于项目的 `layouts` 目录，也可以位于任何[模块](https://gohugo.io/quick-reference/glossary/#module)（包括[主题](https://gohugo.io/quick-reference/glossary/#theme)）的 `layouts` 目录。Hugo 会搜索所有这些位置并选择最具体的模板。如果项目和某个模块提供了同名模板，Hugo 使用项目中的模板。
+模板可以位于项目的 `layouts` 目录，也可以位于任何[模块](/docs/hugo/quick-reference/05-glossary/#module)（包括[主题](/docs/hugo/quick-reference/05-glossary/#theme)）的 `layouts` 目录。Hugo 会搜索所有这些位置并选择最具体的模板。如果项目和某个模块提供了同名模板，Hugo 使用项目中的模板。
 
 要覆盖模块提供的模板，可在项目的 `layouts` 目录中的相同目录下创建同名模板。
 
@@ -59,7 +59,7 @@ Hugo 在选择模板时会考虑以下标识符，按重要性从高到低排列
 
 [v0.161.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.161.0)
 
-你也可以在模板文件名中使用带前缀的标识符。带前缀的标识符以下划线开头和结尾，包含一个前缀、一个下划线和对应的值。使用带前缀的标识符可以针对某个[角色](https://gohugo.io/quick-reference/glossary/#role)或[版本](https://gohugo.io/quick-reference/glossary/#version)，或让某个标识符的用途更明确。下表展示了可在模板文件名中使用的带前缀标识符：
+你也可以在模板文件名中使用带前缀的标识符。带前缀的标识符以下划线开头和结尾，包含一个前缀、一个下划线和对应的值。使用带前缀的标识符可以针对某个[角色](/docs/hugo/quick-reference/05-glossary/#role)或[版本](/docs/hugo/quick-reference/05-glossary/#version)，或让某个标识符的用途更明确。下表展示了可在模板文件名中使用的带前缀标识符：
 
 | 标识符 | 示例 |
 | --- | --- |
@@ -72,7 +72,7 @@ Hugo 在选择模板时会考虑以下标识符，按重要性从高到低排列
 
 你可以在一个文件名中组合多个标识符。例如，Hugo 用 `page._version_v1.0.0_.de.html` 渲染 `v1.0.0` 版本的德语页面。
 
-[内容文件](https://gohugo.io/content-management/organization/#file-names)使用 `_language_`、`_role_` 和 `_version_` 标识符把文件分配给某种语言、角色或版本。
+[内容文件](/docs/hugo/content-management/04-organization/#file-names)使用 `_language_`、`_role_` 和 `_version_` 标识符把文件分配给某种语言、角色或版本。
 
 ## 目录结构
 
@@ -111,7 +111,7 @@ layouts/
 
 更靠近页面逻辑路径的模板*不一定*胜出。例如，在渲染 `blog` 章节中的一个德语页面时，Hugo 会选择 `layouts/page.de.html` 而不是 `layouts/blog/page.html`，因为语言标识符的优先级高于页面路径。
 
-同样的规则也适用于[基础模板](https://gohugo.io/templates/03-types/)、`_markup` 目录中的*渲染钩子*模板，以及 `_shortcodes` 目录中的*短代码*模板。你可以把 `_markup` 和 `_shortcodes` 目录放在任意层级，但必须把 `_partials` 目录放在 `layouts` 目录的根部。例如：
+同样的规则也适用于[基础模板](/docs/hugo/templates/03-types/)、`_markup` 目录中的*渲染钩子*模板，以及 `_shortcodes` 目录中的*短代码*模板。你可以把 `_markup` 和 `_shortcodes` 目录放在任意层级，但必须把 `_partials` 目录放在 `layouts` 目录的根部。例如：
 
 ```
 layouts/
@@ -143,7 +143,7 @@ layouts/
 
 ## Partial 模板
 
-与其它模板类型不同，Hugo 在搜索匹配的 [partial 模板](https://gohugo.io/templates/types/#partial)时，不考虑当前页面种类、内容类型、逻辑路径、语言或输出格式。不过，它仍然使用与其它模板类型相同的名称匹配逻辑：先尝试找到最精确的匹配，然后再寻找更通用的匹配。
+与其它模板类型不同，Hugo 在搜索匹配的 [partial 模板](/docs/hugo/templates/03-types/#partial)时，不考虑当前页面种类、内容类型、逻辑路径、语言或输出格式。不过，它仍然使用与其它模板类型相同的名称匹配逻辑：先尝试找到最精确的匹配，然后再寻找更通用的匹配。
 
 例如，考虑下面这个调用：
 
@@ -162,7 +162,7 @@ Hugo 使用如下查找顺序来寻找匹配的模板：
 
 ## 指定模板
 
-你不能改变查找顺序去定位某个内容页面，但可以改变内容页面去定位某个模板。在 front matter 中设置 [`layout`](https://gohugo.io/content-management/front-matter/#layout)、[`type`](https://gohugo.io/content-management/front-matter/#type)，或两者都设置。
+你不能改变查找顺序去定位某个内容页面，但可以改变内容页面去定位某个模板。在 front matter 中设置 [`layout`](/docs/hugo/content-management/03-front-matter/#layout)、[`type`](/docs/hugo/content-management/03-front-matter/#type)，或两者都设置。
 
 考虑如下内容结构：
 

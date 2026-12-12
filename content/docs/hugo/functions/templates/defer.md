@@ -21,7 +21,7 @@ weight: 2
 
 被推迟的代码块与调用它的模板相互隔离：代码块外部定义的变量在块内不可用，块内的点（`.`）为 `nil`。要向块内传递数据，请使用 `data` 选项。
 
-被推迟的代码块保留调用模板的[输出格式](https://gohugo.io/configuration/output-formats/)、[站点](https://gohugo.io/methods/page/site/)和[语言](https://gohugo.io/methods/site/language/)。例如 `site.Language.Name` 在块内外返回相同的值。
+被推迟的代码块保留调用模板的[输出格式](/docs/hugo/configuration/17-output-formats/)、[站点](/docs/hugo/methods/page/site/)和[语言](/docs/hugo/methods/site/language/)。例如 `site.Language.Name` 在块内外返回相同的值。
 
 不要在通过 `partials.IncludeCached` 函数调用的局部模板中调用该函数。这一限制具有传递性：如果 `partials.IncludeCached` 调用的局部模板又调用了 `templates.Defer`，构建会失败。在短代码或渲染钩子模板中调用该函数也可能导致不可预期的结果。
 
@@ -51,7 +51,7 @@ Page outside: {{ .RelPermalink }}
 
 ### 处理 Tailwind CSS
 
-[`css.TailwindCSS`](https://gohugo.io/functions/css/tailwindcss/) 函数会读取 [`hugo_stats.json`](https://gohugo.io/configuration/build/) 文件，以确定页面上用到了哪些类名和其他 HTML 标识符。该文件由 Hugo 在渲染完所有页面后写出，因此必须推迟 CSS 处理：
+[`css.TailwindCSS`](/docs/hugo/functions/css/tailwindcss/) 函数会读取 [`hugo_stats.json`](/docs/hugo/configuration/03-build/) 文件，以确定页面上用到了哪些类名和其他 HTML 标识符。该文件由 Hugo 在渲染完所有页面后写出，因此必须推迟 CSS 处理：
 
 layouts/baseof.html
 
@@ -155,7 +155,7 @@ module:
 
 ### 移除未使用的 CSS
 
-在[第 4 步](https://gohugo.io/functions/templates/defer/#step-4)中创建的 `postcss.config.mjs` 文件，指示 [`PurgeCSS`](https://github.com/FullHuman/purgecss) 插件在 [`css.PostCSS`](https://gohugo.io/functions/css/postcss/) 函数运行时读取 `hugo_stats.json` 文件。该文件由 Hugo 在渲染完所有页面后写出，因此必须推迟 CSS 处理。
+在[第 4 步](/docs/hugo/functions/templates/defer/#step-4)中创建的 `postcss.config.mjs` 文件，指示 [`PurgeCSS`](https://github.com/FullHuman/purgecss) 插件在 [`css.PostCSS`](/docs/hugo/functions/css/postcss/) 函数运行时读取 `hugo_stats.json` 文件。该文件由 Hugo 在渲染完所有页面后写出，因此必须推迟 CSS 处理。
 
 第 1 步
 :   安装 [Node.js](https://nodejs.org/en)。
@@ -168,7 +168,7 @@ npm i -D postcss postcss-cli autoprefixer @fullhuman/postcss-purgecss
 ```
 
 第 3 步
-:   在项目配置中启用 `hugo_stats.json` 文件的生成。若只想在生产构建时生成该文件，请把这项设置放在 [`config/production`](https://gohugo.io/configuration/introduction/#configuration-directory) 目录中。
+:   在项目配置中启用 `hugo_stats.json` 文件的生成。若只想在生产构建时生成该文件，请把这项设置放在 [`config/production`](/docs/hugo/configuration/01-introduction/#configuration-directory) 目录中。
 
 ```
 build:

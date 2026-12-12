@@ -12,9 +12,9 @@ title: "Weight"
 返回值
 :   int
 
-如果你[自动定义](https://gohugo.io/content-management/menus/#define-automatically)菜单条目，`Weight` 方法返回页面的[`Weight`](https://gohugo.io/methods/page/weight/)。
+如果你[自动定义](/docs/hugo/content-management/11-menus/#define-automatically)菜单条目，`Weight` 方法返回页面的[`Weight`](/docs/hugo/methods/page/weight/)。
 
-如果你在[front matter](https://gohugo.io/content-management/menus/#define-in-front-matter)或[项目配置](https://gohugo.io/content-management/menus/#define-in-project-configuration)中定义菜单条目，`Weight` 方法返回 `weight` 属性，若未定义则回退到页面的 `Weight`。
+如果你在[front matter](/docs/hugo/content-management/11-menus/#define-in-front-matter)或[项目配置](/docs/hugo/content-management/11-menus/#define-in-project-configuration)中定义菜单条目，`Weight` 方法返回 `weight` 属性，若未定义则回退到页面的 `Weight`。
 
 在这个刻意构造的示例中，我们根据权重限制菜单条目数量：
 

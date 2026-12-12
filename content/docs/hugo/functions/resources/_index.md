@@ -8,7 +8,7 @@ weight: 10
 
 获取、连接、复制、压缩、指纹化与发布资源。
 
-本组共 13 个函数。官方同组函数另见 [Hugo 文档 functions/resources](https://gohugo.io/functions/resources/)。
+本组共 13 个函数。官方同组函数另见 [Hugo 文档 functions/resources](/docs/hugo/functions/resources/)。
 
 | 函数 |
 | --- |

@@ -15,7 +15,7 @@ weight: 4
 
 ## 用法
 
-`images.Colorize` 函数返回一个生成图像上色版本的图像滤镜。滤镜把每个像素的色相和饱和度替换为给定值，并保留每个像素的明度。若要偏移图像现有颜色而不是替换颜色，请使用 [`images.Hue`](https://gohugo.io/functions/images/hue/) 函数。
+`images.Colorize` 函数返回一个生成图像上色版本的图像滤镜。滤镜把每个像素的色相和饱和度替换为给定值，并保留每个像素的明度。若要偏移图像现有颜色而不是替换颜色，请使用 [`images.Hue`](/docs/hugo/functions/images/hue/) 函数。
 
 ## 参数
 
@@ -34,7 +34,7 @@ weight: 4
 {{ $filter := images.Colorize 180 50 20 }}
 ```
 
-通过 [`images.Filter`](https://gohugo.io/functions/images/filter/) 函数应用滤镜：
+通过 [`images.Filter`](/docs/hugo/functions/images/filter/) 函数应用滤镜：
 
 ```
 {{ with resources.Get "images/original.jpg" }}
@@ -44,7 +44,7 @@ weight: 4
 {{ end }}
 ```
 
-通过 `Resource` 对象的 [`Filter`](https://gohugo.io/methods/resource/filter/) 方法应用滤镜：
+通过 `Resource` 对象的 [`Filter`](/docs/hugo/methods/resource/filter/) 方法应用滤镜：
 
 ```
 {{ with resources.Get "images/original.jpg" }}

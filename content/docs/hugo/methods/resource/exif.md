@@ -14,4 +14,4 @@ title: "Exif"
 
 自 [v0.155.0](https://github.com/gohugoio/hugo/releases/tag/v0.155.0) 起已弃用
 
-请改用 [`Meta`](https://gohugo.io/methods/resource/meta/) 方法。
+请改用 [`Meta`](/docs/hugo/methods/resource/meta/) 方法。

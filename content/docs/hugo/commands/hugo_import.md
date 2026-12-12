@@ -39,5 +39,5 @@ title: "hugo import"
 
 ### 另请参见
 
-- [hugo](https://gohugo.io/commands/hugo/) - 构建你的项目
-- [hugo import jekyll](https://gohugo.io/commands/hugo_import_jekyll/) - hugo import from Jekyll
+- [hugo](/docs/hugo/commands/hugo/) - 构建你的项目
+- [hugo import jekyll](/docs/hugo/commands/hugo_import_jekyll/) - hugo import from Jekyll

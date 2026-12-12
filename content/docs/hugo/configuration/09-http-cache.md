@@ -7,20 +7,20 @@ weight: 9
 
 配置 HTTP 缓存。
 
-此配置仅在使用 [`resources.GetRemote`](https://gohugo.io/functions/resources/getremote/) 函数时相关。
+此配置仅在使用 [`resources.GetRemote`](/docs/hugo/functions/resources/getremote/) 函数时相关。
 
 ## 分层缓存
 
 Hugo 采用分层缓存系统。
 
 动态缓存（Dynacache）
-:   采用最近最少使用（LRU）淘汰策略的内存缓存。当发生变化、匹配[缓存清除](https://gohugo.io/configuration/build/#cache-busters)模式，或内存不足时，条目会从缓存中移除。
+:   采用最近最少使用（LRU）淘汰策略的内存缓存。当发生变化、匹配[缓存清除](/docs/hugo/configuration/03-build/#cache-busters)模式，或内存不足时，条目会从缓存中移除。
 
 HTTP 缓存（HTTP Cache）
 :   用于远程资源的 HTTP 缓存，遵循 [RFC 9111](https://datatracker.ietf.org/doc/html/rfc9111)。当资源包含适当的 HTTP 缓存头时，可获得最佳性能。HTTP 缓存利用文件缓存来存储和检索缓存的资源。
 
 文件缓存（File cache）
-:   参见[配置文件缓存](https://gohugo.io/configuration/caches/)。
+:   参见[配置文件缓存](/docs/hugo/configuration/04-caches/)。
 
 HTTP 缓存涉及两个关键方面：确定缓存哪些内容（缓存过程本身），以及定义检查更新的频率（轮询策略）。
 
@@ -104,17 +104,17 @@ HTTPCache:
 
 `respectCacheControlNoStoreInRequest`
 :   [v0.151.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.151.0)
-:   （`bool`）通过 [`resources.GetRemote`](https://gohugo.io/functions/resources/getremote/) 函数获取远程资源时，是否遵守服务器 `Cache-Control` 请求头中的 `no-store` 指令。默认为 `true`。
+:   （`bool`）通过 [`resources.GetRemote`](/docs/hugo/functions/resources/getremote/) 函数获取远程资源时，是否遵守服务器 `Cache-Control` 请求头中的 `no-store` 指令。默认为 `true`。
 
 `respectCacheControlNoStoreInResponse`
 :   [v0.151.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.151.0)
-:   （`bool`）通过 [`resources.GetRemote`](https://gohugo.io/functions/resources/getremote/) 函数获取远程资源时，是否遵守服务器 `Cache-Control` 响应头中的 `no-store` 指令。默认为 `false`。
+:   （`bool`）通过 [`resources.GetRemote`](/docs/hugo/functions/resources/getremote/) 函数获取远程资源时，是否遵守服务器 `Cache-Control` 响应头中的 `no-store` 指令。默认为 `false`。
 
 `cache.for.excludes`
-:   （`[]string`）要从缓存中排除的[glob 模式](https://gohugo.io/quick-reference/glossary/#glob-pattern)切片。在默认配置中，HTTP 缓存排除所有文件。
+:   （`[]string`）要从缓存中排除的[glob 模式](/docs/hugo/quick-reference/05-glossary/#glob-pattern)切片。在默认配置中，HTTP 缓存排除所有文件。
 
 `cache.for.includes`
-:   （`[]string`）要缓存的[glob 模式](https://gohugo.io/quick-reference/glossary/#glob-pattern)切片。
+:   （`[]string`）要缓存的[glob 模式](/docs/hugo/quick-reference/05-glossary/#glob-pattern)切片。
 
 `polls`
 :   （`[]PollConfig`）轮询配置切片。
@@ -123,16 +123,16 @@ HTTPCache:
 :   （`bool`）是否禁用此配置的轮询。默认为 `true`。
 
 `polls.high`
-:   （`string`）最大轮询间隔，以[时长](https://gohugo.io/quick-reference/glossary/#duration)表示。当资源被认为是稳定时使用。默认为 `0s`。
+:   （`string`）最大轮询间隔，以[时长](/docs/hugo/quick-reference/05-glossary/#duration)表示。当资源被认为是稳定时使用。默认为 `0s`。
 
 `polls.low`
-:   （`string`）最小轮询间隔，以[时长](https://gohugo.io/quick-reference/glossary/#duration)表示。在最近发生变化后使用，并逐渐增加到 `polls.high`。默认为 `0s`。
+:   （`string`）最小轮询间隔，以[时长](/docs/hugo/quick-reference/05-glossary/#duration)表示。在最近发生变化后使用，并逐渐增加到 `polls.high`。默认为 `0s`。
 
 `polls.for.excludes`
-:   （`[]string`）此配置中要从轮询中排除的[glob 模式](https://gohugo.io/quick-reference/glossary/#glob-pattern)切片。
+:   （`[]string`）此配置中要从轮询中排除的[glob 模式](/docs/hugo/quick-reference/05-glossary/#glob-pattern)切片。
 
 `polls.for.includes`
-:   （`[]string`）此配置中要包含在轮询中的[glob 模式](https://gohugo.io/quick-reference/glossary/#glob-pattern)切片。
+:   （`[]string`）此配置中要包含在轮询中的[glob 模式](/docs/hugo/quick-reference/05-glossary/#glob-pattern)切片。
 
 ## HTTP 轮询
 
@@ -198,16 +198,16 @@ HTTPCache:
 :   （`bool`）是否禁用此配置的轮询。默认为 `true`。
 
 `polls.high`
-:   （`string`）最大轮询间隔，以[时长](https://gohugo.io/quick-reference/glossary/#duration)表示。当资源被认为是稳定时使用。默认为 `0s`。
+:   （`string`）最大轮询间隔，以[时长](/docs/hugo/quick-reference/05-glossary/#duration)表示。当资源被认为是稳定时使用。默认为 `0s`。
 
 `polls.low`
-:   （`string`）最小轮询间隔，以[时长](https://gohugo.io/quick-reference/glossary/#duration)表示。在最近发生变化后使用，并逐渐增加到 `polls.high`。默认为 `0s`。
+:   （`string`）最小轮询间隔，以[时长](/docs/hugo/quick-reference/05-glossary/#duration)表示。在最近发生变化后使用，并逐渐增加到 `polls.high`。默认为 `0s`。
 
 `polls.for.excludes`
-:   （`[]string`）此配置中要从轮询中排除的[glob 模式](https://gohugo.io/quick-reference/glossary/#glob-pattern)列表。
+:   （`[]string`）此配置中要从轮询中排除的[glob 模式](/docs/hugo/quick-reference/05-glossary/#glob-pattern)列表。
 
 `polls.for.includes`
-:   （`[]string`）此配置中要包含在轮询中的[glob 模式](https://gohugo.io/quick-reference/glossary/#glob-pattern)列表。
+:   （`[]string`）此配置中要包含在轮询中的[glob 模式](/docs/hugo/quick-reference/05-glossary/#glob-pattern)列表。
 
 ## 行为
 
@@ -219,7 +219,7 @@ HTTPCache:
 
 ## 示例
 
-考虑一个渲染通过 [`resources.GetRemote`](https://gohugo.io/functions/resources/getremote/) 函数获取的远程数据的站点。在默认配置下，Hugo 对每个远程资源都绕过 HTTP 缓存，且轮询被禁用。因此，在运行 `hugo server` 时，你直到重启服务器才会检测到远程数据的变化。
+考虑一个渲染通过 [`resources.GetRemote`](/docs/hugo/functions/resources/getremote/) 函数获取的远程数据的站点。在默认配置下，Hugo 对每个远程资源都绕过 HTTP 缓存，且轮询被禁用。因此，在运行 `hugo server` 时，你直到重启服务器才会检测到远程数据的变化。
 
 以下配置为远程 JSON 资源启用 HTTP 缓存，并在监视时轮询其变化。Hugo 在最近变化后最快每 10 秒检查一次，然后在资源稳定后逐渐退避到每 5 分钟一次：
 
@@ -294,5 +294,5 @@ HTTPCache:
 
 glob 模式与完整的远程 URL 匹配，使用 `/` 作为路径分隔符。使用此配置，Hugo 会：
 
-- 在[文件缓存](https://gohugo.io/configuration/caches/)中缓存远程 JSON 资源的响应，遵守服务器返回的 `ETag` 和 `Last-Modified` 头。
+- 在[文件缓存](/docs/hugo/configuration/04-caches/)中缓存远程 JSON 资源的响应，遵守服务器返回的 `ETag` 和 `Last-Modified` 头。
 - 在监视时检测这些资源的变化，触发依赖它们的每个页面的重建。

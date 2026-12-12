@@ -35,7 +35,7 @@ weight: 21
 
 如果修改颜色，请在高对比度的浅色背景上使用深色前景。某些设备无法扫描低对比度或浅色前景、深色背景的二维码。如果背景透明，请确保图像后面的内容提供足够对比度。
 
-要在内容中插入二维码，请使用 [`qr`](https://gohugo.io/shortcodes/qr/) 短代码。
+要在内容中插入二维码，请使用 [`qr`](/docs/hugo/shortcodes/06-qr/) 短代码。
 
 ## 参数
 
@@ -43,7 +43,7 @@ weight: 21
 :   （`string`）要编码的文本。文本为空时构建失败。
 
 `OPTIONS`
-:   （`map`）参见[选项](https://gohugo.io/functions/images/qr/#options)。
+:   （`map`）参见[选项](/docs/hugo/functions/images/qr/#options)。
 
 ## 选项
 

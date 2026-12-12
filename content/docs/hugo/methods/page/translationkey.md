@@ -16,7 +16,7 @@ title: "TranslationKey"
 
 `Page` 对象上的 `TranslationKey` 方法返回给定页面的翻译键。Hugo 用翻译键把同一页面的不同翻译版本关联起来。具有同一翻译键的不同语言页面互为翻译版本。
 
-翻译键是 front matter 中 [`translationKey`](https://gohugo.io/content-management/front-matter/#translationkey) 字段的值（如果设置），否则为页面的[逻辑路径](https://gohugo.io/quick-reference/glossary/#logical-path)。由于逻辑路径不包含语言，具有同一逻辑路径的不同语言页面互为翻译版本。要在 front matter 中设置 `translationKey` 字段以关联具有不同逻辑路径的翻译版本，例如文件名被翻译的页面。
+翻译键是 front matter 中 [`translationKey`](/docs/hugo/content-management/03-front-matter/#translationkey) 字段的值（如果设置），否则为页面的[逻辑路径](/docs/hugo/quick-reference/05-glossary/#logical-path)。由于逻辑路径不包含语言，具有同一逻辑路径的不同语言页面互为翻译版本。要在 front matter 中设置 `translationKey` 字段以关联具有不同逻辑路径的翻译版本，例如文件名被翻译的页面。
 
 ## 示例
 

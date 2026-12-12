@@ -14,7 +14,7 @@ title: "Store"
 
 ## 用法
 
-`Site` 对象上的 `Store` 方法返回一个持久的数据结构，用于存储和操作带键的值，作用域为当前站点。要使用不同的[作用域](https://gohugo.io/methods/site/store/#scope)创建数据结构，请使用其他函数或方法。
+`Site` 对象上的 `Store` 方法返回一个持久的数据结构，用于存储和操作带键的值，作用域为当前站点。要使用不同的[作用域](/docs/hugo/methods/site/store/#scope)创建数据结构，请使用其他函数或方法。
 
 ### 方法
 
@@ -43,21 +43,21 @@ title: "Store"
 
 ### 作用域
 
-用于创建数据结构的函数或方法决定了它的[作用域](https://gohugo.io/quick-reference/glossary/#scope)。例如，使用 `Page` 对象上的 `Store` 方法可创建作用域为该页面的数据结构。
+用于创建数据结构的函数或方法决定了它的[作用域](/docs/hugo/quick-reference/05-glossary/#scope)。例如，使用 `Page` 对象上的 `Store` 方法可创建作用域为该页面的数据结构。
 
 | 作用域 | 方法或函数 |
 | --- | --- |
-| page | [`PAGE.Store`](https://gohugo.io/methods/page/store/) |
-| site | [`SITE.Store`](https://gohugo.io/methods/site/store/) |
-| global | [`hugo.Store`](https://gohugo.io/functions/hugo/store/) |
-| local | [`collections.NewScratch`](https://gohugo.io/functions/collections/newscratch/) |
-| shortcode | [`SHORTCODE.Store`](https://gohugo.io/methods/shortcode/store/) |
+| page | [`PAGE.Store`](/docs/hugo/methods/page/store/) |
+| site | [`SITE.Store`](/docs/hugo/methods/site/store/) |
+| global | [`hugo.Store`](/docs/hugo/functions/hugo/store/) |
+| local | [`collections.NewScratch`](/docs/hugo/functions/collections/newscratch/) |
+| shortcode | [`SHORTCODE.Store`](/docs/hugo/methods/shortcode/store/) |
 
 ### 确定值
 
 你通常在*短代码*模板、由*短代码*模板调用的 *partial* 模板或*渲染钩子*模板中设置存储值。在所有这三种情况下，存储值在 Hugo 渲染页面内容之前都是不确定的。
 
-要在父模板渲染页面内容之前访问已存储的值，请先把 `Content` 方法返回的值赋给一个 [noop](https://gohugo.io/quick-reference/glossary/#noop) 变量，从而触发内容渲染：
+要在父模板渲染页面内容之前访问已存储的值，请先把 `Content` 方法返回的值赋给一个 [noop](/docs/hugo/quick-reference/05-glossary/#noop) 变量，从而触发内容渲染：
 
 ```
 {{ $noop := .Content }}

@@ -12,9 +12,9 @@ title: "Alphabetical"
 返回值
 :   page.OrderedTaxonomy
 
-`Taxonomy` 对象上的 `Alphabetical` 方法返回一个[有序分类法](https://gohugo.io/quick-reference/glossary/#ordered-taxonomy)，按[术语](https://gohugo.io/quick-reference/glossary/#term)字母序排序。
+`Taxonomy` 对象上的 `Alphabetical` 方法返回一个[有序分类法](/docs/hugo/quick-reference/05-glossary/#ordered-taxonomy)，按[术语](/docs/hugo/quick-reference/05-glossary/#term)字母序排序。
 
-`Taxonomy` 对象是一个[map](https://gohugo.io/quick-reference/glossary/#map)，而有序分类法是一个[切片](https://gohugo.io/quick-reference/glossary/#slice)，其中每个元素都是包含术语及其[加权页面](https://gohugo.io/quick-reference/glossary/#weighted-page)切片的对象。
+`Taxonomy` 对象是一个[map](/docs/hugo/quick-reference/05-glossary/#map)，而有序分类法是一个[切片](/docs/hugo/quick-reference/05-glossary/#slice)，其中每个元素都是包含术语及其[加权页面](/docs/hugo/quick-reference/05-glossary/#weighted-page)切片的对象。
 
 在使用 `Taxonomy` 方法之前，我们需要先捕获一个 `Taxonomy` 对象。
 
@@ -63,13 +63,13 @@ content/
 └── _index.md
 ```
 
-要在任意模板中捕获“genres” `Taxonomy` 对象，请使用 `Site` 对象上的 [`Taxonomies`](https://gohugo.io/methods/site/taxonomies/) 方法。
+要在任意模板中捕获“genres” `Taxonomy` 对象，请使用 `Site` 对象上的 [`Taxonomies`](/docs/hugo/methods/site/taxonomies/) 方法。
 
 ```
 {{ $taxonomyObject := site.Taxonomies.genres }}
 ```
 
-要用*分类法*模板渲染“genres” `Taxonomy` 对象的页面时捕获它，请在页面的 [`Data`](https://gohugo.io/methods/page/data/) 对象上使用 [`Terms`](https://gohugo.io/methods/page/data/#in-a-taxonomy-template) 方法：
+要用*分类法*模板渲染“genres” `Taxonomy` 对象的页面时捕获它，请在页面的 [`Data`](/docs/hugo/methods/page/data/) 对象上使用 [`Terms`](/docs/hugo/methods/page/data/#in-a-taxonomy-template) 方法：
 
 layouts/taxonomy.html
 
@@ -83,7 +83,7 @@ layouts/taxonomy.html
 <pre>{{ debug.Dump $taxonomyObject }}</pre>
 ```
 
-虽然 [`Alphabetical`](https://gohugo.io/methods/taxonomy/alphabetical/) 和 [`ByCount`](https://gohugo.io/methods/taxonomy/bycount/) 方法为遍历分类法提供了更好的数据结构，但你也可以直接从 `Taxonomy` 对象按术语渲染加权页面：
+虽然 [`Alphabetical`](/docs/hugo/methods/taxonomy/alphabetical/) 和 [`ByCount`](/docs/hugo/methods/taxonomy/bycount/) 方法为遍历分类法提供了更好的数据结构，但你也可以直接从 `Taxonomy` 对象按术语渲染加权页面：
 
 ```
 {{ range $term, $weightedPages := $taxonomyObject }}
@@ -129,7 +129,7 @@ layouts/taxonomy.html
 :   (`page.Page`) 返回该术语的 `Page` 对象，可用于链接到术语页面。
 
 `Pages`
-:   (`page.Pages`) 返回一个 `Pages` 对象，其中包含术语被分配到的 `Page` 对象，按[分类权重](https://gohugo.io/quick-reference/glossary/#taxonomic-weight)排序。要排序或分组，可使用 `Pages` 对象的任何[方法](https://gohugo.io/methods/pages/)。例如，按最后修改日期排序。
+:   (`page.Pages`) 返回一个 `Pages` 对象，其中包含术语被分配到的 `Page` 对象，按[分类权重](/docs/hugo/quick-reference/05-glossary/#taxonomic-weight)排序。要排序或分组，可使用 `Pages` 对象的任何[方法](/docs/hugo/methods/pages/)。例如，按最后修改日期排序。
 
 `Term`
 :   (`string`) 返回术语名称。

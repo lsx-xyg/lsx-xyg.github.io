@@ -14,7 +14,7 @@ title: "Dimension"
 
 [v0.153.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.153.0)
 
-`Site` 对象上的 `Dimension` 方法返回给定[维度](https://gohugo.io/quick-reference/glossary/#dimension)的维度对象。
+`Site` 对象上的 `Dimension` 方法返回给定[维度](/docs/hugo/quick-reference/05-glossary/#dimension)的维度对象。
 
 `DIMENSION` 参数必须是 `language`、`version` 或 `role` 之一。
 

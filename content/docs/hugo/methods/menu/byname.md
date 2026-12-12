@@ -98,7 +98,7 @@ Hugo 渲染结果为：
 </ul>
 ```
 
-你也可以使用 [`sort`](https://gohugo.io/functions/collections/sort/) 函数对菜单条目排序。例如，按 `name` 降序排序：
+你也可以使用 [`sort`](/docs/hugo/functions/collections/sort/) 函数对菜单条目排序。例如，按 `name` 降序排序：
 
 ```
 <ul>

@@ -11,13 +11,13 @@ weight: 9
 
 ## 概述
 
-*partial 装饰器*是一种特殊类型的[*partial 模板*](https://gohugo.io/quick-reference/glossary/#partial-template)，充当[*包装组件*](https://gohugo.io/quick-reference/glossary/#wrapper-component)。标准的 partial 模板在固定模板内渲染数据，而装饰器则使用组合的方式来包围整个内容块。它使用 [`templates.Inner`](https://gohugo.io/functions/templates/inner/) 函数作为占位符，定义把外部内容注入到包装器布局中的哪个位置。
+*partial 装饰器*是一种特殊类型的[*partial 模板*](/docs/hugo/quick-reference/05-glossary/#partial-template)，充当[*包装组件*](/docs/hugo/quick-reference/05-glossary/#wrapper-component)。标准的 partial 模板在固定模板内渲染数据，而装饰器则使用组合的方式来包围整个内容块。它使用 [`templates.Inner`](/docs/hugo/functions/templates/inner/) 函数作为占位符，定义把外部内容注入到包装器布局中的哪个位置。
 
 这种方式在两个文件之间建立了一种连接。调用方模板提供一段代码块，而 partial 装饰器决定这段代码出现的位置。这使得 *partial* 模板能够包裹内容，而无需知道被包围块的具体标记或内部逻辑。
 
 ## 实现
 
-要使用 partial 装饰器，需在模板中使用块式调用。[`with`](https://gohugo.io/functions/go-template/with/) 语句是启动 *partial* 模板并为内容创建容器所必需的。这个块可以包含任意有效的模板代码，包括页面方法和函数。
+要使用 partial 装饰器，需在模板中使用块式调用。[`with`](/docs/hugo/functions/go-template/with/) 语句是启动 *partial* 模板并为内容创建容器所必需的。这个块可以包含任意有效的模板代码，包括页面方法和函数。
 
 layouts/home.html
 
@@ -28,7 +28,7 @@ layouts/home.html
 {{ end }}
 ```
 
-在 *partial* 模板内部，把 [`templates.Inner`](https://gohugo.io/functions/templates/inner/) 函数调用放在被包裹内容应该出现的位置。
+在 *partial* 模板内部，把 [`templates.Inner`](/docs/hugo/functions/templates/inner/) 函数调用放在被包裹内容应该出现的位置。
 
 layouts/\_partials/components/wrapper.html
 
@@ -38,11 +38,11 @@ layouts/\_partials/components/wrapper.html
 </div>
 ```
 
-`with` 语句创建了一个新的[作用域](https://gohugo.io/quick-reference/glossary/#scope)。在 `with` 块之外定义的变量在块内不可用。要在被包裹的内容中使用外部数据，必须确保它是传入 *partial* 模板调用的[上下文](https://gohugo.io/quick-reference/glossary/#context)的一部分。
+`with` 语句创建了一个新的[作用域](/docs/hugo/quick-reference/05-glossary/#scope)。在 `with` 块之外定义的变量在块内不可用。要在被包裹的内容中使用外部数据，必须确保它是传入 *partial* 模板调用的[上下文](/docs/hugo/quick-reference/05-glossary/#context)的一部分。
 
 `templates.Inner` 函数需要一个上下文参数，它决定被包裹块中点号（`.`）的值。要使用传给 *partial* 模板的上下文，传入点号即可，如 `{{ templates.Inner . }}`。以这种方式传递上下文，可以让被包裹的内容访问正确的数据，即使它嵌套在多层包装器内部。
 
-partial 装饰器可以多次调用 `templates.Inner` 函数，比如在 `range` 语句中，为集合中的每个项渲染被包裹的内容。参见[重复执行](https://gohugo.io/templates/partial-decorators/#repeated-execution)的示例。
+partial 装饰器可以多次调用 `templates.Inner` 函数，比如在 `range` 语句中，为集合中的每个项渲染被包裹的内容。参见[重复执行](/docs/hugo/templates/09-partial-decorators/#repeated-execution)的示例。
 
 ## 组合的好处
 
@@ -179,4 +179,4 @@ layouts/\_partials/components/grid.html
 </section>
 ```
 
-在被包裹的块内部，点号（`.`）是每次迭代中的当前页面。card 组件与[上一个示例](https://gohugo.io/templates/partial-decorators/#nested-wrappers)中的相同。
+在被包裹的块内部，点号（`.`）是每次迭代中的当前页面。card 组件与[上一个示例](/docs/hugo/templates/09-partial-decorators/#nested-wrappers)中的相同。

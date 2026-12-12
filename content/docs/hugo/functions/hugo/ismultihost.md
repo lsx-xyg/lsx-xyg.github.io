@@ -15,7 +15,7 @@ weight: 11
 
 ## 用法
 
-`hugo.IsMultihost` 函数报告每个已配置的[语言](https://gohugo.io/quick-reference/glossary/#language)是否拥有独立的 base URL，具体见 [multihost](https://gohugo.io/configuration/languages/#multihost) 配置。启用的语言少于两个时，函数返回 `false`。
+`hugo.IsMultihost` 函数报告每个已配置的[语言](/docs/hugo/quick-reference/05-glossary/#language)是否拥有独立的 base URL，具体见 [multihost](/docs/hugo/configuration/11-languages/#multihost) 配置。启用的语言少于两个时，函数返回 `false`。
 
 ## 示例
 

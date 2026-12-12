@@ -9,7 +9,7 @@ Hugo 为常见用例提供内置的 partial 模板。
 
 ## Disqus
 
-要覆盖 Hugo 内置的 Disqus 模板，把[源代码](https://github.com/gohugoio/hugo/blob/master/tpl/tplimpl/embedded/templates/_partials/disqus.html)复制到 `layouts/_partials` 目录中同名文件里，然后在模板中用 [`partial`](https://gohugo.io/functions/partials/include/) 函数调用它：
+要覆盖 Hugo 内置的 Disqus 模板，把[源代码](https://github.com/gohugoio/hugo/blob/master/tpl/tplimpl/embedded/templates/_partials/disqus.html)复制到 `layouts/_partials` 目录中同名文件里，然后在模板中用 [`partial`](/docs/hugo/functions/partials/include/) 函数调用它：
 
 `{{ partial "disqus.html" . }}`
 
@@ -53,7 +53,7 @@ hugo.json
 }
 ```
 
-你也可以在给定页面的 [front matter](https://gohugo.io/content-management/front-matter/) 中设置以下内容：
+你也可以在给定页面的 [front matter](/docs/hugo/content-management/03-front-matter/) 中设置以下内容：
 
 `disqus_identifier`
 :   （`string`）页面讨论帖的唯一标识符。设置它可以在 URL 变化时保留评论线程。
@@ -133,7 +133,7 @@ hugo.json
 
 ## Google Analytics
 
-要覆盖 Hugo 内置的 Google Analytics 模板，把[源代码](https://github.com/gohugoio/hugo/blob/master/tpl/tplimpl/embedded/templates/_partials/google_analytics.html)复制到 `layouts/_partials` 目录中同名文件里，然后在模板中用 [`partial`](https://gohugo.io/functions/partials/include/) 函数调用它：
+要覆盖 Hugo 内置的 Google Analytics 模板，把[源代码](https://github.com/gohugoio/hugo/blob/master/tpl/tplimpl/embedded/templates/_partials/google_analytics.html)复制到 `layouts/_partials` 目录中同名文件里，然后在模板中用 [`partial`](/docs/hugo/functions/partials/include/) 函数调用它：
 
 `{{ partial "google_analytics.html" . }}`
 
@@ -220,7 +220,7 @@ hugo.json
 
 ## Open Graph
 
-要覆盖 Hugo 内置的 Open Graph 模板，把[源代码](https://github.com/gohugoio/hugo/blob/master/tpl/tplimpl/embedded/templates/_partials/opengraph.html)复制到 `layouts/_partials` 目录中同名文件里，然后在模板中用 [`partial`](https://gohugo.io/functions/partials/include/) 函数调用它：
+要覆盖 Hugo 内置的 Open Graph 模板，把[源代码](https://github.com/gohugoio/hugo/blob/master/tpl/tplimpl/embedded/templates/_partials/opengraph.html)复制到 `layouts/_partials` 目录中同名文件里，然后在模板中用 [`partial`](/docs/hugo/functions/partials/include/) 函数调用它：
 
 `{{ partial "opengraph.html" . }}`
 
@@ -234,7 +234,7 @@ Hugo 包含一个用于 [Open Graph 协议](https://ogp.me/)的内置模板。�
 
 ### 配置
 
-Hugo 的 Open Graph 模板通过配置设置与各页面上的 [front matter](https://gohugo.io/content-management/front-matter/) 值混合配置。
+Hugo 的 Open Graph 模板通过配置设置与各页面上的 [front matter](/docs/hugo/content-management/03-front-matter/) 值混合配置。
 
 hugo.yaml
 
@@ -381,7 +381,7 @@ Hugo 输出以下元数据：
 
 ## 分页
 
-要覆盖 Hugo 内置的分页模板，把[源代码](https://github.com/gohugoio/hugo/blob/master/tpl/tplimpl/embedded/templates/_partials/pagination.html)复制到 `layouts/_partials` 目录中同名文件里，然后在模板中用 [`partial`](https://gohugo.io/functions/partials/include/) 函数调用它：
+要覆盖 Hugo 内置的分页模板，把[源代码](https://github.com/gohugoio/hugo/blob/master/tpl/tplimpl/embedded/templates/_partials/pagination.html)复制到 `layouts/_partials` 目录中同名文件里，然后在模板中用 [`partial`](/docs/hugo/functions/partials/include/) 函数调用它：
 
 `{{ partial "pagination.html" . }}`
 
@@ -391,11 +391,11 @@ Hugo 包含一个内置模板，用于渲染分页器之间的导航链接。要
 {{ partial "pagination.html" . }}
 ```
 
-内置分页模板有两种格式：`default` 和 `terse`。`terse` 格式的控件和页码槽更少，在样式化为水平列表时占用空间更少。详情参见[分页](https://gohugo.io/templates/pagination/)。
+内置分页模板有两种格式：`default` 和 `terse`。`terse` 格式的控件和页码槽更少，在样式化为水平列表时占用空间更少。详情参见[分页](/docs/hugo/templates/08-pagination/)。
 
 ## Schema
 
-要覆盖 Hugo 内置的 Schema 模板，把[源代码](https://github.com/gohugoio/hugo/blob/master/tpl/tplimpl/embedded/templates/_partials/schema.html)复制到 `layouts/_partials` 目录中同名文件里，然后在模板中用 [`partial`](https://gohugo.io/functions/partials/include/) 函数调用它：
+要覆盖 Hugo 内置的 Schema 模板，把[源代码](https://github.com/gohugoio/hugo/blob/master/tpl/tplimpl/embedded/templates/_partials/schema.html)复制到 `layouts/_partials` 目录中同名文件里，然后在模板中用 [`partial`](/docs/hugo/functions/partials/include/) 函数调用它：
 
 `{{ partial "schema.html" . }}`
 
@@ -409,7 +409,7 @@ Hugo 包含一个内置模板，用于在你模板的 `head` 元素内渲染 [�
 
 ### 配置
 
-Hugo 的 Schema 模板混合使用页面数据和各页面上的 [front matter](https://gohugo.io/content-management/front-matter/) 值。
+Hugo 的 Schema 模板混合使用页面数据和各页面上的 [front matter](/docs/hugo/content-management/03-front-matter/) 值。
 
 hugo.yaml
 
@@ -515,7 +515,7 @@ Hugo 输出以下微数据：
 
 ## X (Twitter) Cards
 
-要覆盖 Hugo 内置的 Twitter Cards 模板，把[源代码](https://github.com/gohugoio/hugo/blob/master/tpl/tplimpl/embedded/templates/_partials/twitter_cards.html)复制到 `layouts/_partials` 目录中同名文件里，然后在模板中用 [`partial`](https://gohugo.io/functions/partials/include/) 函数调用它：
+要覆盖 Hugo 内置的 Twitter Cards 模板，把[源代码](https://github.com/gohugoio/hugo/blob/master/tpl/tplimpl/embedded/templates/_partials/twitter_cards.html)复制到 `layouts/_partials` 目录中同名文件里，然后在模板中用 [`partial`](/docs/hugo/functions/partials/include/) 函数调用它：
 
 `{{ partial "twitter_cards.html" . }}`
 
@@ -529,7 +529,7 @@ Hugo 包含一个用于 [X (Twitter) Cards](https://developer.x.com/en/docs/twit
 
 ### 配置
 
-Hugo 的 X (Twitter) Card 模板通过配置设置与各页面上的 [front matter](https://gohugo.io/content-management/front-matter/) 值混合配置。
+Hugo 的 X (Twitter) Card 模板通过配置设置与各页面上的 [front matter](/docs/hugo/content-management/03-front-matter/) 值混合配置。
 
 hugo.yaml
 

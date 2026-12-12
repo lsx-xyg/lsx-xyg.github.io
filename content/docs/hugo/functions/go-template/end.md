@@ -12,7 +12,7 @@ weight: 7
 
 ## 用法
 
-`end` 语句结束由 [`if`](https://gohugo.io/functions/go-template/if/)、[`with`](https://gohugo.io/functions/go-template/with/)、[`range`](https://gohugo.io/functions/go-template/range/)、[`block`](https://gohugo.io/functions/go-template/block/) 或 [`define`](https://gohugo.io/functions/go-template/define/) 语句开始的块。这些语句每一个都需要对应的 `end` 语句。
+`end` 语句结束由 [`if`](/docs/hugo/functions/go-template/if/)、[`with`](/docs/hugo/functions/go-template/with/)、[`range`](/docs/hugo/functions/go-template/range/)、[`block`](/docs/hugo/functions/go-template/block/) 或 [`define`](/docs/hugo/functions/go-template/define/) 语句开始的块。这些语句每一个都需要对应的 `end` 语句。
 
 更多信息参见 Go 的 [`text/template`](https://pkg.go.dev/text/template) 文档。
 

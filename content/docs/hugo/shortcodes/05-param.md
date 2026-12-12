@@ -20,7 +20,7 @@ weight: 5
 `param` 短代码接受单个位置参数。
 
 `KEY`
-:   （`string`）参数名。要访问嵌套值，请[串联](https://gohugo.io/quick-reference/glossary/#chain)[标识符](https://gohugo.io/quick-reference/glossary/#identifier)，例如 `shirt.color`。
+:   （`string`）参数名。要访问嵌套值，请[串联](/docs/hugo/quick-reference/05-glossary/#chain)[标识符](/docs/hugo/quick-reference/05-glossary/#identifier)，例如 `shirt.color`。
 
 ## 示例
 

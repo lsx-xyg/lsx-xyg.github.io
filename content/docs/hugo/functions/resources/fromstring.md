@@ -15,13 +15,13 @@ weight: 6
 
 ## 用法
 
-`resources.FromString` 函数返回由给定 `STRING` 创建的资源。`TARGETPATH` 是发布资源的路径，相对于[站点根目录](https://gohugo.io/quick-reference/glossary/#site-root)。Hugo 根据目标路径中的文件扩展名判断资源的[媒体类型](https://gohugo.io/quick-reference/glossary/#media-type)。
+`resources.FromString` 函数返回由给定 `STRING` 创建的资源。`TARGETPATH` 是发布资源的路径，相对于[站点根目录](/docs/hugo/quick-reference/05-glossary/#site-root)。Hugo 根据目标路径中的文件扩展名判断资源的[媒体类型](/docs/hugo/quick-reference/05-glossary/#media-type)。
 
-调用资源的 [`Publish`](https://gohugo.io/methods/resource/publish/)、[`Permalink`](https://gohugo.io/methods/resource/permalink/) 或 [`RelPermalink`](https://gohugo.io/methods/resource/relpermalink/) 方法，或把资源传给 [`resources.Publish`](https://gohugo.io/functions/resources/publish/) 函数时，Hugo 会把资源发布到目标路径。
+调用资源的 [`Publish`](/docs/hugo/methods/resource/publish/)、[`Permalink`](/docs/hugo/methods/resource/permalink/) 或 [`RelPermalink`](/docs/hugo/methods/resource/relpermalink/) 方法，或把资源传给 [`resources.Publish`](/docs/hugo/functions/resources/publish/) 函数时，Hugo 会把资源发布到目标路径。
 
 Hugo 会以目标路径和内容为键在内存中缓存结果。若以相同目标路径和相同字符串再次调用本函数，会返回缓存中的资源。
 
-如果字符串中包含模板动作，请把资源传给 [`resources.ExecuteAsTemplate`](https://gohugo.io/functions/resources/executeastemplate/) 函数来执行它们。
+如果字符串中包含模板动作，请把资源传给 [`resources.ExecuteAsTemplate`](/docs/hugo/functions/resources/executeastemplate/) 函数来执行它们。
 
 ## 示例
 

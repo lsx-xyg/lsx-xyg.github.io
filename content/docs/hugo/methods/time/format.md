@@ -20,7 +20,7 @@ title: "Format"
 {{ $t.Format $format }} → 27 Jan 2023
 ```
 
-要[本地化](https://gohugo.io/quick-reference/glossary/#localization)返回值，请改用 [`time.Format`](https://gohugo.io/functions/time/format/) 函数。
+要[本地化](/docs/hugo/quick-reference/05-glossary/#localization)返回值，请改用 [`time.Format`](/docs/hugo/functions/time/format/) 函数。
 
 把 `Format` 方法与任意 `time.Time` 值一起使用，包括四个预定义的 front matter 日期：
 
@@ -33,7 +33,7 @@ title: "Format"
 {{ .Lastmod.Format $format }}
 ```
 
-使用 [`time.Format`](https://gohugo.io/functions/time/format/) 函数格式化日期的字符串表示，以及格式化不含时间和时区偏移的原始 TOML 日期。
+使用 [`time.Format`](/docs/hugo/functions/time/format/) 函数格式化日期的字符串表示，以及格式化不含时间和时区偏移的原始 TOML 日期。
 
 ## 布局字符串
 
@@ -73,7 +73,7 @@ Mon Jan 2 15:04:05 MST 2006
 {{ $t }} → Jan 27, 2023 11:44 PM -08:00
 ```
 
-`MST` 组件打印日期/时间的[时区](https://gohugo.io/quick-reference/glossary/#time-zone)缩写，如 `PST` 或 `CET`。如果日期/时间有[时区偏移](https://gohugo.io/quick-reference/glossary/#time-zone-offset)但没有时区，则该组件打印偏移量，如 `-0800`。由带偏移量的字符串创建的日期/时间是否有时区，可能取决于运行 Hugo 的系统时区。
+`MST` 组件打印日期/时间的[时区](/docs/hugo/quick-reference/05-glossary/#time-zone)缩写，如 `PST` 或 `CET`。如果日期/时间有[时区偏移](/docs/hugo/quick-reference/05-glossary/#time-zone-offset)但没有时区，则该组件打印偏移量，如 `-0800`。由带偏移量的字符串创建的日期/时间是否有时区，可能取决于运行 Hugo 的系统时区。
 
 ## 示例
 
@@ -134,7 +134,7 @@ title = 'About time'
 
 ## 序数表示
 
-使用 [`humanize`](https://gohugo.io/functions/inflect/humanize/) 函数把月份中的日期格式化为序数：
+使用 [`humanize`](/docs/hugo/functions/inflect/humanize/) 函数把月份中的日期格式化为序数：
 
 ```
 {{ $t := "2023-01-27T23:44:58-08:00" }}

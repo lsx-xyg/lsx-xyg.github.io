@@ -12,7 +12,7 @@ title: "InnerDeindent"
 返回值
 :   template.HTML
 
-与 [`Inner`](https://gohugo.io/methods/shortcode/inner/) 方法类似，`InnerDeindent` 返回开始和结束短代码标签之间的内容。但使用 `InnerDeindent` 时，内容之前的缩进会被移除。
+与 [`Inner`](/docs/hugo/methods/shortcode/inner/) 方法类似，`InnerDeindent` 返回开始和结束短代码标签之间的内容。但使用 `InnerDeindent` 时，内容之前的缩进会被移除。
 
 这使我们能够有效绕过 [CommonMark](https://spec.commonmark.org/current/#indented-code-blocks) 规范中关于缩进的规则。
 

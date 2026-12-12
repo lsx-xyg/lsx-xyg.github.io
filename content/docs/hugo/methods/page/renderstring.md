@@ -19,7 +19,7 @@ title: "RenderString"
 {{ $s | .RenderString }} → An <em>emphasized</em> word
 ```
 
-要在命名作用域中渲染标记，请在 `Page` 对象上调用 [`Markup.RenderString`](https://gohugo.io/methods/page/markup/#renderstring)。
+要在命名作用域中渲染标记，请在 `Page` 对象上调用 [`Markup.RenderString`](/docs/hugo/methods/page/markup/#renderstring)。
 
 ## 选项
 
@@ -29,7 +29,7 @@ title: "RenderString"
 :   (`string`) 指定 `inline` 或 `block`。若为 `inline`，则从短片段中移除包围的 `p` 标签。默认为 `inline`。
 
 `markup`
-:   (`string`) 为提供的标记指定一个[标记标识符](https://gohugo.io/content-management/formats/#classification)。默认为 `markup` front matter 值，若未定义则回退到从页面文件扩展名派生的值。
+:   (`string`) 为提供的标记指定一个[标记标识符](/docs/hugo/content-management/02-formats/#classification)。默认为 `markup` front matter 值，若未定义则回退到从页面文件扩展名派生的值。
 
 ## 示例
 
@@ -40,7 +40,7 @@ title: "RenderString"
 {{ $s | .RenderString $opts }} → <p>An <em>emphasized</em> word</p>
 ```
 
-以块显示模式渲染 [Pandoc](https://gohugo.io/content-management/formats/#pandoc) 内容为 HTML：
+以块显示模式渲染 [Pandoc](/docs/hugo/content-management/02-formats/#pandoc) 内容为 HTML：
 
 ```
 {{ $s := "H~2~O" }}

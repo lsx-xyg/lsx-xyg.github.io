@@ -8,7 +8,7 @@ weight: 14
 
 if、with、range、define、block、return、try 等模板控制结构。
 
-本组共 17 个函数。官方同组函数另见 [Hugo 文档 functions/go-template](https://gohugo.io/functions/go-template/)。
+本组共 17 个函数。官方同组函数另见 [Hugo 文档 functions/go-template](/docs/hugo/functions/go-template/)。
 
 | 函数 |
 | --- |

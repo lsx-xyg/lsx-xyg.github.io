@@ -20,7 +20,7 @@ weight: 1
 
 `js.Babel` 函数用 [Babel](https://babeljs.io/) 转译给定的 JavaScript 资源，并返回生成的资源。Babel 会把现代 JavaScript 语法转换为 Babel 配置文件中设定的目标环境所支持的语法。
 
-默认情况下，Hugo 会依次在项目根目录和各模块根目录中查找 `babel.config.js`、`babel.config.mjs`、`babel.config.cjs`。如果配置文件使用了其他名称或位置，请设置 [`config`](https://gohugo.io/functions/js/babel/#config) 选项。
+默认情况下，Hugo 会依次在项目根目录和各模块根目录中查找 `babel.config.js`、`babel.config.mjs`、`babel.config.cjs`。如果配置文件使用了其他名称或位置，请设置 [`config`](/docs/hugo/functions/js/babel/#config) 选项。
 
 ### 前置条件
 
@@ -32,7 +32,7 @@ npm install --save-dev @babel/core @babel/cli
 
 用到的 Babel 预设和插件也按同样方式安装。
 
-接着把 `babel` 可执行文件加入项目配置的 [`security.exec.allow`](https://gohugo.io/configuration/security/#execallow) 列表：
+接着把 `babel` 可执行文件加入项目配置的 [`security.exec.allow`](/docs/hugo/configuration/27-security/#execallow) 列表：
 
 ```
 security:
@@ -78,7 +78,7 @@ pnpm install
 
 ### 文件系统访问
 
-Hugo 运行该函数所用的 Node.js 工具时，会启用权限模型，把工具可读取的文件限制在 [`security.node.permissions.allowRead`](https://gohugo.io/configuration/security/#nodepermissionsallowread) 列出的路径内。默认只有项目目录。如果该工具需要读取其他位置的文件，例如 monorepo 中上级目录 `node_modules` 里的配置文件、插件或被导入的文件，请把这些路径加入列表。
+Hugo 运行该函数所用的 Node.js 工具时，会启用权限模型，把工具可读取的文件限制在 [`security.node.permissions.allowRead`](/docs/hugo/configuration/27-security/#nodepermissionsallowread) 列出的路径内。默认只有项目目录。如果该工具需要读取其他位置的文件，例如 monorepo 中上级目录 `node_modules` 里的配置文件、插件或被导入的文件，请把这些路径加入列表。
 
 ## 选项
 

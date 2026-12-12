@@ -15,15 +15,15 @@ weight: 15
 
 ## 用法
 
-`hugo.Sites` 函数返回包含全部[维度](https://gohugo.io/quick-reference/glossary/#dimension)的所有站点的集合。
+`hugo.Sites` 函数返回包含全部[维度](/docs/hugo/quick-reference/05-glossary/#dimension)的所有站点的集合。
 
 返回的集合按层级排序：后一个维度作为前一个维度的次级排序依据。
 
-1. [语言](https://gohugo.io/quick-reference/glossary/#language)按[权重](https://gohugo.io/quick-reference/glossary/#weight)升序排序，权重相同或未定义时按字典序。
-2. [版本](https://gohugo.io/quick-reference/glossary/#version)接着按权重升序排序，出现并列时 Hugo 默认按下语义版本降序处理。
-3. [角色](https://gohugo.io/quick-reference/glossary/#role)最后按权重升序排序，仍并列时以字典序作为最终依据。
+1. [语言](/docs/hugo/quick-reference/05-glossary/#language)按[权重](/docs/hugo/quick-reference/05-glossary/#weight)升序排序，权重相同或未定义时按字典序。
+2. [版本](/docs/hugo/quick-reference/05-glossary/#version)接着按权重升序排序，出现并列时 Hugo 默认按下语义版本降序处理。
+3. [角色](/docs/hugo/quick-reference/05-glossary/#role)最后按权重升序排序，仍并列时以字典序作为最终依据。
 
-对返回的集合使用 `Default` 方法可取得[默认站点](https://gohugo.io/quick-reference/glossary/#default-site)。默认站点是采用[默认语言](https://gohugo.io/quick-reference/glossary/#default-language)、[默认版本](https://gohugo.io/quick-reference/glossary/#default-version)和[默认角色](https://gohugo.io/quick-reference/glossary/#default-role)的站点，与它在集合中的位置无关。
+对返回的集合使用 `Default` 方法可取得[默认站点](/docs/hugo/quick-reference/05-glossary/#default-site)。默认站点是采用[默认语言](/docs/hugo/quick-reference/05-glossary/#default-language)、[默认版本](/docs/hugo/quick-reference/05-glossary/#default-version)和[默认角色](/docs/hugo/quick-reference/05-glossary/#default-role)的站点，与它在集合中的位置无关。
 
 ## 示例
 
@@ -141,4 +141,4 @@ defaultContentVersionInSubdir = true
 {{ end }}
 ```
 
-这里渲染的是英语 v3.0.0 站点的首页链接。德语站点的语言权重更低，因此在集合中排在前面，但英语是由 [`defaultContentLanguage`](https://gohugo.io/configuration/all/#defaultcontentlanguage) 设定的默认语言。
+这里渲染的是英语 v3.0.0 站点的首页链接。德语站点的语言权重更低，因此在集合中排在前面，但英语是由 [`defaultContentLanguage`](/docs/hugo/configuration/02-all/#defaultcontentlanguage) 设定的默认语言。

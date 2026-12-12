@@ -31,7 +31,7 @@ Hugo 把上面两个例子都渲染为：
 <p class="foo bar" id="baz">This is a paragraph.</p>
 ```
 
-对于 `class` 和 `id` 属性，无论使用长形式还是简写形式，结果值都可通过[渲染钩子模板](https://gohugo.io/render-hooks/introduction/)中的 `Attributes` 方法获得。例如：
+对于 `class` 和 `id` 属性，无论使用长形式还是简写形式，结果值都可通过[渲染钩子模板](/docs/hugo/render-hooks/01-introduction/)中的 `Attributes` 方法获得。例如：
 
 ```
 {{ .Attributes.class }} → foo bar
@@ -127,7 +127,7 @@ hugo.json
 
 你也可以使用其它键添加属性，如 `foo`。渲染钩子会通过 `Attributes` 方法接收这些属性以及 HTML 属性。没有渲染钩子时，Hugo 会在围栏代码块、标题和表格上保留这些属性，但会从块引用、水平线、图片、列表和段落上移除它们。要添加 Hugo 会在每个元素上保留的自定义属性，可使用 `data-*` 属性，如 `data-foo`。
 
-在围栏代码块内，Hugo 把 `style` 属性解释为语法高亮[选项](https://gohugo.io/functions/transform/highlight/#options-1)，而不是全局 HTML 属性。
+在围栏代码块内，Hugo 把 `style` 属性解释为语法高亮[选项](/docs/hugo/functions/transform/highlight/#options-1)，而不是全局 HTML 属性。
 
 属性列表由一个或多个键值对组成，用空格或逗号分隔，并用大括号包裹。包含空格的字符串值必须加引号。与 HTML 不同，布尔属性必须同时具有键和值。
 
@@ -173,4 +173,4 @@ This is a paragraph.
 {class=foo}
 ```
 
-如上所示，围栏代码块的属性列表不限于 HTML 属性。你还可以通过传递[这些选项](https://gohugo.io/functions/transform/highlight/#options-1)中的一个或多个来配置语法高亮。
+如上所示，围栏代码块的属性列表不限于 HTML 属性。你还可以通过传递[这些选项](/docs/hugo/functions/transform/highlight/#options-1)中的一个或多个来配置语法高亮。

@@ -13,7 +13,7 @@ title: "Related"
 返回值
 :   page.Pages
 
-基于 front matter，Hugo 使用多个因素识别与给定页面相关的内容。使用默认的[相关内容配置](https://gohugo.io/configuration/related-content/)，或把结果调整到所需的索引和参数。参见[详情](https://gohugo.io/content-management/related-content/)。
+基于 front matter，Hugo 使用多个因素识别与给定页面相关的内容。使用默认的[相关内容配置](/docs/hugo/configuration/24-related-content/)，或把结果调整到所需的索引和参数。参见[详情](/docs/hugo/content-management/08-related-content/)。
 
 ## 用法
 
@@ -60,10 +60,10 @@ layouts/page.html
 :   (`page`) 要为其查找相关内容的页面。指定 options map 时必填。
 
 `namedSlices`
-:   (`slice`) 要搜索的关键词，用 [`keyVals`](https://gohugo.io/functions/collections/keyvals/) 函数表示为 `KeyValues` 切片。
+:   (`slice`) 要搜索的关键词，用 [`keyVals`](/docs/hugo/functions/collections/keyvals/) 函数表示为 `KeyValues` 切片。
 
 `fragments`
-:   (`slice`) 一个特殊关键词列表，用于配置为 “fragments” 类型的索引。它将匹配文档的[片段](https://gohugo.io/quick-reference/glossary/#fragment)标识符。
+:   (`slice`) 一个特殊关键词列表，用于配置为 “fragments” 类型的索引。它将匹配文档的[片段](/docs/hugo/quick-reference/05-glossary/#fragment)标识符。
 
 一个综合以上全部的刻意构造示例：
 

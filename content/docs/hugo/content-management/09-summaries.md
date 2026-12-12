@@ -9,7 +9,7 @@ weight: 9
 
 你可以手动定义摘要、在 front matter 中定义，或自动生成。手动摘要优先于 front matter 摘要，front matter 摘要优先于自动摘要。
 
-请查看下面的[对比表](https://gohugo.io/content-management/summaries/#comparison)，了解每种摘要类型的特点。
+请查看下面的[对比表](/docs/hugo/content-management/09-summaries/#comparison)，了解每种摘要类型的特点。
 
 ## 手动摘要
 
@@ -62,7 +62,7 @@ This is an example of **strong text** <!--more--> in a sentence. This is another
 This is another paragraph.
 ```
 
-使用 Emacs Org Mode [内容格式](https://gohugo.io/content-management/formats/)时，使用 `# more` 分隔符表示摘要的结束。
+使用 Emacs Org Mode [内容格式](/docs/hugo/content-management/02-formats/)时，使用 `# more` 分隔符表示摘要的结束。
 
 ## Front matter 摘要
 
@@ -84,7 +84,7 @@ This is the second paragraph.
 
 ## 自动摘要
 
-如果你没有手动或在 front matter 中定义摘要，Hugo 会根据项目配置中的 [`summaryLength`](https://gohugo.io/configuration/all/#summarylength) 自动定义摘要。
+如果你没有手动或在 front matter 中定义摘要，Hugo 会根据项目配置中的 [`summaryLength`](/docs/hugo/configuration/02-all/#summarylength) 自动定义摘要。
 
 content/example.md
 
@@ -122,7 +122,7 @@ This is the third paragraph.
 
 ## 渲染
 
-在模板中调用 `Page` 对象上的 [`Summary`](https://gohugo.io/methods/page/summary/) 方法来渲染摘要。
+在模板中调用 `Page` 对象上的 [`Summary`](/docs/hugo/methods/page/summary/) 方法来渲染摘要。
 
 ```
 {{ range site.RegularPages }}
@@ -138,7 +138,7 @@ This is the third paragraph.
 
 ## 替代方案
 
-除了调用 `Page` 对象上的 `Summary` 方法，你还可以使用 [`strings.Truncate`](https://gohugo.io/functions/strings/truncate/) 函数来精细控制摘要长度。例如：
+除了调用 `Page` 对象上的 `Summary` 方法，你还可以使用 [`strings.Truncate`](/docs/hugo/functions/strings/truncate/) 函数来精细控制摘要长度。例如：
 
 ```
 {{ range site.RegularPages }}

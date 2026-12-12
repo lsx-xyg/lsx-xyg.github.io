@@ -14,9 +14,9 @@ title: "GroupByExpiryDate"
 
 ## 用法
 
-按过期日期分组时，取值由你的[项目配置](https://gohugo.io/configuration/front-matter/#dates)决定，默认为 front matter 中的 `expiryDate` 字段。
+按过期日期分组时，取值由你的[项目配置](/docs/hugo/configuration/08-front-matter/#dates)决定，默认为 front matter 中的 `expiryDate` 字段。
 
-[布局字符串](https://gohugo.io/methods/pages/groupbyexpirydate/#layout-string)的格式与 [`time.Format`](https://gohugo.io/functions/time/format/) 函数的布局字符串格式相同。生成的分组键会按语言和区域[本地化](https://gohugo.io/quick-reference/glossary/#localization)。
+[布局字符串](/docs/hugo/methods/pages/groupbyexpirydate/#layout-string)的格式与 [`time.Format`](/docs/hugo/functions/time/format/) 函数的布局字符串格式相同。生成的分组键会按语言和区域[本地化](/docs/hugo/quick-reference/05-glossary/#localization)。
 
 对于可选的排序顺序，指定 `asc` 表示升序，或 `desc` 表示降序。
 
@@ -97,4 +97,4 @@ Mon Jan 2 15:04:05 MST 2006
 {{ $t }} → Jan 27, 2023 11:44 PM -08:00
 ```
 
-`MST` 组件打印日期/时间的[时区](https://gohugo.io/quick-reference/glossary/#time-zone)缩写，如 `PST` 或 `CET`。如果日期/时间有[时区偏移](https://gohugo.io/quick-reference/glossary/#time-zone-offset)但没有时区，则该组件打印偏移量，如 `-0800`。由带偏移量的字符串创建的日期/时间是否有时区，可能取决于运行 Hugo 的系统时区。
+`MST` 组件打印日期/时间的[时区](/docs/hugo/quick-reference/05-glossary/#time-zone)缩写，如 `PST` 或 `CET`。如果日期/时间有[时区偏移](/docs/hugo/quick-reference/05-glossary/#time-zone-offset)但没有时区，则该组件打印偏移量，如 `-0800`。由带偏移量的字符串创建的日期/时间是否有时区，可能取决于运行 Hugo 的系统时区。

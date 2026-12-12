@@ -12,7 +12,7 @@ title: "Sections"
 返回值
 :   page.Pages
 
-`Site` 对象上的 `Sections` 方法按[默认排序顺序](https://gohugo.io/quick-reference/glossary/#default-sort-order)返回顶层[section 页面](https://gohugo.io/quick-reference/glossary/#section-page)的集合。
+`Site` 对象上的 `Sections` 方法按[默认排序顺序](/docs/hugo/quick-reference/05-glossary/#default-sort-order)返回顶层[section 页面](/docs/hugo/quick-reference/05-glossary/#section-page)的集合。
 
 给定这个内容结构：
 

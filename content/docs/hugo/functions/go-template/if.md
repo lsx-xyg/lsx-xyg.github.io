@@ -12,7 +12,7 @@ weight: 8
 
 ## 用法
 
-`if` 语句在表达式为真时执行该块。表达式为假时，可用 [`else`](https://gohugo.io/functions/go-template/else/) 语句执行备选分支，并用 [`end`](https://gohugo.io/functions/go-template/end/) 语句结束该块。
+`if` 语句在表达式为真时执行该块。表达式为假时，可用 [`else`](/docs/hugo/functions/go-template/else/) 语句执行备选分支，并用 [`end`](/docs/hugo/functions/go-template/end/) 语句结束该块。
 
 假值包括 `false`、`0`、任何 `nil` 指针或接口值、长度为 0 的数组、切片、映射和字符串，以及零值 `time.Time`。
 

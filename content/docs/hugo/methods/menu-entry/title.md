@@ -12,7 +12,7 @@ title: "Title"
 返回值
 :   string
 
-`Title` 方法返回给定菜单条目的 `title` 属性。如果未定义 `title` 且菜单条目解析到页面，则 `Title` 返回页面的 [`Title`](https://gohugo.io/methods/page/title/)。
+`Title` 方法返回给定菜单条目的 `title` 属性。如果未定义 `title` 且菜单条目解析到页面，则 `Title` 返回页面的 [`Title`](/docs/hugo/methods/page/title/)。
 
 ```
 <ul>

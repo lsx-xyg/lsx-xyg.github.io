@@ -18,7 +18,7 @@ weight: 7
 
 ## 用法
 
-`collections.Dictionary` 函数根据给定的键值对创建[映射](https://gohugo.io/quick-reference/glossary/#map)。键值对需作为独立参数传入，键与值交替出现。参数个数为奇数时函数报错。
+`collections.Dictionary` 函数根据给定的键值对创建[映射](/docs/hugo/quick-reference/05-glossary/#map)。键值对需作为独立参数传入，键与值交替出现。参数个数为奇数时函数报错。
 
 每个键必须是字符串或字符串切片。使用字符串切片可以创建嵌套映射，切片中的每个元素分别是下一级的键。
 

@@ -7,7 +7,7 @@ weight: 2
 
 ### 前置要求
 
-- [Hugo](https://gohugo.io/installation/)
+- [Hugo](/docs/hugo/installation/)
 - [Git](https://git-scm.com/downloads)（用 Git 子模块安装主题时需要）
 - [Go](https://go.dev/dl/)（用 Hugo Modules 安装主题时需要）
 
@@ -47,7 +47,7 @@ theme = 'hugo-book'
 git submodule update --remote --merge
 ```
 
-**Hugo 模块（Hugo Module）** —— 使用 [Hugo Modules](https://gohugo.io/hugo-modules/)（需要 [Go](https://go.dev/dl/)）。
+**Hugo 模块（Hugo Module）** —— 使用 [Hugo Modules](/docs/hugo/hugo-modules/)（需要 [Go](https://go.dev/dl/)）。
 
 把站点初始化为模块：
 

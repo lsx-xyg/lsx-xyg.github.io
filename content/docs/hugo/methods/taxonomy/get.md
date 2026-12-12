@@ -12,7 +12,7 @@ title: "Get"
 返回值
 :   page.WeightedPages
 
-`Taxonomy` 对象上的 `Get` 方法返回一个[加权页面](https://gohugo.io/quick-reference/glossary/#weighted-page)切片，这些页面被分配了给定的[术语](https://gohugo.io/quick-reference/glossary/#term)。
+`Taxonomy` 对象上的 `Get` 方法返回一个[加权页面](/docs/hugo/quick-reference/05-glossary/#weighted-page)切片，这些页面被分配了给定的[术语](/docs/hugo/quick-reference/05-glossary/#term)。
 
 在使用 `Taxonomy` 方法之前，我们需要先捕获一个 `Taxonomy` 对象。
 
@@ -61,13 +61,13 @@ content/
 └── _index.md
 ```
 
-要在任意模板中捕获“genres” `Taxonomy` 对象，请使用 `Site` 对象上的 [`Taxonomies`](https://gohugo.io/methods/site/taxonomies/) 方法。
+要在任意模板中捕获“genres” `Taxonomy` 对象，请使用 `Site` 对象上的 [`Taxonomies`](/docs/hugo/methods/site/taxonomies/) 方法。
 
 ```
 {{ $taxonomyObject := site.Taxonomies.genres }}
 ```
 
-要用*分类法*模板渲染“genres” `Taxonomy` 对象的页面时捕获它，请在页面的 [`Data`](https://gohugo.io/methods/page/data/) 对象上使用 [`Terms`](https://gohugo.io/methods/page/data/#in-a-taxonomy-template) 方法：
+要用*分类法*模板渲染“genres” `Taxonomy` 对象的页面时捕获它，请在页面的 [`Data`](/docs/hugo/methods/page/data/) 对象上使用 [`Terms`](/docs/hugo/methods/page/data/#in-a-taxonomy-template) 方法：
 
 layouts/taxonomy.html
 
@@ -81,7 +81,7 @@ layouts/taxonomy.html
 <pre>{{ debug.Dump $taxonomyObject }}</pre>
 ```
 
-虽然 [`Alphabetical`](https://gohugo.io/methods/taxonomy/alphabetical/) 和 [`ByCount`](https://gohugo.io/methods/taxonomy/bycount/) 方法为遍历分类法提供了更好的数据结构，但你也可以直接从 `Taxonomy` 对象按术语渲染加权页面：
+虽然 [`Alphabetical`](/docs/hugo/methods/taxonomy/alphabetical/) 和 [`ByCount`](/docs/hugo/methods/taxonomy/bycount/) 方法为遍历分类法提供了更好的数据结构，但你也可以直接从 `Taxonomy` 对象按术语渲染加权页面：
 
 ```
 {{ range $term, $weightedPages := $taxonomyObject }}
@@ -110,13 +110,13 @@ layouts/taxonomy.html
 {{ $weightedPages := $taxonomyObject.suspense }}
 ```
 
-如果术语不是有效的[标识符](https://gohugo.io/quick-reference/glossary/#identifier)，你就不能使用[链式](https://gohugo.io/quick-reference/glossary/#chain)语法。例如，下面会抛出错误，因为标识符包含连字符：
+如果术语不是有效的[标识符](/docs/hugo/quick-reference/05-glossary/#identifier)，你就不能使用[链式](/docs/hugo/quick-reference/05-glossary/#chain)语法。例如，下面会抛出错误，因为标识符包含连字符：
 
 ```
 {{ $weightedPages := $taxonomyObject.my-genre }}
 ```
 
-你也可以使用 [`index`](https://gohugo.io/functions/collections/indexfunction/) 函数，但语法更冗长：
+你也可以使用 [`index`](/docs/hugo/functions/collections/indexfunction/) 函数，但语法更冗长：
 
 ```
 {{ $weightedPages := index $taxonomyObject "my-genre" }}

@@ -18,4 +18,4 @@ title: "Menu"
 {{ end }}
 ```
 
-把此方法与 `Page` 对象上的 [`IsMenuCurrent`](https://gohugo.io/methods/page/ismenucurrent/) 和 [`HasMenuCurrent`](https://gohugo.io/methods/page/hasmenucurrent/) 方法一起使用，可在渲染的条目上设置 “active” 和 “ancestor” 类。参见[此示例](https://gohugo.io/templates/menu/#example)。
+把此方法与 `Page` 对象上的 [`IsMenuCurrent`](/docs/hugo/methods/page/ismenucurrent/) 和 [`HasMenuCurrent`](/docs/hugo/methods/page/hasmenucurrent/) 方法一起使用，可在渲染的条目上设置 “active” 和 “ancestor” 类。参见[此示例](/docs/hugo/templates/07-menu/#example)。

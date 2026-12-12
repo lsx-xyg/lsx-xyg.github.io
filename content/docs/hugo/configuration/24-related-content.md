@@ -7,7 +7,7 @@ weight: 24
 
 配置相关内容（related content）。
 
-Hugo 提供了一个合理的默认配置用于识别相关内容，但你可以在项目配置中自定义它，可以全局设置，也可以按语言设置。用 [`Pages.Related`](https://gohugo.io/methods/pages/related/) 方法在模板中渲染相关内容。
+Hugo 提供了一个合理的默认配置用于识别相关内容，但你可以在项目配置中自定义它，可以全局设置，也可以按语言设置。用 [`Pages.Related`](/docs/hugo/methods/pages/related/) 方法在模板中渲染相关内容。
 
 ## 默认配置
 
@@ -161,7 +161,7 @@ related:
 
 `minTokenLength`
 :   [v0.166.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.166.0)
-:   （`int`）当 [`tokenize`](https://gohugo.io/configuration/related-content/#tokenize) 为 `true` 时，以 Unicode [码点](https://gohugo.io/quick-reference/glossary/#code-point)计的最小标记长度。用它排除像 `a`、`in` 和 `the` 这样的短词，无论其频率如何。此设置在 [`cardinalityThreshold`](https://gohugo.io/configuration/related-content/#cardinalitythreshold) 之前应用，因此被排除的标记永远不会进入索引。默认为 `0`，表示没有最小值。
+:   （`int`）当 [`tokenize`](/docs/hugo/configuration/24-related-content/#tokenize) 为 `true` 时，以 Unicode [码点](/docs/hugo/quick-reference/05-glossary/#code-point)计的最小标记长度。用它排除像 `a`、`in` 和 `the` 这样的短词，无论其频率如何。此设置在 [`cardinalityThreshold`](/docs/hugo/configuration/24-related-content/#cardinalitythreshold) 之前应用，因此被排除的标记永远不会进入索引。默认为 `0`，表示没有最小值。
 
 `name`
 :   （`string`）索引名称。此值直接映射到一个页面参数。Hugo 支持字符串值（如 `author`）、列表（如 `tags` 和 `keywords`）以及时间和日期对象。
@@ -173,11 +173,11 @@ related:
 :   [v0.166.0 新增](https://github.com/gohugoio/hugo/releases/tag/v0.166.0)
 :   （`bool`）是否在索引前通过按空白分割来把值拆分为标记（token）。
 
-    对于 `fragments` 类型的索引，非标题片段（如[描述列表术语](https://gohugo.io/configuration/markup/#parserautodefinitiontermid)）始终按其精确标识符索引。
+    对于 `fragments` 类型的索引，非标题片段（如[描述列表术语](/docs/hugo/configuration/12-markup/#parserautodefinitiontermid)）始终按其精确标识符索引。
 
-    分词会按每个值的词数成比例地增加索引大小。考虑设置 [`minTokenLength`](https://gohugo.io/configuration/related-content/#mintokenlength) 来排除短词，以及 [`cardinalityThreshold`](https://gohugo.io/configuration/related-content/#cardinalitythreshold) 来从索引中移除高频词。
+    分词会按每个值的词数成比例地增加索引大小。考虑设置 [`minTokenLength`](/docs/hugo/configuration/24-related-content/#mintokenlength) 来排除短词，以及 [`cardinalityThreshold`](/docs/hugo/configuration/24-related-content/#cardinalitythreshold) 来从索引中移除高频词。
 
-    单复数形式（如 `apple` 和 `apples`）被视为不同的词，且不支持 [CJK](https://gohugo.io/quick-reference/glossary/#cjk) 语言和其他没有空白词边界的书写系统。
+    单复数形式（如 `apple` 和 `apples`）被视为不同的词，且不支持 [CJK](/docs/hugo/quick-reference/05-glossary/#cjk) 语言和其他没有空白词边界的书写系统。
 
     默认为 `false`。
 

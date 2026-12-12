@@ -21,14 +21,14 @@ Hugo 把元数据作为 [Exif](https://en.wikipedia.org/wiki/Exif) 和 [XMP](htt
 
 如果在同一滤镜链中多次应用本滤镜，Hugo 会合并选项，每个选项的最后一次取值优先生效。
 
-本滤镜不改变 [`Meta`](https://gohugo.io/methods/resource/meta/) 方法的返回值。对处理后的图像调用 `Meta` 方法时，Hugo 返回原图的元数据。
+本滤镜不改变 [`Meta`](/docs/hugo/methods/resource/meta/) 方法的返回值。对处理后的图像调用 `Meta` 方法时，Hugo 返回原图的元数据。
 
-要把原图的日期和 GPS 位置复制过来，请把 `Meta` 方法返回的值传给 `date`、`lat` 和 `long` 选项。只有把项目配置中的 [`fields`](https://gohugo.io/configuration/imaging/#fields) 设置改为包含 GPS 字段，`Meta` 方法才会返回 GPS 位置。否则，`Lat` 和 `Long` 方法返回 `0`，Hugo 也不会写入 GPS 位置。
+要把原图的日期和 GPS 位置复制过来，请把 `Meta` 方法返回的值传给 `date`、`lat` 和 `long` 选项。只有把项目配置中的 [`fields`](/docs/hugo/configuration/10-imaging/#fields) 设置改为包含 GPS 字段，`Meta` 方法才会返回 GPS 位置。否则，`Lat` 和 `Long` 方法返回 `0`，Hugo 也不会写入 GPS 位置。
 
 ## 参数
 
 `OPTIONS`
-:   （`map`）参见[选项](https://gohugo.io/functions/images/meta/#options)。
+:   （`map`）参见[选项](/docs/hugo/functions/images/meta/#options)。
 
 ## 选项
 
@@ -41,7 +41,7 @@ Hugo 把元数据作为 [Exif](https://en.wikipedia.org/wiki/Exif) 和 [XMP](htt
 :   （`string`）图像创作者姓名。
 
 `date`
-:   （`string` 或 `time.Time`）图像创建的日期和时间。字符串必须是可[解析](https://gohugo.io/functions/time/astime/#usage)的日期/时间表示。如果值不包含[时区偏移](https://gohugo.io/quick-reference/glossary/#time-zone-offset)，Hugo 会使用项目配置中的 [`timeZone`](https://gohugo.io/configuration/all/#timezone)。
+:   （`string` 或 `time.Time`）图像创建的日期和时间。字符串必须是可[解析](/docs/hugo/functions/time/astime/#usage)的日期/时间表示。如果值不包含[时区偏移](/docs/hugo/quick-reference/05-glossary/#time-zone-offset)，Hugo 会使用项目配置中的 [`timeZone`](/docs/hugo/configuration/02-all/#timezone)。
 
 `description`
 :   （`string`）图像描述。
@@ -66,7 +66,7 @@ Hugo 把元数据作为 [Exif](https://en.wikipedia.org/wiki/Exif) 和 [XMP](htt
 {{ $filter := images.Meta $opts }}
 ```
 
-通过 [`images.Filter`](https://gohugo.io/functions/images/filter/) 函数应用滤镜：
+通过 [`images.Filter`](/docs/hugo/functions/images/filter/) 函数应用滤镜：
 
 ```
 {{ with resources.Get "images/original.jpg" }}
@@ -76,7 +76,7 @@ Hugo 把元数据作为 [Exif](https://en.wikipedia.org/wiki/Exif) 和 [XMP](htt
 {{ end }}
 ```
 
-通过 `Resource` 对象的 [`Filter`](https://gohugo.io/methods/resource/filter/) 方法应用滤镜：
+通过 `Resource` 对象的 [`Filter`](/docs/hugo/methods/resource/filter/) 方法应用滤镜：
 
 ```
 {{ with resources.Get "images/original.jpg" }}

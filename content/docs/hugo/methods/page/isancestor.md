@@ -53,7 +53,7 @@ content/
 {{ end }}
 ```
 
-在上面的示例中，我们使用 [`with`](https://gohugo.io/functions/go-template/with/) 语句编写防御性代码，如果页面不存在则不返回任何内容。通过添加 [`else`](https://gohugo.io/functions/go-template/else/) 子句，我们可以做一些错误报告：
+在上面的示例中，我们使用 [`with`](/docs/hugo/functions/go-template/with/) 语句编写防御性代码，如果页面不存在则不返回任何内容。通过添加 [`else`](/docs/hugo/functions/go-template/else/) 子句，我们可以做一些错误报告：
 
 ```
 {{ $path := "/auctions/2023-11" }}
@@ -66,7 +66,7 @@ content/
 
 ## 理解上下文
 
-在 `with` 块内，[上下文](https://gohugo.io/quick-reference/glossary/#context)（圆点）是 section 的 `Page` 对象，而不是传入模板的 `Page` 对象。如果我们使用这样的语法：
+在 `with` 块内，[上下文](/docs/hugo/quick-reference/05-glossary/#context)（圆点）是 section 的 `Page` 对象，而不是传入模板的 `Page` 对象。如果我们使用这样的语法：
 
 ```
 {{ with site.GetPage "/auctions" }}
@@ -82,4 +82,4 @@ content/
 {{ end }}
 ```
 
-要编写有效的模板，你必须理解 [context](https://gohugo.io/templates/introduction/#context) 的工作方式。
+要编写有效的模板，你必须理解 [context](/docs/hugo/templates/01-introduction/#context) 的工作方式。

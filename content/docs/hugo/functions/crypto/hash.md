@@ -17,7 +17,7 @@ weight: 1
 
 `crypto.Hash` 函数用给定的哈希算法返回输入的校验和，编码为十六进制字符串。
 
-它支持的算法与已指纹化资源的 [`.Data.Integrity`](https://gohugo.io/methods/resource/data/) 中[子资源完整性](https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity)（SRI）哈希所用的算法一致。把 `crypto.Hash` 与 [`encoding.HexDecode`](https://gohugo.io/functions/encoding/hexdecode/)、[`encoding.Base64Encode`](https://gohugo.io/functions/encoding/base64encode/) 组合，即可由字符串构造 SRI 哈希。
+它支持的算法与已指纹化资源的 [`.Data.Integrity`](/docs/hugo/methods/resource/data/) 中[子资源完整性](https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity)（SRI）哈希所用的算法一致。把 `crypto.Hash` 与 [`encoding.HexDecode`](/docs/hugo/functions/encoding/hexdecode/)、[`encoding.Base64Encode`](/docs/hugo/functions/encoding/base64encode/) 组合，即可由字符串构造 SRI 哈希。
 
 ## 参数
 

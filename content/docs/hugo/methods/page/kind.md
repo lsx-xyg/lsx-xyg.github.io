@@ -12,7 +12,7 @@ title: "Kind"
 返回值
 :   string
 
-[页面类型](https://gohugo.io/quick-reference/glossary/#page-kind)是 `home`、`page`、`section`、`taxonomy` 或 `term` 之一。
+[页面类型](/docs/hugo/quick-reference/05-glossary/#page-kind)是 `home`、`page`、`section`、`taxonomy` 或 `term` 之一。
 
 ```
 content/

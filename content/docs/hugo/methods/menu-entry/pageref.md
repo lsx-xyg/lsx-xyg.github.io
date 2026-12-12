@@ -12,23 +12,23 @@ title: "PageRef"
 返回值
 :   string
 
-此方法的用例很少。几乎所有情况下，都应改用 [`URL`](https://gohugo.io/methods/menu-entry/url/) 方法。
+此方法的用例很少。几乎所有情况下，都应改用 [`URL`](/docs/hugo/methods/menu-entry/url/) 方法。
 
 ## 说明
 
-如果你在项目配置中[定义菜单条目](https://gohugo.io/content-management/menus/#define-in-project-configuration)时指定了 `pageRef` 属性，Hugo 在渲染该条目时会查找匹配的页面。
+如果你在项目配置中[定义菜单条目](/docs/hugo/content-management/11-menus/#define-in-project-configuration)时指定了 `pageRef` 属性，Hugo 在渲染该条目时会查找匹配的页面。
 
 若找到匹配的页面：
 
-- [`URL`](https://gohugo.io/methods/menu-entry/url/) 方法返回页面的相对永久链接
-- [`Page`](https://gohugo.io/methods/menu-entry/page/) 方法返回相应的 `Page` 对象
-- `Page` 对象上的 [`HasMenuCurrent`](https://gohugo.io/methods/page/hasmenucurrent/) 和 [`IsMenuCurrent`](https://gohugo.io/methods/page/ismenucurrent/) 方法返回预期的值
+- [`URL`](/docs/hugo/methods/menu-entry/url/) 方法返回页面的相对永久链接
+- [`Page`](/docs/hugo/methods/menu-entry/page/) 方法返回相应的 `Page` 对象
+- `Page` 对象上的 [`HasMenuCurrent`](/docs/hugo/methods/page/hasmenucurrent/) 和 [`IsMenuCurrent`](/docs/hugo/methods/page/ismenucurrent/) 方法返回预期的值
 
 若未找到匹配的页面：
 
-- [`URL`](https://gohugo.io/methods/menu-entry/url/) 方法：如果设置了条目的 `url` 属性则返回该属性，否则返回空字符串
-- [`Page`](https://gohugo.io/methods/menu-entry/page/) 方法返回 `nil`
-- `Page` 对象上的 [`HasMenuCurrent`](https://gohugo.io/methods/page/hasmenucurrent/) 和 [`IsMenuCurrent`](https://gohugo.io/methods/page/ismenucurrent/) 方法返回 `false`
+- [`URL`](/docs/hugo/methods/menu-entry/url/) 方法：如果设置了条目的 `url` 属性则返回该属性，否则返回空字符串
+- [`Page`](/docs/hugo/methods/menu-entry/page/) 方法返回 `nil`
+- `Page` 对象上的 [`HasMenuCurrent`](/docs/hugo/methods/page/hasmenucurrent/) 和 [`IsMenuCurrent`](/docs/hugo/methods/page/ismenucurrent/) 方法返回 `false`
 
 ## 示例
 

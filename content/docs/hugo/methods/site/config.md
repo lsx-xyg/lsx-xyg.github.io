@@ -16,7 +16,7 @@ title: "Config"
 
 ## 服务
 
-参见[配置服务](https://gohugo.io/configuration/services/)。
+参见[配置服务](/docs/hugo/configuration/30-services/)。
 
 例如，要使用 Hugo 内置的 Google Analytics 模板，你必须添加一个 [Google 标签 ID](https://support.google.com/tagmanager/answer/12326985?hl=en)：
 
@@ -60,7 +60,7 @@ services:
 
 ## 隐私
 
-参见[配置隐私](https://gohugo.io/configuration/privacy/)。
+参见[配置隐私](/docs/hugo/configuration/23-privacy/)。
 
 例如，禁用内置的 `youtube` 短代码：
 

@@ -6,7 +6,7 @@ weight: 45
 
 # 函数
 
-Hugo 的模板函数按命名空间分组。函数在[模板动作](https://gohugo.io/quick-reference/glossary/#template-action)中使用，接受一个或多个参数并返回一个值；与[方法](https://gohugo.io/quick-reference/glossary/#method)不同，函数不依附于某个对象。
+Hugo 的模板函数按命名空间分组。函数在[模板动作](/docs/hugo/quick-reference/05-glossary/#template-action)中使用，接受一个或多个参数并返回一个值；与[方法](/docs/hugo/quick-reference/05-glossary/#method)不同，函数不依附于某个对象。
 
 调用函数时可以直接使用完整名称 `strings.Count`，也可以使用别名 `count`：
 

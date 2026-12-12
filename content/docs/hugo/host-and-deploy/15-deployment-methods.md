@@ -11,7 +11,7 @@ weight: 15
 
 ## 推送到 Git 仓库
 
-把源码推送到 Git 仓库，托管平台会在你每次推送时构建并部署站点。如果你使用 Git、并且希望在无需管理服务器的情况下获得 [CI/CD](https://gohugo.io/quick-reference/glossary/#cicd)，请选择这种方式。请按你的托管平台的指南操作：
+把源码推送到 Git 仓库，托管平台会在你每次推送时构建并部署站点。如果你使用 Git、并且希望在无需管理服务器的情况下获得 [CI/CD](/docs/hugo/quick-reference/05-glossary/#cicd)，请选择这种方式。请按你的托管平台的指南操作：
 
 - [AWS Amplify](01-deploy-to-aws-amplify/)
 - [Azure Static Web Apps](02-deploy-to-azure-static-web-apps/)

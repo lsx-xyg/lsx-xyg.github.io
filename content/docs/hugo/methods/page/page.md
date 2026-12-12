@@ -20,7 +20,7 @@ layouts/\_shortcodes/foo.html
 {{ partial "my-partial.html" . }}
 ```
 
-当*短代码*模板调用 *partial* 模板时，它会传递当前[上下文](https://gohugo.io/quick-reference/glossary/#context)（圆点）。上下文包含 `Page`、`Params`、`Inner` 和 `Name` 等标识符。
+当*短代码*模板调用 *partial* 模板时，它会传递当前[上下文](/docs/hugo/quick-reference/05-glossary/#context)（圆点）。上下文包含 `Page`、`Params`、`Inner` 和 `Name` 等标识符。
 
 layouts/page.html
 

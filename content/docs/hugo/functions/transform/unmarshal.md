@@ -18,7 +18,7 @@ weight: 13
 
 ## 用法
 
-`transform.Unmarshal` 函数返回从 CSV、JSON、TOML、YAML 或 XML 格式的序列化数据解析得到的映射或切片。`INPUT` 可以是字符串，也可以是[资源](https://gohugo.io/quick-reference/glossary/#resource)。
+`transform.Unmarshal` 函数返回从 CSV、JSON、TOML、YAML 或 XML 格式的序列化数据解析得到的映射或切片。`INPUT` 可以是字符串，也可以是[资源](/docs/hugo/quick-reference/05-glossary/#resource)。
 
 返回类型取决于格式和数据：解析对象返回映射，解析数组返回切片，解析 CSV 数据返回由行组成的切片（详见[处理 CSV](#处理-csv)）。
 
@@ -62,7 +62,7 @@ author: Victor Hugo
 
 ### 全局资源
 
-全局资源是[统一文件系统](https://gohugo.io/quick-reference/glossary/#unified-file-system)中 `assets` 目录下的文件。
+全局资源是[统一文件系统](/docs/hugo/quick-reference/05-glossary/#unified-file-system)中 `assets` 目录下的文件。
 
 ```
 assets/
@@ -88,7 +88,7 @@ assets/
 
 ### 页面资源
 
-页面资源是[页面包](https://gohugo.io/content-management/organization/#page-bundles)内的文件。
+页面资源是[页面包](/docs/hugo/content-management/04-organization/#page-bundles)内的文件。
 
 ```
 content/
@@ -222,7 +222,7 @@ content/
 {{ end }}
 ```
 
-要把某个值按数字比较，请先用 [`cast.ToInt`](https://gohugo.io/functions/cast/toint/) 或 [`cast.ToFloat`](https://gohugo.io/functions/cast/tofloat/) 函数转换。下面列出年龄大于五岁的宠物：
+要把某个值按数字比较，请先用 [`cast.ToInt`](/docs/hugo/functions/cast/toint/) 或 [`cast.ToFloat`](/docs/hugo/functions/cast/tofloat/) 函数转换。下面列出年龄大于五岁的宠物：
 
 ```
 {{ range $data }}

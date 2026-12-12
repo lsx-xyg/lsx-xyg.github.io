@@ -12,7 +12,7 @@ title: "Position"
 返回值
 :   text.Position
 
-`Position` 方法返回一个 [`text.Position`](https://gohugo.io/quick-reference/data-types/#source-position) 对象，包含调用短代码的文件名、行号和列号。`text.Position` 对象有自己的方法，你可以更改 Hugo 打印它的方式。
+`Position` 方法返回一个 [`text.Position`](/docs/hugo/quick-reference/01-data-types/#source-position) 对象，包含调用短代码的文件名、行号和列号。`text.Position` 对象有自己的方法，你可以更改 Hugo 打印它的方式。
 
 计算位置可能开销较大，因此只在记录错误或警告时调用此方法。例如，如果你的短代码需要 “greeting” 参数：
 

@@ -12,7 +12,7 @@ title: "Lastmod"
 返回值
 :   time.Time
 
-`Site` 对象上的 `Lastmod` 方法返回一个 [`time.Time`](https://gohugo.io/quick-reference/data-types/#dates-and-times) 值。可将其与时间[函数](https://gohugo.io/functions/time/)和[方法](https://gohugo.io/methods/time/)一起使用。例如：
+`Site` 对象上的 `Lastmod` 方法返回一个 [`time.Time`](/docs/hugo/quick-reference/01-data-types/#dates-and-times) 值。可将其与时间[函数](/docs/hugo/functions/time/)和[方法](/docs/hugo/methods/time/)一起使用。例如：
 
 ```
 {{ site.Lastmod | time.Format ":date_long" }} → January 31, 2024

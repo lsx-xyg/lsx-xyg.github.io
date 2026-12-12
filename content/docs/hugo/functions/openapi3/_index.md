@@ -8,7 +8,7 @@ weight: 30
 
 把 OpenAPI 描述反序列化为可查询的对象。
 
-本组共 1 个函数。官方同组函数另见 [Hugo 文档 functions/openapi3](https://gohugo.io/functions/openapi3/)。
+本组共 1 个函数。官方同组函数另见 [Hugo 文档 functions/openapi3](/docs/hugo/functions/openapi3/)。
 
 | 函数 |
 | --- |

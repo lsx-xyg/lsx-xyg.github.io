@@ -9,19 +9,19 @@ Hugo 渲染钩子简介。
 
 在把 Markdown 渲染为 HTML 时，渲染钩子会覆盖这一转换过程。每个渲染钩子都是一个模板，负责渲染一种类型的 Markdown 元素：
 
-- [块引用](https://gohugo.io/render-hooks/blockquotes/)
-- [代码块](https://gohugo.io/render-hooks/code-blocks/)
-- [标题](https://gohugo.io/render-hooks/headings/)
-- [图片](https://gohugo.io/render-hooks/images/)
-- [链接](https://gohugo.io/render-hooks/links/)
-- [Passthrough 元素](https://gohugo.io/render-hooks/passthrough/)
-- [表格](https://gohugo.io/render-hooks/tables/)
+- [块引用](/docs/hugo/render-hooks/02-blockquotes/)
+- [代码块](/docs/hugo/render-hooks/03-code-blocks/)
+- [标题](/docs/hugo/render-hooks/04-headings/)
+- [图片](/docs/hugo/render-hooks/05-images/)
+- [链接](/docs/hugo/render-hooks/06-links/)
+- [Passthrough 元素](/docs/hugo/render-hooks/07-passthrough/)
+- [表格](/docs/hugo/render-hooks/08-tables/)
 
-Hugo 支持多种[内容格式](https://gohugo.io/content-management/formats/)，包括 Markdown、HTML、AsciiDoc、Emacs Org Mode、Pandoc 和 reStructuredText。渲染钩子只适用于 Markdown。
+Hugo 支持多种[内容格式](/docs/hugo/content-management/02-formats/)，包括 Markdown、HTML、AsciiDoc、Emacs Org Mode、Pandoc 和 reStructuredText。渲染钩子只适用于 Markdown。
 
 ## 渲染钩子的工作原理
 
-当 Hugo 把 Markdown 渲染为 HTML 时，它会按照 [CommonMark](https://spec.commonmark.org/current/) 规范和启用的扩展来转换每个元素。当它找到某个元素类型的渲染钩子模板时，Hugo 会改为执行该模板，并把该元素的各个组成部分传入模板[上下文](https://gohugo.io/quick-reference/glossary/#context)。
+当 Hugo 把 Markdown 渲染为 HTML 时，它会按照 [CommonMark](https://spec.commonmark.org/current/) 规范和启用的扩展来转换每个元素。当它找到某个元素类型的渲染钩子模板时，Hugo 会改为执行该模板，并把该元素的各个组成部分传入模板[上下文](/docs/hugo/quick-reference/05-glossary/#context)。
 
 例如，考虑如下 Markdown：
 
@@ -65,13 +65,13 @@ layouts/
     └── render-table.html
 ```
 
-Hugo 使用[模板查找顺序](https://gohugo.io/templates/lookup-order/)选择渲染钩子模板，方式与选择其它模板相同。这使你能为不同的章节、语言和[输出格式](https://gohugo.io/quick-reference/glossary/#output-format)创建不同的渲染钩子。例如，当你把内容同时渲染为 HTML 和 RSS 时，`render-link.html` 模板渲染 HTML 输出中的链接，而 `render-link.rss.xml` 模板渲染 RSS 订阅源中的链接。
+Hugo 使用[模板查找顺序](/docs/hugo/templates/02-lookup-order/)选择渲染钩子模板，方式与选择其它模板相同。这使你能为不同的章节、语言和[输出格式](/docs/hugo/quick-reference/05-glossary/#output-format)创建不同的渲染钩子。例如，当你把内容同时渲染为 HTML 和 RSS 时，`render-link.html` 模板渲染 HTML 输出中的链接，而 `render-link.rss.xml` 模板渲染 RSS 订阅源中的链接。
 
 某些渲染钩子还接受文件名中的类型，例如用于 Mermaid 代码块的 `render-codeblock-mermaid.html`，或用于警告的 `render-blockquote-alert.html`。每个渲染钩子的页面都会描述适用于它的类型。
 
 ## 嵌套页面
 
-每个渲染钩子在其上下文中都会收到两个对页面的引用：`Page` 和 `PageInner`。在大多数情况下，两者都指向被渲染的页面。当某个短代码使用 [`RenderShortcodes`](https://gohugo.io/methods/page/rendershortcodes/) 方法插入另一个页面的内容时，两者会有区别。
+每个渲染钩子在其上下文中都会收到两个对页面的引用：`Page` 和 `PageInner`。在大多数情况下，两者都指向被渲染的页面。当某个短代码使用 [`RenderShortcodes`](/docs/hugo/methods/page/rendershortcodes/) 方法插入另一个页面的内容时，两者会有区别。
 
 例如，这个短代码由多个内容文件组合成一个页面，同时为脚注和目录保留单一上下文：
 
@@ -89,7 +89,7 @@ layouts/\_shortcodes/include.html
 {{ end }}
 ```
 
-用[Markdown 记法](https://gohugo.io/content-management/shortcodes/#notation)在 Markdown 中调用该短代码：
+用[Markdown 记法](/docs/hugo/content-management/07-shortcodes/#notation)在 Markdown 中调用该短代码：
 
 content/posts/post-1.md
 
@@ -102,6 +102,6 @@ content/posts/post-1.md
 - 调用 `Page` 时得到 `/posts/post-1`
 - 调用 `PageInner` 时得到 `/posts/post-2`
 
-使用 `PageInner` 相对于嵌套页面来解析链接和[页面资源](https://gohugo.io/quick-reference/glossary/#page-resource)。当没有嵌套页面时，`PageInner` 返回与 `Page` 相同的值。例如，Hugo 的[内置链接渲染钩子](https://github.com/gohugoio/hugo/blob/master/tpl/tplimpl/embedded/templates/_markup/render-link.html)和[内置图片渲染钩子](https://github.com/gohugoio/hugo/blob/master/tpl/tplimpl/embedded/templates/_markup/render-image.html)都使用 `PageInner` 来解析 Markdown 链接和图片的目标地址。
+使用 `PageInner` 相对于嵌套页面来解析链接和[页面资源](/docs/hugo/quick-reference/05-glossary/#page-resource)。当没有嵌套页面时，`PageInner` 返回与 `Page` 相同的值。例如，Hugo 的[内置链接渲染钩子](https://github.com/gohugoio/hugo/blob/master/tpl/tplimpl/embedded/templates/_markup/render-link.html)和[内置图片渲染钩子](https://github.com/gohugoio/hugo/blob/master/tpl/tplimpl/embedded/templates/_markup/render-image.html)都使用 `PageInner` 来解析 Markdown 链接和图片的目标地址。
 
 只有当某个短代码调用 `RenderShortcodes` 方法，并且你用 Markdown 记法调用该短代码时，`PageInner` 才与 `Page` 不同。

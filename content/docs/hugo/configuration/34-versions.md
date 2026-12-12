@@ -71,17 +71,17 @@ defaultContentVersionInSubdir = false
 ```
 
 `defaultContentVersion`
-:   （`string`）项目的[默认版本](https://gohugo.io/quick-reference/glossary/#default-version)。当定义了一个或多个版本时，此值必须匹配某个已定义的版本名称。
+:   （`string`）项目的[默认版本](/docs/hugo/quick-reference/05-glossary/#default-version)。当定义了一个或多个版本时，此值必须匹配某个已定义的版本名称。
 
 `defaultContentVersionInSubdir`
-:   （`bool`）是否把默认内容版本发布到与 [`defaultContentVersion`](https://gohugo.io/configuration/versions/#defaultcontentversion) 匹配的子目录中。默认为 `false`。
+:   （`bool`）是否把默认内容版本发布到与 [`defaultContentVersion`](/docs/hugo/configuration/34-versions/#defaultcontentversion) 匹配的子目录中。默认为 `false`。
 
 ## 版本设置
 
 用以下设置定义 Hugo 如何排列版本。
 
 `weight`
-:   （`int`）版本[权重](https://gohugo.io/quick-reference/glossary/#weight)。当设置为非零值时，这是该版本的主要排序标准。
+:   （`int`）版本[权重](/docs/hugo/quick-reference/05-glossary/#weight)。当设置为非零值时，这是该版本的主要排序标准。
 
 ## 排序顺序
 

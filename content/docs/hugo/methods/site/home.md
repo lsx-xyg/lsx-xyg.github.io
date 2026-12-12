@@ -18,7 +18,7 @@ title: "Home"
 {{ site.GetPage "/" }}
 ```
 
-因为它返回一个 `Page` 对象，你可以通过链式调用任何可用的[页面方法](https://gohugo.io/methods/page/)。例如：
+因为它返回一个 `Page` 对象，你可以通过链式调用任何可用的[页面方法](/docs/hugo/methods/page/)。例如：
 
 ```
 {{ site.Home.Store.Set "greeting" "Hello" }}

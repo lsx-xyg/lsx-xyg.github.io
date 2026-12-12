@@ -14,11 +14,11 @@ title: "Paginate"
 
 分页是把列表页拆分为两个或更多分页器的过程，每个分页器包含页面集合的一个子集以及指向其他分页器的导航链接。
 
-默认情况下，每个分页器上的元素数量由你的[项目配置](https://gohugo.io/configuration/pagination/)决定。默认为 `10`。调用 `Paginate` 方法时提供第二个参数（一个整数）可覆盖该值。
+默认情况下，每个分页器上的元素数量由你的[项目配置](/docs/hugo/configuration/20-pagination/)决定。默认为 `10`。调用 `Paginate` 方法时提供第二个参数（一个整数）可覆盖该值。
 
 `Page` 对象上也有 `Paginator` 方法，但它既不能过滤也不能排序页面集合。`Paginate` 方法更灵活。
 
-你可以在[首页](https://gohugo.io/templates/types/#home)、[section](https://gohugo.io/templates/types/#section)、[分类法](https://gohugo.io/templates/types/#taxonomy)和[术语](https://gohugo.io/templates/types/#term)模板中调用分页。
+你可以在[首页](/docs/hugo/templates/03-types/#home)、[section](/docs/hugo/templates/03-types/#section)、[分类法](/docs/hugo/templates/03-types/#taxonomy)和[术语](/docs/hugo/templates/03-types/#term)模板中调用分页。
 
 layouts/section.html
 

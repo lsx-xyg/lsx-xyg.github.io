@@ -8,7 +8,7 @@ weight: 12
 
 判断值的类型：映射、切片、页面、站点、资源与图像能力。
 
-本组共 8 个函数。官方同组函数另见 [Hugo 文档 functions/reflect](https://gohugo.io/functions/reflect/)。
+本组共 8 个函数。官方同组函数另见 [Hugo 文档 functions/reflect](/docs/hugo/functions/reflect/)。
 
 | 函数 |
 | --- |

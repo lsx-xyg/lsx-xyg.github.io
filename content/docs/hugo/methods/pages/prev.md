@@ -16,10 +16,10 @@ Hugo 按以下排序层级对页面集合排序，从而确定*下一页*和*上
 
 | 字段 | 优先级 | 排序方向 |
 | --- | --- | --- |
-| [`weight`](https://gohugo.io/content-management/front-matter/#weight) | 1 | 降序 |
-| [`date`](https://gohugo.io/content-management/front-matter/#date) | 2 | 降序 |
-| [`linkTitle`](https://gohugo.io/content-management/front-matter/#linktitle) | 3 | 降序 |
-| [`path`](https://gohugo.io/methods/page/path/) | 4 | 降序 |
+| [`weight`](/docs/hugo/content-management/03-front-matter/#weight) | 1 | 降序 |
+| [`date`](/docs/hugo/content-management/03-front-matter/#date) | 2 | 降序 |
+| [`linkTitle`](/docs/hugo/content-management/03-front-matter/#linktitle) | 3 | 降序 |
+| [`path`](/docs/hugo/methods/page/path/) | 4 | 降序 |
 
 用于确定*下一页*和*上一页*的已排序页面集合独立于其他页面集合，这可能导致意外行为。
 
@@ -64,7 +64,7 @@ layouts/page.html
 - `Prev` 方法指向 page-3
 - `Next` 方法指向 page-1
 
-要反转*下一页*和*上一页*的含义，可以把 [`Reverse`](https://gohugo.io/methods/pages/reverse/) 方法链接到页面集合定义：
+要反转*下一页*和*上一页*的含义，可以把 [`Reverse`](/docs/hugo/methods/pages/reverse/) 方法链接到页面集合定义：
 
 layouts/page.html
 
@@ -80,4 +80,4 @@ layouts/page.html
 {{ end }}
 ```
 
-如果你还需要页面在集合中的位置，请改用 [`IndexOf`](https://gohugo.io/methods/pages/indexof/) 方法。例如，用它在上一下和一下一链接旁渲染“第 2 篇，共 3 篇”。
+如果你还需要页面在集合中的位置，请改用 [`IndexOf`](/docs/hugo/methods/pages/indexof/) 方法。例如，用它在上一下和一下一链接旁渲染“第 2 篇，共 3 篇”。

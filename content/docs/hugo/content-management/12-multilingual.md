@@ -9,13 +9,13 @@ weight: 12
 
 ## 配置
 
-参见[配置语言](https://gohugo.io/configuration/languages/)。
+参见[配置语言](/docs/hugo/configuration/11-languages/)。
 
 ## 翻译内容
 
 管理内容译文有两种方式：按文件名或用目录。两者都会为每页分配一种语言。
 
-Hugo 通过页面的翻译键（translation key）把各篇译文关联起来。翻译键是 front matter 中 [`translationKey`](https://gohugo.io/content-management/front-matter/#translationkey) 字段的值（如已设置），否则是页面的[逻辑路径](https://gohugo.io/quick-reference/glossary/#logical-path)。逻辑路径不包含语言，因此逻辑路径相同的不同语言页面互为译文。要关联逻辑路径不同的译文，请设置 `translationKey` 字段，参见[绕过默认关联](https://gohugo.io/content-management/multilingual/#bypassing-default-linking)。
+Hugo 通过页面的翻译键（translation key）把各篇译文关联起来。翻译键是 front matter 中 [`translationKey`](/docs/hugo/content-management/03-front-matter/#translationkey) 字段的值（如已设置），否则是页面的[逻辑路径](/docs/hugo/quick-reference/05-glossary/#logical-path)。逻辑路径不包含语言，因此逻辑路径相同的不同语言页面互为译文。要关联逻辑路径不同的译文，请设置 `translationKey` 字段，参见[绕过默认关联](/docs/hugo/content-management/12-multilingual/#bypassing-default-linking)。
 
 ### 按文件名翻译
 
@@ -153,7 +153,7 @@ translationKey = 'about'
 
 默认情况下，逻辑路径相同的译文除了语言前缀外，URL 相同。
 
-要本地化 URL，在 front matter 中设置 [`slug`](https://gohugo.io/content-management/urls/#slug) 或 [`url`](https://gohugo.io/content-management/urls/#url)。
+要本地化 URL，在 front matter 中设置 [`slug`](/docs/hugo/content-management/13-urls/#slug) 或 [`url`](/docs/hugo/content-management/13-urls/#url)。
 
 例如，法语译文可以有自己的本地化 slug。
 
@@ -238,9 +238,9 @@ content/products/electronics/tv.fr.md     → https://example.org/fr/produits/el
 
 ### 页面包
 
-Hugo 为[页面资源](https://gohugo.io/quick-reference/glossary/#page-resource)分配语言的方式与为页面分配语言的方式相同：按文件名（如 `header.fr.jpg`）或按内容目录（如 `french/about/header.jpg`）。文件名中没有语言键的页面资源属于所有语言。
+Hugo 为[页面资源](/docs/hugo/quick-reference/05-glossary/#page-resource)分配语言的方式与为页面分配语言的方式相同：按文件名（如 `header.fr.jpg`）或按内容目录（如 `french/about/header.jpg`）。文件名中没有语言键的页面资源属于所有语言。
 
-为避免重复文件，[页面包](https://gohugo.io/quick-reference/glossary/#page-bundle)还包含其译文页面包中的页面资源，内容文件（如 Markdown 文件）除外。例如，给定以下内容：
+为避免重复文件，[页面包](/docs/hugo/quick-reference/05-glossary/#page-bundle)还包含其译文页面包中的页面资源，内容文件（如 Markdown 文件）除外。例如，给定以下内容：
 
 ```
 content/
@@ -258,7 +258,7 @@ content/
 
 ## 字符串翻译
 
-参见 [`lang.Translate`](https://gohugo.io/functions/lang/translate/) 函数。
+参见 [`lang.Translate`](/docs/hugo/functions/lang/translate/) 函数。
 
 ## 本地化
 
@@ -369,7 +369,7 @@ date = 2021-11-03T12:34:56+01:00
 | Français | mercredi 3 novembre 2021 |
 | Deutsch | Mittwoch, 3. November 2021 |
 
-详情参见 [`time.Format`](https://gohugo.io/functions/time/format/)。
+详情参见 [`time.Format`](/docs/hugo/functions/time/format/)。
 
 ### 货币
 
@@ -387,7 +387,7 @@ date = 2021-11-03T12:34:56+01:00
 | Français | 512,50 $US |
 | Deutsch | 512,50 $ |
 
-详情参见 [lang.FormatCurrency](https://gohugo.io/functions/lang/formatcurrency/) 和 [lang.FormatAccounting](https://gohugo.io/functions/lang/formataccounting/)。
+详情参见 [lang.FormatCurrency](/docs/hugo/functions/lang/formatcurrency/) 和 [lang.FormatAccounting](/docs/hugo/functions/lang/formataccounting/)。
 
 ### 数字
 
@@ -405,7 +405,7 @@ date = 2021-11-03T12:34:56+01:00
 | Français | 512,50 |
 | Deutsch | 512,50 |
 
-详情参见 [lang.FormatNumber](https://gohugo.io/functions/lang/formatnumber/) 和 [lang.FormatNumberCustom](https://gohugo.io/functions/lang/formatnumbercustom/)。
+详情参见 [lang.FormatNumber](/docs/hugo/functions/lang/formatnumber/) 和 [lang.FormatNumberCustom](/docs/hugo/functions/lang/formatnumbercustom/)。
 
 ### 百分比
 
@@ -423,15 +423,15 @@ date = 2021-11-03T12:34:56+01:00
 | Français | 512,50 % |
 | Deutsch | 512,50 % |
 
-详情参见 [lang.FormatPercent](https://gohugo.io/functions/lang/formatpercent/)。
+详情参见 [lang.FormatPercent](/docs/hugo/functions/lang/formatpercent/)。
 
 ## 菜单
 
 菜单项的本地化取决于你如何定义它们：
 
-- 当你用 section 页面菜单[自动定义](https://gohugo.io/content-management/menus/#define-automatically)菜单项时，必须用翻译表来本地化每一项。
-- 当你在 [front matter](https://gohugo.io/content-management/menus/#define-in-front-matter) 中定义菜单项时，它们已基于 front matter 本身完成本地化。如果 front matter 中的值不够，用翻译表来本地化每一项。
-- 当你在[项目配置](https://gohugo.io/content-management/menus/#define-in-project-configuration)中定义菜单项时，必须在每个语言键下创建特定于语言的菜单项。如果菜单项名称不够，用翻译表来本地化每一项。
+- 当你用 section 页面菜单[自动定义](/docs/hugo/content-management/11-menus/#define-automatically)菜单项时，必须用翻译表来本地化每一项。
+- 当你在 [front matter](/docs/hugo/content-management/11-menus/#define-in-front-matter) 中定义菜单项时，它们已基于 front matter 本身完成本地化。如果 front matter 中的值不够，用翻译表来本地化每一项。
+- 当你在[项目配置](/docs/hugo/content-management/11-menus/#define-in-project-configuration)中定义菜单项时，必须在每个语言键下创建特定于语言的菜单项。如果菜单项名称不够，用翻译表来本地化每一项。
 
 ### 特定于语言的菜单
 
@@ -554,7 +554,7 @@ languages:
 
 #### 配置目录
 
-对于更复杂的菜单结构，创建一个[配置目录](https://gohugo.io/configuration/introduction/#configuration-directory)，把菜单项拆分到多个文件中，每种语言一个文件。例如：
+对于更复杂的菜单结构，创建一个[配置目录](/docs/hugo/configuration/01-introduction/#configuration-directory)，把菜单项拆分到多个文件中，每种语言一个文件。例如：
 
 ```
 config/
@@ -658,7 +658,7 @@ main:
 
 ### 使用翻译表
 
-在渲染每个菜单项中显示的文本时，[示例菜单模板](https://gohugo.io/templates/menu/#example)会这样做：
+在渲染每个菜单项中显示的文本时，[示例菜单模板](/docs/hugo/templates/07-menu/#example)会这样做：
 
 ```
 {{ or (T .Identifier) .Name | safeHTML }}
@@ -668,8 +668,8 @@ main:
 
 `identifier` 取决于你如何定义菜单项：
 
-- 如果你用 section 页面菜单[自动定义](https://gohugo.io/content-management/menus/#define-automatically)菜单项，`identifier` 就是页面的 `.Section`。
-- 如果你在[项目配置](https://gohugo.io/content-management/menus/#define-in-project-configuration)或 [front matter](https://gohugo.io/content-management/menus/#define-in-front-matter) 中定义菜单项，把 `identifier` 属性设为想要的值。
+- 如果你用 section 页面菜单[自动定义](/docs/hugo/content-management/11-menus/#define-automatically)菜单项，`identifier` 就是页面的 `.Section`。
+- 如果你在[项目配置](/docs/hugo/content-management/11-menus/#define-in-project-configuration)或 [front matter](/docs/hugo/content-management/11-menus/#define-in-front-matter) 中定义菜单项，把 `identifier` 属性设为想要的值。
 
 例如，如果你在项目配置中定义菜单项：
 
@@ -760,11 +760,11 @@ services = 'Leistungen'
 
 如果某个字符串没有当前语言的译文，Hugo 会使用默认语言的值。如果没有设置默认值，会显示空字符串。
 
-翻译 Hugo 站点时，有一个缺失译文的可视化指示器会很有帮助。[`enableMissingTranslationPlaceholders`](https://gohugo.io/configuration/all/#enablemissingtranslationplaceholders) 配置设置会用占位符 `[i18n] identifier` 标记所有未翻译的字符串，其中 `identifier` 是缺失译文的 id。
+翻译 Hugo 站点时，有一个缺失译文的可视化指示器会很有帮助。[`enableMissingTranslationPlaceholders`](/docs/hugo/configuration/02-all/#enablemissingtranslationplaceholders) 配置设置会用占位符 `[i18n] identifier` 标记所有未翻译的字符串，其中 `identifier` 是缺失译文的 id。
 
 Hugo 会用这些缺失译文占位符生成你的网站。这可能不适合生产环境。
 
-要用其他语言的页面填充缺失的内容译文，用 [`lang.Merge`](https://gohugo.io/functions/lang/merge/) 函数。
+要用其他语言的页面填充缺失的内容译文，用 [`lang.Merge`](/docs/hugo/functions/lang/merge/) 函数。
 
 要查找缺失的翻译字符串，用 `--printI18nWarnings` 标志运行 Hugo：
 
@@ -778,7 +778,7 @@ i18n|MISSING_TRANSLATION|en|wordCount
 要在主题中支持多语言模式，模板中的 URL 需要考虑一些事项。如果有不止一种语言，URL 必须满足以下条件：
 
 - 来自内置的 `.Permalink` 或 `.RelPermalink`
-- 用 [`urls.RelLangURL`](https://gohugo.io/functions/urls/rellangurl/) 或 [`urls.AbsLangURL`](https://gohugo.io/functions/urls/abslangurl/) 函数构造，或以 `{{ .LanguagePrefix }}` 为前缀
+- 用 [`urls.RelLangURL`](/docs/hugo/functions/urls/rellangurl/) 或 [`urls.AbsLangURL`](/docs/hugo/functions/urls/abslangurl/) 函数构造，或以 `{{ .LanguagePrefix }}` 为前缀
 
 如果定义了不止一种语言，`LanguagePrefix` 方法返回 `/en`（或当前语言对应的前缀）。如果未启用，它返回空字符串（因此对于单语言 Hugo 站点无害）。
 

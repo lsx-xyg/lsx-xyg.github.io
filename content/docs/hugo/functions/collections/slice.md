@@ -18,7 +18,7 @@ weight: 22
 
 ## 用法
 
-`collections.Slice` 函数根据给定值创建[切片](https://gohugo.io/quick-reference/glossary/#slice)。值可以是任意数据类型，同一个切片中可以混用多种数据类型。不传参数调用函数可创建空切片。
+`collections.Slice` 函数根据给定值创建[切片](/docs/hugo/quick-reference/05-glossary/#slice)。值可以是任意数据类型，同一个切片中可以混用多种数据类型。不传参数调用函数可创建空切片。
 
 ## 示例
 

@@ -15,7 +15,7 @@ weight: 6
 
 ## 用法
 
-`hugo.Environment` 函数返回当前运行的[环境](https://gohugo.io/quick-reference/glossary/#environment)。可用 `--environment` 命令行参数或 `HUGO_ENVIRONMENT` 环境变量设置环境；两者都设置时，以命令行参数为准。两者都不设置时，运行 `hugo server` 命令的环境为 `development`，其他情况为 `production`。
+`hugo.Environment` 函数返回当前运行的[环境](/docs/hugo/quick-reference/05-glossary/#environment)。可用 `--environment` 命令行参数或 `HUGO_ENVIRONMENT` 环境变量设置环境；两者都设置时，以命令行参数为准。两者都不设置时，运行 `hugo server` 命令的环境为 `development`，其他情况为 `production`。
 
 下表列出各命令下函数返回的环境：
 

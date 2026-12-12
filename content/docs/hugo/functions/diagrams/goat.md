@@ -17,7 +17,7 @@ weight: 1
 
 `diagrams.Goat` 函数用给定的 [GoAT](https://github.com/bep/goat) 标记创建 `SVGDiagram` 对象。
 
-Hugo 在 Markdown 中通过[内嵌代码块渲染钩子](https://github.com/gohugoio/hugo/blob/master/tpl/tplimpl/embedded/templates/_markup/render-codeblock-goat.html)渲染 GoAT 图表，详见[图表](https://gohugo.io/content-management/diagrams/)。要自定义渲染方式，可在自己的[代码块渲染钩子](https://gohugo.io/render-hooks/code-blocks/)中调用该函数。
+Hugo 在 Markdown 中通过[内嵌代码块渲染钩子](https://github.com/gohugoio/hugo/blob/master/tpl/tplimpl/embedded/templates/_markup/render-codeblock-goat.html)渲染 GoAT 图表，详见[图表](/docs/hugo/content-management/17-diagrams/)。要自定义渲染方式，可在自己的[代码块渲染钩子](/docs/hugo/render-hooks/03-code-blocks/)中调用该函数。
 
 `SVGDiagram` 对象上有下列方法：
 

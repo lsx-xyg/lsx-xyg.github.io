@@ -44,7 +44,7 @@ title = 'About us'
 {{ .Title }} → About us
 ```
 
-当页面并非由文件支撑时，`Title` 方法的返回值取决于页面[类型](https://gohugo.io/quick-reference/glossary/#kind)。
+当页面并非由文件支撑时，`Title` 方法的返回值取决于页面[类型](/docs/hugo/quick-reference/05-glossary/#kind)。
 
 | 页面类型 | 页面非文件支撑时的标题 |
 | --- | --- |
@@ -104,4 +104,4 @@ titleCaseStyle = 'firstupper'
 }
 ```
 
-参见[详情](https://gohugo.io/configuration/all/#title-case-style)。
+参见[详情](/docs/hugo/configuration/02-all/#title-case-style)。

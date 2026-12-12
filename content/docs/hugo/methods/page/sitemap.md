@@ -12,7 +12,7 @@ title: "Sitemap"
 返回值
 :   config.SitemapConfig
 
-对 `Page` 对象上 `Sitemap` 方法的访问仅限于[站点地图模板](https://gohugo.io/templates/sitemap/)。
+对 `Page` 对象上 `Sitemap` 方法的访问仅限于[站点地图模板](/docs/hugo/templates/05-sitemap/)。
 
 ## 方法
 

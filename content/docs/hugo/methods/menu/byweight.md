@@ -12,7 +12,7 @@ title: "ByWeight"
 返回值
 :   navigation.Menu
 
-`ByWeight` 方法返回给定菜单，其条目先按[`weight`](https://gohugo.io/quick-reference/glossary/#weight)排序，再按 `name`，最后按 `identifier`。这是默认排序顺序。
+`ByWeight` 方法返回给定菜单，其条目先按[`weight`](/docs/hugo/quick-reference/05-glossary/#weight)排序，再按 `name`，最后按 `identifier`。这是默认排序顺序。
 
 考虑这个菜单定义：
 
@@ -109,7 +109,7 @@ Hugo 渲染结果为：
 
 在上面的菜单定义中，注意只有当两个或更多菜单条目同名时，或当使用翻译表本地化名称时，才需要 `identifier` 属性。
 
-你也可以使用 [`sort`](https://gohugo.io/functions/collections/sort/) 函数对菜单条目排序。例如，按 `weight` 降序排序：
+你也可以使用 [`sort`](/docs/hugo/functions/collections/sort/) 函数对菜单条目排序。例如，按 `weight` 降序排序：
 
 ```
 <ul>

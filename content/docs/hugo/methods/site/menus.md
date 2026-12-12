@@ -14,7 +14,7 @@ title: "Menus"
 
 `Site` 对象上的 `Menus` 方法返回菜单集合，其中每个菜单包含一个或多个条目，可以是扁平的或嵌套的。每个条目指向站点内的页面或外部资源。
 
-菜单可以通过多种方式定义和本地化。完整说明与示例请参见[菜单](https://gohugo.io/content-management/menus/)一节。
+菜单可以通过多种方式定义和本地化。完整说明与示例请参见[菜单](/docs/hugo/content-management/11-menus/)一节。
 
 一个站点可以有多个菜单。例如，一个主菜单和一个页脚菜单：
 
@@ -143,6 +143,6 @@ menus:
 </nav>
 ```
 
-你通常会用 *partial* 模板渲染菜单。由于活动菜单条目在每个页面上都不同，请使用 [`partial`](https://gohugo.io/functions/partials/include/) 函数调用模板。不要使用 [`partialCached`](https://gohugo.io/functions/partials/includecached/) 函数。
+你通常会用 *partial* 模板渲染菜单。由于活动菜单条目在每个页面上都不同，请使用 [`partial`](/docs/hugo/functions/partials/include/) 函数调用模板。不要使用 [`partialCached`](/docs/hugo/functions/partials/includecached/) 函数。
 
-上面的示例很简单。更多信息参见[菜单模板](https://gohugo.io/templates/menu/)一节。
+上面的示例很简单。更多信息参见[菜单模板](/docs/hugo/templates/07-menu/)一节。

@@ -26,7 +26,7 @@ weight: 2
 
 除此之外的值都是真值。
 
-若要按真假性设置默认值，请改用 [`or`](https://gohugo.io/functions/go-template/or/) 运算符。
+若要按真假性设置默认值，请改用 [`or`](/docs/hugo/functions/go-template/or/) 运算符。
 
 ## 示例
 

@@ -12,7 +12,7 @@ weight: 4
 
 ## 用法
 
-`continue` 语句停止最内层的 [`range`](https://gohugo.io/functions/go-template/range/) 迭代，并继续下一次迭代。若要停止当前迭代并跳过其余迭代，请使用 [`break`](https://gohugo.io/functions/go-template/break/) 语句。
+`continue` 语句停止最内层的 [`range`](/docs/hugo/functions/go-template/range/) 迭代，并继续下一次迭代。若要停止当前迭代并跳过其余迭代，请使用 [`break`](/docs/hugo/functions/go-template/break/) 语句。
 
 更多信息参见 Go 的 [`text/template`](https://pkg.go.dev/text/template) 文档。
 

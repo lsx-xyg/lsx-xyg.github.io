@@ -84,7 +84,7 @@ weight: 1
 
 ### 文件覆盖
 
-Hugo 的[查找顺序（lookup order）](https://gohugo.io/templates/lookup-order/)允许你通过在项目中创建同名文件来覆盖任意主题文件：
+Hugo 的[查找顺序（lookup order）](/docs/hugo/templates/02-lookup-order/)允许你通过在项目中创建同名文件来覆盖任意主题文件：
 
 - `layouts/`：覆盖模板和局部模板
 - `assets/`：覆盖 CSS 和 JavaScript

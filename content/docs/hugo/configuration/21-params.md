@@ -54,14 +54,14 @@ title = 'Project Documentation'
 }
 ```
 
-用 `Site` 对象上的 [`Params`](https://gohugo.io/methods/site/params/) 方法从模板中访问自定义参数：
+用 `Site` 对象上的 [`Params`](/docs/hugo/methods/site/params/) 方法从模板中访问自定义参数：
 
 ```
 {{ site.Params.subtitle }} → Reference, Tutorials, and Explanations
 {{ site.Params.contact.email }} → info@example.org
 ```
 
-键名应使用 camelCase 或 snake_case。虽然 TOML、YAML 和 JSON 允许 kebab-case 键，但它们不是有效的[标识符](https://gohugo.io/quick-reference/glossary/#identifier)，在[链接](https://gohugo.io/quick-reference/glossary/#chain)标识符时不能使用。
+键名应使用 camelCase 或 snake_case。虽然 TOML、YAML 和 JSON 允许 kebab-case 键，但它们不是有效的[标识符](/docs/hugo/quick-reference/05-glossary/#identifier)，在[链接](/docs/hugo/quick-reference/05-glossary/#chain)标识符时不能使用。
 
 例如，下面两种都可以：
 
@@ -183,7 +183,7 @@ defaultContentLanguage = 'en'
 
 ## 命名空间
 
-为防止命名冲突，[模块](https://gohugo.io/quick-reference/glossary/#module)开发者应为其模块特有的任何自定义参数设置命名空间。这适用于所有模块，包括[主题](https://gohugo.io/quick-reference/glossary/#theme)。
+为防止命名冲突，[模块](/docs/hugo/quick-reference/05-glossary/#module)开发者应为其模块特有的任何自定义参数设置命名空间。这适用于所有模块，包括[主题](/docs/hugo/quick-reference/05-glossary/#theme)。
 
 hugo.
 

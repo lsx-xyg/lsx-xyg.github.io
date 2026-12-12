@@ -15,12 +15,12 @@ weight: 8
 
 通过对 `home`、`section`、`taxonomy` 和 `term` 页面进行分页来改善可用性。
 
-与分页相关的最常见模板错误，是对一个给定的列表页多次调用分页。参见下面的[缓存](https://gohugo.io/templates/pagination/#caching)一节。
+与分页相关的最常见模板错误，是对一个给定的列表页多次调用分页。参见下面的[缓存](/docs/hugo/templates/08-pagination/#caching)一节。
 
 ## 术语
 
 paginate（分页）
-:   把一个[列表页](https://gohugo.io/quick-reference/glossary/#list-page)拆分成两个或更多子集。
+:   把一个[列表页](/docs/hugo/quick-reference/05-glossary/#list-page)拆分成两个或更多子集。
 
 pagination（分页处理）
 :   对列表页进行分页的过程。
@@ -33,14 +33,14 @@ paginator（分页器集合）
 
 ## 配置
 
-参见[配置分页](https://gohugo.io/configuration/pagination/)。
+参见[配置分页](/docs/hugo/configuration/20-pagination/)。
 
 ## 方法
 
 要对 `home`、`section`、`taxonomy` 或 `term` 页面分页，可在相应模板中的 `Page` 对象上调用以下任一方法：
 
-- [`Paginate`](https://gohugo.io/methods/page/paginate/)
-- [`Paginator`](https://gohugo.io/methods/page/paginator/)
+- [`Paginate`](/docs/hugo/methods/page/paginate/)
+- [`Paginator`](/docs/hugo/methods/page/paginator/)
 
 `Paginate` 方法更灵活，允许你：
 
@@ -97,7 +97,7 @@ paginator（分页器集合）
 
 ## 分组
 
-分页可与任何[分组方法](https://gohugo.io/quick-reference/page-collections/#group)一起使用。例如：
+分页可与任何[分组方法](/docs/hugo/quick-reference/07-page-collections/#group)一起使用。例如：
 
 ```
 {{ $pages := where site.RegularPages "Type" "posts" }}
@@ -133,55 +133,55 @@ paginator（分页器集合）
 {{ partial "pagination.html" (dict "page" . "format" "terse") }}
 ```
 
-要覆盖 Hugo 内置的分页模板，把[源代码](https://github.com/gohugoio/hugo/blob/master/tpl/tplimpl/embedded/templates/_partials/pagination.html)复制到 `layouts/_partials` 目录中同名文件里，然后用 [`partial`](https://gohugo.io/functions/partials/include/) 函数调用它：
+要覆盖 Hugo 内置的分页模板，把[源代码](https://github.com/gohugoio/hugo/blob/master/tpl/tplimpl/embedded/templates/_partials/pagination.html)复制到 `layouts/_partials` 目录中同名文件里，然后用 [`partial`](/docs/hugo/functions/partials/include/) 函数调用它：
 
 `{{ partial "pagination.html" . }}`
 
 可使用任意 `Pager` 方法创建自定义导航组件：
 
-[`First`](https://gohugo.io/methods/pager/first/)
+[`First`](/docs/hugo/methods/pager/first/)
 :   返回 pager 集合中的第一个 pager。
 
-[`HasNext`](https://gohugo.io/methods/pager/hasnext/)
+[`HasNext`](/docs/hugo/methods/pager/hasnext/)
 :   报告当前 pager 之后是否还有 pager。
 
-[`HasPrev`](https://gohugo.io/methods/pager/hasprev/)
+[`HasPrev`](/docs/hugo/methods/pager/hasprev/)
 :   报告当前 pager 之前是否还有 pager。
 
-[`Last`](https://gohugo.io/methods/pager/last/)
+[`Last`](/docs/hugo/methods/pager/last/)
 :   返回 pager 集合中的最后一个 pager。
 
-[`Next`](https://gohugo.io/methods/pager/next/)
+[`Next`](/docs/hugo/methods/pager/next/)
 :   返回 pager 集合中的下一个 pager。
 
-[`NumberOfElements`](https://gohugo.io/methods/pager/numberofelements/)
+[`NumberOfElements`](/docs/hugo/methods/pager/numberofelements/)
 :   返回当前 pager 中的页面数。
 
-[`PageGroups`](https://gohugo.io/methods/pager/pagegroups/)
+[`PageGroups`](/docs/hugo/methods/pager/pagegroups/)
 :   返回当前 pager 中的页面分组。
 
-[`PageNumber`](https://gohugo.io/methods/pager/pagenumber/)
+[`PageNumber`](/docs/hugo/methods/pager/pagenumber/)
 :   返回当前 pager 在 pager 集合中的编号。
 
-[`Pagers`](https://gohugo.io/methods/pager/pagers/)
+[`Pagers`](/docs/hugo/methods/pager/pagers/)
 :   返回 pager 集合。
 
-[`PagerSize`](https://gohugo.io/methods/pager/pagersize/)
+[`PagerSize`](/docs/hugo/methods/pager/pagersize/)
 :   返回每个 pager 的页面数。
 
-[`Pages`](https://gohugo.io/methods/pager/pages/)
+[`Pages`](/docs/hugo/methods/pager/pages/)
 :   返回当前 pager 中的页面。
 
-[`Prev`](https://gohugo.io/methods/pager/prev/)
+[`Prev`](/docs/hugo/methods/pager/prev/)
 :   返回 pager 集合中的上一个 pager。
 
-[`TotalNumberOfElements`](https://gohugo.io/methods/pager/totalnumberofelements/)
+[`TotalNumberOfElements`](/docs/hugo/methods/pager/totalnumberofelements/)
 :   返回 pager 集合中的页面总数。
 
-[`TotalPages`](https://gohugo.io/methods/pager/totalpages/)
+[`TotalPages`](/docs/hugo/methods/pager/totalpages/)
 :   返回 pager 集合中的 pager 数量。
 
-[`URL`](https://gohugo.io/methods/pager/url/)
+[`URL`](/docs/hugo/methods/pager/url/)
 :   返回当前 pager 相对于站点根目录的 URL。
 
 ## 结构

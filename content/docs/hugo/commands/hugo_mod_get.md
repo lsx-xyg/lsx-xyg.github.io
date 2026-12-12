@@ -44,7 +44,7 @@ hugo mod get -u ./... (recursive)
 
 注意，Hugo 始终会先解析项目配置中定义的组件，来源依次为：`_vendor` 目录（若未提供 –ignoreVendorPaths 标志）、Go Modules，以及 themes 目录内的文件夹。
 
-更多信息请参阅 <https://gohugo.io/hugo-modules/>。
+更多信息请参阅 </docs/hugo/hugo-modules/>。
 
 ```
 hugo mod get [flags] [args]
@@ -75,4 +75,4 @@ hugo mod get [flags] [args]
 
 ### 另请参见
 
-- [hugo mod](https://gohugo.io/commands/hugo_mod/) - 管理模块
+- [hugo mod](/docs/hugo/commands/hugo_mod/) - 管理模块

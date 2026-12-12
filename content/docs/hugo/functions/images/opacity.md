@@ -17,7 +17,7 @@ weight: 16
 
 `images.Opacity` 函数返回一个改变图像不透明度的图像滤镜。
 
-当目标格式支持透明度（例如 AVIF、PNG 或 WebP）时，本滤镜最有用。如果图像是其他格式，请把本滤镜与 [`images.Process`](https://gohugo.io/functions/images/process/) 滤镜组合使用，以转换为上述格式之一。
+当目标格式支持透明度（例如 AVIF、PNG 或 WebP）时，本滤镜最有用。如果图像是其他格式，请把本滤镜与 [`images.Process`](/docs/hugo/functions/images/process/) 滤镜组合使用，以转换为上述格式之一。
 
 ## 参数
 
@@ -30,7 +30,7 @@ weight: 16
 {{ $filter := images.Opacity 0.65 }}
 ```
 
-通过 [`images.Filter`](https://gohugo.io/functions/images/filter/) 函数应用滤镜：
+通过 [`images.Filter`](/docs/hugo/functions/images/filter/) 函数应用滤镜：
 
 ```
 {{ with resources.Get "images/original.jpg" }}
@@ -40,7 +40,7 @@ weight: 16
 {{ end }}
 ```
 
-通过 `Resource` 对象的 [`Filter`](https://gohugo.io/methods/resource/filter/) 方法应用滤镜：
+通过 `Resource` 对象的 [`Filter`](/docs/hugo/methods/resource/filter/) 方法应用滤镜：
 
 ```
 {{ with resources.Get "images/original.jpg" }}

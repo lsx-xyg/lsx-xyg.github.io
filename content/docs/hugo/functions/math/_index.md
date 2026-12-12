@@ -8,7 +8,7 @@ weight: 3
 
 算术、三角函数、取整、随机数、序列与统计计算。
 
-本组共 30 个函数。官方同组函数另见 [Hugo 文档 functions/math](https://gohugo.io/functions/math/)。
+本组共 30 个函数。官方同组函数另见 [Hugo 文档 functions/math](/docs/hugo/functions/math/)。
 
 | 函数 |
 | --- |

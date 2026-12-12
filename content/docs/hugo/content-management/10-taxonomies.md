@@ -112,7 +112,7 @@ title = 'Unbreakable'
 }
 ```
 
-每个术语都是一个字符串，分类法是术语的扁平列表，而不是嵌套数据结构。要把额外数据与某个术语关联，可为该术语创建一个页面，如[元数据](https://gohugo.io/content-management/taxonomies/#metadata)中所述。
+每个术语都是一个字符串，分类法是术语的扁平列表，而不是嵌套数据结构。要把额外数据与某个术语关联，可为该术语创建一个页面，如[元数据](/docs/hugo/content-management/10-taxonomies/#metadata)中所述。
 
 ### 默认目标位置
 
@@ -123,7 +123,7 @@ title = 'Unbreakable'
 
 ## 配置
 
-参见[配置分类法](https://gohugo.io/configuration/taxonomies/)。
+参见[配置分类法](/docs/hugo/configuration/32-taxonomies/)。
 
 ## 给内容分配术语
 
@@ -173,11 +173,11 @@ title = 'Example'
 
 ## 术语名称
 
-Hugo 根据术语创建每个术语页面的[逻辑路径](https://gohugo.io/quick-reference/glossary/#logical-path)，把术语转换为小写，并把每个空格替换为连字符。具有相同逻辑路径的术语就是同一个术语。例如，`Tag A`、`tag a` 和 `tag-a` 是同一个术语，Hugo 把它的页面发布到 `/tags/tag-a/`。
+Hugo 根据术语创建每个术语页面的[逻辑路径](/docs/hugo/quick-reference/05-glossary/#logical-path)，把术语转换为小写，并把每个空格替换为连字符。具有相同逻辑路径的术语就是同一个术语。例如，`Tag A`、`tag a` 和 `tag-a` 是同一个术语，Hugo 把它的页面发布到 `/tags/tag-a/`。
 
-当你的内容用不同的大小写、空格或连字符分配同一个术语时，例如一个页面用 `Tag A`，另一个用 `tag-a`，Hugo 会从其中一个创建术语页面标题，且选择可能在两次构建之间变化。要获得一致的标题，请在所有地方用相同的方式书写术语，或在[术语页面](https://gohugo.io/content-management/taxonomies/#metadata)的 front matter 中设置 `title`。
+当你的内容用不同的大小写、空格或连字符分配同一个术语时，例如一个页面用 `Tag A`，另一个用 `tag-a`，Hugo 会从其中一个创建术语页面标题，且选择可能在两次构建之间变化。要获得一致的标题，请在所有地方用相同的方式书写术语，或在[术语页面](/docs/hugo/content-management/10-taxonomies/#metadata)的 front matter 中设置 `title`。
 
-Hugo 随后从逻辑路径中移除大多数标点符号，以创建 [URL 路径](https://gohugo.io/content-management/organization/#url-paths)。因此，两个不同的术语可能有相同的 URL 路径。例如，`a,b` 和 `a:b` 是不同的术语，但 Hugo 把两个术语页面都发布到 `/tags/ab/`，一个会覆盖另一个。构建项目时使用 `--printPathWarnings` 标志来检测这些冲突。
+Hugo 随后从逻辑路径中移除大多数标点符号，以创建 [URL 路径](/docs/hugo/content-management/04-organization/#url-paths)。因此，两个不同的术语可能有相同的 URL 路径。例如，`a,b` 和 `a:b` 是不同的术语，但 Hugo 把两个术语页面都发布到 `/tags/ab/`，一个会覆盖另一个。构建项目时使用 `--printPathWarnings` 标志来检测这些冲突。
 
 为防止冲突，并能在任何操作系统上为任何术语创建术语页面，请限制每个术语只使用字母、数字、空格以及这些字符：`_`、`-`、`#`、`+`、`.`、`@`、`~`
 
@@ -187,7 +187,7 @@ Hugo 把空格和连字符视为同一个字符。例如，`web dev` 和 `web-de
 
 创建术语页面时，用术语的逻辑路径命名其目录，包括任何带重音的字符。例如，要为术语 `Música` 创建页面，应创建 `content/tags/música/_index.md`。
 
-在多语言项目中，为每种语言分配相同的术语，然后为每种语言创建一个术语页面，以翻译其标题并用 [`slug`](https://gohugo.io/content-management/urls/#slug) 字段本地化其 URL。例如，在英语和葡萄牙语内容中都分配术语 `music`，然后创建这个术语页面：
+在多语言项目中，为每种语言分配相同的术语，然后为每种语言创建一个术语页面，以翻译其标题并用 [`slug`](/docs/hugo/content-management/13-urls/#slug) 字段本地化其 URL。例如，在英语和葡萄牙语内容中都分配术语 `music`，然后创建这个术语页面：
 
 content/tags/music/\_index.pt.md
 
@@ -246,7 +246,7 @@ layouts/baseof.html
 
 ## 分类法权重
 
-*分类法权重*（taxonomic weight）在 front matter 中定义，对每种分类法唯一，是一个[*权重*](https://gohugo.io/quick-reference/glossary/#weight)，用于确定[*分类法对象*](https://gohugo.io/quick-reference/glossary/#taxonomy-object)中包含的页面集合的排序顺序。
+*分类法权重*（taxonomic weight）在 front matter 中定义，对每种分类法唯一，是一个[*权重*](/docs/hugo/quick-reference/05-glossary/#weight)，用于确定[*分类法对象*](/docs/hugo/quick-reference/05-glossary/#taxonomy-object)中包含的页面集合的排序顺序。
 
 使用名为 `[taxonomy_name]_weight` 的 front matter 键分配分类法权重。
 
@@ -322,7 +322,7 @@ hugo.json
 }
 ```
 
-然后为每个术语创建一个带[分支包](https://gohugo.io/quick-reference/glossary/#branch-bundle)的内容：
+然后为每个术语创建一个带[分支包](/docs/hugo/quick-reference/05-glossary/#branch-bundle)的内容：
 
 ```
 content/

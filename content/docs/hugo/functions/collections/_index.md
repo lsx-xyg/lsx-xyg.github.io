@@ -8,7 +8,7 @@ weight: 2
 
 处理切片、映射、页面集合与键值数据：追加、合并、过滤、排序、分组、去重等。
 
-本组共 27 个函数。官方同组函数另见 [Hugo 文档 functions/collections](https://gohugo.io/functions/collections/)。
+本组共 27 个函数。官方同组函数另见 [Hugo 文档 functions/collections](/docs/hugo/functions/collections/)。
 
 | 函数 |
 | --- |

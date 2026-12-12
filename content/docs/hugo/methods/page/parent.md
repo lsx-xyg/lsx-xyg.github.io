@@ -14,7 +14,7 @@ title: "Parent"
 
 *section* 是顶层内容目录，或任何包含 `_index.md` 文件的内容目录。
 
-常规页面的父 section 即[当前 section](https://gohugo.io/methods/page/currentsection/)。
+常规页面的父 section 即[当前 section](/docs/hugo/methods/page/currentsection/)。
 
 考虑这个内容结构：
 

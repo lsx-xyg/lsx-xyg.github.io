@@ -18,7 +18,7 @@ title: "Path"
 
 *逻辑路径*是从文件路径派生的页面或页面资源标识符。这个值既不是文件路径也不是 URL。从相对于 `content` 目录的文件路径开始，Hugo 通过移除任何语言、角色或版本标识符、转换为小写、然后用连字符替换空格来确定逻辑路径。对于页面，Hugo 还会移除文件扩展名以及任何 `index` 或 `_index` 文件名。非文件支撑的页面（如 `taxonomy` 和 `term` 页面）也有逻辑路径。斜杠（`/`）分隔路径段。
 
-在描述内容时，逻辑路径是[*逻辑树*](https://gohugo.io/quick-reference/glossary/#logical-tree)中两个[*节点*](https://gohugo.io/quick-reference/glossary/#node)之间的路径，可以是相对路径，也可以是从树根开始的绝对路径。
+在描述内容时，逻辑路径是[*逻辑树*](/docs/hugo/quick-reference/05-glossary/#logical-tree)中两个[*节点*](/docs/hugo/quick-reference/05-glossary/#node)之间的路径，可以是相对路径，也可以是从树根开始的绝对路径。
 
 ```
 {{ .Path }} → /posts/post-1
@@ -26,7 +26,7 @@ title: "Path"
 
 `Page` 对象上 `Path` 方法返回的值与内容格式、语言以及 `slug` 和 `url` 等 front matter 字段的 URL 修饰符无关。
 
-使用逻辑路径可通过 `Site.GetPage` 和 `Page.Ref` 等方法查找页面，如[页面引用](https://gohugo.io/content-management/organization/#page-references)所述。
+使用逻辑路径可通过 `Site.GetPage` 和 `Page.Ref` 等方法查找页面，如[页面引用](/docs/hugo/content-management/04-organization/#page-references)所述。
 
 ## 示例
 

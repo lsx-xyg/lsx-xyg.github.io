@@ -17,13 +17,13 @@ weight: 3
 
 ## 用法
 
-`reflect.IsImageResourceWithMeta` 函数报告给定值是否为图像资源，且 Hugo 能提取其尺寸，以及 Exif、IPTC、XMP 数据（如果存在）。在图像资源上调用 [`Width`](https://gohugo.io/methods/resource/width/)、[`Height`](https://gohugo.io/methods/resource/height/) 或 [`Meta`](https://gohugo.io/methods/resource/meta/) 方法之前，先用本函数判断。
+`reflect.IsImageResourceWithMeta` 函数报告给定值是否为图像资源，且 Hugo 能提取其尺寸，以及 Exif、IPTC、XMP 数据（如果存在）。在图像资源上调用 [`Width`](/docs/hugo/methods/resource/width/)、[`Height`](/docs/hugo/methods/resource/height/) 或 [`Meta`](/docs/hugo/methods/resource/meta/) 方法之前，先用本函数判断。
 
 用下面这些函数判断 Hugo 对某个资源支持哪些操作。虽然 Hugo 把多种文件类型都归类为图像资源，但能否处理它们、能否提取元数据，取决于具体格式。
 
-- [`reflect.IsImageResource`](https://gohugo.io/functions/reflect/isimageresource/)：报告给定值是否为按媒体类型判定为图像的 Resource 对象。
-- [`reflect.IsImageResourceProcessable`](https://gohugo.io/functions/reflect/isimageresourceprocessable/)：报告给定值是否为图像资源，且 Hugo 能提取其尺寸并执行转换、缩放、裁剪、滤镜等处理。
-- [`reflect.IsImageResourceWithMeta`](https://gohugo.io/functions/reflect/isimageresourcewithmeta/)：报告给定值是否为图像资源，且 Hugo 能提取其尺寸，以及 Exif、IPTC、XMP 数据（如果存在）。
+- [`reflect.IsImageResource`](/docs/hugo/functions/reflect/isimageresource/)：报告给定值是否为按媒体类型判定为图像的 Resource 对象。
+- [`reflect.IsImageResourceProcessable`](/docs/hugo/functions/reflect/isimageresourceprocessable/)：报告给定值是否为图像资源，且 Hugo 能提取其尺寸并执行转换、缩放、裁剪、滤镜等处理。
+- [`reflect.IsImageResourceWithMeta`](/docs/hugo/functions/reflect/isimageresourcewithmeta/)：报告给定值是否为图像资源，且 Hugo 能提取其尺寸，以及 Exif、IPTC、XMP 数据（如果存在）。
 
 下表列出这些函数对各种文件格式的返回值，可用来判断在模板中调用特定方法前需要做哪些检查。
 

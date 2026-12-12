@@ -16,10 +16,10 @@ Hugo 按以下排序层级对当前 section 的常规页面排序，从而确定
 
 | 字段 | 优先级 | 排序方向 |
 | --- | --- | --- |
-| [`weight`](https://gohugo.io/content-management/front-matter/#weight) | 1 | 降序 |
-| [`date`](https://gohugo.io/content-management/front-matter/#date) | 2 | 降序 |
-| [`linkTitle`](https://gohugo.io/content-management/front-matter/#linktitle) | 3 | 降序 |
-| [`path`](https://gohugo.io/methods/page/path/) | 4 | 降序 |
+| [`weight`](/docs/hugo/content-management/03-front-matter/#weight) | 1 | 降序 |
+| [`date`](/docs/hugo/content-management/03-front-matter/#date) | 2 | 降序 |
+| [`linkTitle`](/docs/hugo/content-management/03-front-matter/#linktitle) | 3 | 降序 |
+| [`path`](/docs/hugo/methods/page/path/) | 4 | 降序 |
 
 用于确定*下一页*和*上一页*的已排序页面集合独立于其他页面集合，这可能导致意外行为。
 
@@ -62,7 +62,7 @@ layouts/page.html
 - `PrevInSection` 方法指向 page-3
 - `NextInSection` 方法指向 page-1
 
-要反转*下一页*和*上一页*的含义，你可以在[项目配置](https://gohugo.io/configuration/page/)中更改排序方向，或使用 `Pages` 对象上的 [`Next`](https://gohugo.io/methods/pages/next/) 和 [`Prev`](https://gohugo.io/methods/pages/prev/) 方法以获得更大的灵活性。
+要反转*下一页*和*上一页*的含义，你可以在[项目配置](/docs/hugo/configuration/19-page/)中更改排序方向，或使用 `Pages` 对象上的 [`Next`](/docs/hugo/methods/pages/next/) 和 [`Prev`](/docs/hugo/methods/pages/prev/) 方法以获得更大的灵活性。
 
 ## 示例
 
@@ -80,4 +80,4 @@ layouts/page.html
 
 ## 替代方案
 
-在 `Pages` 对象上使用 [`Next`](https://gohugo.io/methods/pages/next/) 和 [`Prev`](https://gohugo.io/methods/pages/prev/) 方法可获得更大的灵活性。
+在 `Pages` 对象上使用 [`Next`](/docs/hugo/methods/pages/next/) 和 [`Prev`](/docs/hugo/methods/pages/prev/) 方法可获得更大的灵活性。

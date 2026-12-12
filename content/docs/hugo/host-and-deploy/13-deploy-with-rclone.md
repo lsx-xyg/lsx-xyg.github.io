@@ -23,7 +23,7 @@ Rclone 满足这两项要求。
 继续之前，请完成以下任务：
 
 1. 创建一个 Hugo 项目，并用 `hugo server` 命令测试它。
-2. 把项目配置中的 [`baseURL`](https://gohugo.io/configuration/all/#baseurl) 设为生产站点的 URL。
+2. 把项目配置中的 [`baseURL`](/docs/hugo/configuration/02-all/#baseurl) 设为生产站点的 URL。
 3. 配置 SSH 密钥认证以登录 Web 服务器，然后用 `ssh` 命令登录一次，把 Web 服务器加入 `known_hosts` 文件。详见你的托管服务商的文档。
 4. 在本地机器上把私钥加载到 `ssh-agent` 中，通常用 `ssh-add` 命令。Rclone 通过 agent 认证，不直接读取你的密钥文件。详见 Rclone 文档中的 [SSH 认证](https://rclone.org/sftp/#ssh-authentication)。
 5. 授予你的 SSH 用户对文档根目录（Web 服务器提供文件的那个目录）的写权限。
@@ -94,13 +94,13 @@ Step 3
 `hugo build` 命令使用这些标志：
 
 `--cleanDestinationDir`
-:   从 `public` 目录中移除孤儿文件。参见[配置构建](https://gohugo.io/configuration/build/)。
+:   从 `public` 目录中移除孤儿文件。参见[配置构建](/docs/hugo/configuration/03-build/)。
 
 `--gc`
-:   从文件缓存中移除未使用的文件。参见[配置文件缓存](https://gohugo.io/configuration/caches/)。
+:   从文件缓存中移除未使用的文件。参见[配置文件缓存](/docs/hugo/configuration/04-caches/)。
 
 `--minify`
-:   压缩输出。参见[配置压缩](https://gohugo.io/configuration/minify/)。
+:   压缩输出。参见[配置压缩](/docs/hugo/configuration/15-minify/)。
 
 `rclone sync` 命令会删除 Web 服务器上在本地 `public` 目录中不存在的文件，并使用这些标志：
 

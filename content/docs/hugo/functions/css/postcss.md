@@ -20,11 +20,11 @@ weight: 3
 
 `css.PostCSS` 函数返回用 [PostCSS](https://postcss.org/) 及其任意[插件](https://postcss.org/docs/postcss-plugins)处理给定 CSS 资源后得到的资源。
 
-默认情况下，Hugo 会在项目目录根部和各模块根部依次查找 `postcss.config.js`、`postcss.config.mjs` 和 `postcss.config.cjs`。若配置文件位于其他位置，请设置 [`config`](https://gohugo.io/functions/css/postcss/#config) 选项。
+默认情况下，Hugo 会在项目目录根部和各模块根部依次查找 `postcss.config.js`、`postcss.config.mjs` 和 `postcss.config.cjs`。若配置文件位于其他位置，请设置 [`config`](/docs/hugo/functions/css/postcss/#config) 选项。
 
-Hugo 会把结果缓存在内存中，并写入 [`assets`](https://gohugo.io/configuration/caches/#assets) 文件缓存（默认为 `resources/_gen` 目录）。在默认的 [`useResourceCacheWhen`](https://gohugo.io/configuration/build/#useresourcecachewhen) 设置下，Hugo 每次构建都会运行 PostCSS，只有在找不到 PostCSS 可执行文件时才从文件缓存读取结果。
+Hugo 会把结果缓存在内存中，并写入 [`assets`](/docs/hugo/configuration/04-caches/#assets) 文件缓存（默认为 `resources/_gen` 目录）。在默认的 [`useResourceCacheWhen`](/docs/hugo/configuration/03-build/#useresourcecachewhen) 设置下，Hugo 每次构建都会运行 PostCSS，只有在找不到 PostCSS 可执行文件时才从文件缓存读取结果。
 
-如果把 `resources` 目录提交到仓库，就不必在 [CI/CD](https://gohugo.io/quick-reference/glossary/#cicd) 平台上安装 PostCSS，因为 Hugo 会从文件缓存读取结果。前提是以下两个条件同时成立：
+如果把 `resources` 目录提交到仓库，就不必在 [CI/CD](/docs/hugo/quick-reference/05-glossary/#cicd) 平台上安装 PostCSS，因为 Hugo 会从文件缓存读取结果。前提是以下两个条件同时成立：
 
 - 你没有改变 `assets` 文件缓存的位置。
 - 你没有在项目配置中把 `useResourceCacheWhen` 设为 `never`。
@@ -78,7 +78,7 @@ let tailwindConfig = process.env.HUGO_FILE_TAILWIND_CONFIG_JS || './tailwind.con
 
 ### 文件系统访问
 
-Hugo 运行本函数所用的 Node.js 工具时采用受限权限模型，只允许读取 [`security.node.permissions.allowRead`](https://gohugo.io/configuration/security/#nodepermissionsallowread) 所列的路径。默认是项目目录。若该工具需要读取其他位置的文件，例如 monorepo 中上级目录 `node_modules` 里的配置文件、插件或导入文件，请把这些路径加入列表。
+Hugo 运行本函数所用的 Node.js 工具时采用受限权限模型，只允许读取 [`security.node.permissions.allowRead`](/docs/hugo/configuration/27-security/#nodepermissionsallowread) 所列的路径。默认是项目目录。若该工具需要读取其他位置的文件，例如 monorepo 中上级目录 `node_modules` 里的配置文件、插件或导入文件，请把这些路径加入列表。
 
 ## 选项
 
@@ -91,10 +91,10 @@ Hugo 运行本函数所用的 Node.js 工具时采用受限权限模型，只允
 
 `importContext`
 :   新增于 [v0.165.0](https://github.com/gohugoio/hugo/releases/tag/v0.165.0)
-:   （`resource.ResourceGetter`）在解析 `@import` 语句时使用的[资源获取器](https://gohugo.io/quick-reference/glossary/#resource-getter)。Hugo 先在这个上下文中查找，再回退到文件系统。上下文中的资源按相对 `assets` 目录的路径匹配。对于以 `./` 或 `../` 开头的路径，Hugo 相对发起导入的文件解析：例如 `assets/css/main.css` 中含有 `@import "./sub/theme.css"` 时，名为 `css/sub/theme.css` 的资源即可匹配。对于裸路径，Hugo 还会按原样再试一次，因此 `@import "sub/theme.css"` 可匹配名为 `sub/theme.css` 或 `css/sub/theme.css` 的资源。仅在 [`inlineImports`](https://gohugo.io/functions/css/postcss/#inlineimports) 为 `true` 时适用。
+:   （`resource.ResourceGetter`）在解析 `@import` 语句时使用的[资源获取器](/docs/hugo/quick-reference/05-glossary/#resource-getter)。Hugo 先在这个上下文中查找，再回退到文件系统。上下文中的资源按相对 `assets` 目录的路径匹配。对于以 `./` 或 `../` 开头的路径，Hugo 相对发起导入的文件解析：例如 `assets/css/main.css` 中含有 `@import "./sub/theme.css"` 时，名为 `css/sub/theme.css` 的资源即可匹配。对于裸路径，Hugo 还会按原样再试一次，因此 `@import "sub/theme.css"` 可匹配名为 `sub/theme.css` 或 `css/sub/theme.css` 的资源。仅在 [`inlineImports`](/docs/hugo/functions/css/postcss/#inlineimports) 为 `true` 时适用。
 
 `inlineImports`
-:   （`bool`）是否把 `@import` 语句替换为被导入文件的内容。Hugo 会递归替换，但每个文件只导入一次。每次导入都相对发起导入的文件、在[统一文件系统](https://gohugo.io/quick-reference/glossary/#unified-file-system)的 `assets` 目录内解析，即使路径以斜杠开头也是如此。默认是 `false`。
+:   （`bool`）是否把 `@import` 语句替换为被导入文件的内容。Hugo 会递归替换，但每个文件只导入一次。每次导入都相对发起导入的文件、在[统一文件系统](/docs/hugo/quick-reference/05-glossary/#unified-file-system)的 `assets` 目录内解析，即使路径以斜杠开头也是如此。默认是 `false`。
 
 导入逻辑并不遵循 CSS 规范，因此 `@import` 语句可以放在文件中的任意位置。Hugo 不会替换带媒体查询的导入，也不会替换使用 `url()` 函数式写法的导入，例如：
 
@@ -140,7 +140,7 @@ npm install --save-dev postcss postcss-cli autoprefixer
 ```
 
 步骤 2
-:   在项目根目录创建 PostCSS 配置文件。该配置用 `HUGO_ENVIRONMENT` [环境变量](https://gohugo.io/functions/css/postcss/#environment-variables)在开发与生产环境应用不同设置：
+:   在项目根目录创建 PostCSS 配置文件。该配置用 `HUGO_ENVIRONMENT` [环境变量](/docs/hugo/functions/css/postcss/#environment-variables)在开发与生产环境应用不同设置：
 
 postcss.config.mjs
 

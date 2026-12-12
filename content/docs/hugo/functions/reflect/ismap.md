@@ -15,7 +15,7 @@ weight: 4
 
 ## 用法
 
-`reflect.IsMap` 函数报告给定值是否为[映射](https://gohugo.io/quick-reference/glossary/#map)。
+`reflect.IsMap` 函数报告给定值是否为[映射](/docs/hugo/quick-reference/05-glossary/#map)。
 
 ## 示例
 

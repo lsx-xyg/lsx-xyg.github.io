@@ -15,7 +15,7 @@ weight: 8
 
 ## 用法
 
-`reflect.IsSlice` 函数报告给定值是否为[切片](https://gohugo.io/quick-reference/glossary/#slice)。对[页面集合](https://gohugo.io/quick-reference/glossary/#page-collection)（例如 `Site` 对象上 [`RegularPages`](https://gohugo.io/methods/site/regularpages/) 方法的返回值）函数也返回 `true`。
+`reflect.IsSlice` 函数报告给定值是否为[切片](/docs/hugo/quick-reference/05-glossary/#slice)。对[页面集合](/docs/hugo/quick-reference/05-glossary/#page-collection)（例如 `Site` 对象上 [`RegularPages`](/docs/hugo/methods/site/regularpages/) 方法的返回值）函数也返回 `true`。
 
 ## 示例
 

@@ -20,17 +20,17 @@ weight: 1
 
 可用以下选项进一步处理打包后的 CSS 代码：
 
-- 设置 [`target`](https://gohugo.io/functions/css/build/#target) 选项，转换语法并为浏览器兼容性添加厂商前缀。
-- 设置 [`minify`](https://gohugo.io/functions/css/build/#minify) 选项，压缩 CSS 代码。
-- 设置 [`sourceMap`](https://gohugo.io/functions/css/build/#sourcemap) 选项，生成 source map。
+- 设置 [`target`](/docs/hugo/functions/css/build/#target) 选项，转换语法并为浏览器兼容性添加厂商前缀。
+- 设置 [`minify`](/docs/hugo/functions/css/build/#minify) 选项，压缩 CSS 代码。
+- 设置 [`sourceMap`](/docs/hugo/functions/css/build/#sourcemap) 选项，生成 source map。
 
-除了选项映射，也可以把目标路径作为第一个参数传入，效果等同于设置 [`targetPath`](https://gohugo.io/functions/css/build/#targetpath) 选项。
+除了选项映射，也可以把目标路径作为第一个参数传入，效果等同于设置 [`targetPath`](/docs/hugo/functions/css/build/#targetpath) 选项。
 
 ### 导入路径
 
 下文所述的路径同时适用于 `@import` 语句，以及用于图片和字体的 `url()` 函数式写法。
 
-路径所引用的每个文件（包括图片、字体和样式表）都必须位于[统一文件系统](https://gohugo.io/quick-reference/glossary/#unified-file-system)的 `assets` 目录中，或者位于[文件系统访问](https://gohugo.io/functions/css/build/#file-system-access)所述允许位置中的 Node 包内。
+路径所引用的每个文件（包括图片、字体和样式表）都必须位于[统一文件系统](/docs/hugo/quick-reference/05-glossary/#unified-file-system)的 `assets` 目录中，或者位于[文件系统访问](/docs/hugo/functions/css/build/#file-system-access)所述允许位置中的 Node 包内。
 
 #### assets 目录中的文件
 
@@ -55,7 +55,7 @@ assets/css/main.css
 
 #### Node 包
 
-要导入 Node 包，使用包名即可。Hugo 会读取包内的 `package.json` 文件来确定入口，具体见 [`mainFields`](https://gohugo.io/functions/css/build/#mainfields) 选项。
+要导入 Node 包，使用包名即可。Hugo 会读取包内的 `package.json` 文件来确定入口，具体见 [`mainFields`](/docs/hugo/functions/css/build/#mainfields) 选项。
 
 assets/css/main.css
 
@@ -80,9 +80,9 @@ assets/css/main.css
 除了主输出，Hugo 在构建时还可能发布其他文件：
 
 - `file` 加载器复制到输出目录的文件，例如字体和图片
-- 当 [`sourceMap`](https://gohugo.io/functions/css/build/#sourcemap) 选项为 `external` 或 `linked` 时生成的 source map
+- 当 [`sourceMap`](/docs/hugo/functions/css/build/#sourcemap) 选项为 `external` 或 `linked` 时生成的 source map
 
-要访问这些文件，在返回的资源上调用 [`Data`](https://gohugo.io/methods/resource/data/) 方法。得到的映射中含有 `Artifacts` 键，其值是一个切片，每个文件对应一个产物。对每个产物使用以下方法：
+要访问这些文件，在返回的资源上调用 [`Data`](/docs/hugo/methods/resource/data/) 方法。得到的映射中含有 `Artifacts` 键，其值是一个切片，每个文件对应一个产物。对每个产物使用以下方法：
 
 `MediaType`
 :   （`media.Type`）返回文件的媒体类型。
@@ -95,7 +95,7 @@ assets/css/main.css
 
 ### 文件系统访问
 
-Hugo 把本函数可从 `assets` 目录之外导入的文件限制在 [`security.node.permissions.allowRead`](https://gohugo.io/configuration/security/#nodepermissionsallowread) 所列的路径内。默认是项目目录，包含其中的 `node_modules` 目录。要从其他位置导入文件（例如 monorepo 中上级目录的 `node_modules`），请把这些路径加入列表。
+Hugo 把本函数可从 `assets` 目录之外导入的文件限制在 [`security.node.permissions.allowRead`](/docs/hugo/configuration/27-security/#nodepermissionsallowread) 所列的路径内。默认是项目目录，包含其中的 `node_modules` 目录。要从其他位置导入文件（例如 monorepo 中上级目录的 `node_modules`），请把这些路径加入列表。
 
 ## 选项
 
@@ -118,7 +118,7 @@ Hugo 把本函数可从 `assets` 目录之外导入的文件限制在 [`security
 
 `importContext`
 :   新增于 [v0.165.0](https://github.com/gohugoio/hugo/releases/tag/v0.165.0)
-:   （`resource.ResourceGetter`）在解析 `@import` 语句时使用的[资源获取器](https://gohugo.io/quick-reference/glossary/#resource-getter)。Hugo 先在这个上下文中查找，再回退到文件系统。上下文中的资源按相对 `assets` 目录的路径匹配。对于以 `./` 或 `../` 开头的路径，Hugo 相对发起导入的文件解析：例如 `assets/css/main.css` 中含有 `@import "./sub/theme.css"` 时，名为 `css/sub/theme.css` 的资源即可匹配。对于裸路径，Hugo 还会按原样再试一次，因此 `@import "sub/theme.css"` 可匹配名为 `sub/theme.css` 或 `css/sub/theme.css` 的资源。
+:   （`resource.ResourceGetter`）在解析 `@import` 语句时使用的[资源获取器](/docs/hugo/quick-reference/05-glossary/#resource-getter)。Hugo 先在这个上下文中查找，再回退到文件系统。上下文中的资源按相对 `assets` 目录的路径匹配。对于以 `./` 或 `../` 开头的路径，Hugo 相对发起导入的文件解析：例如 `assets/css/main.css` 中含有 `@import "./sub/theme.css"` 时，名为 `css/sub/theme.css` 的资源即可匹配。对于裸路径，Hugo 还会按原样再试一次，因此 `@import "sub/theme.css"` 可匹配名为 `sub/theme.css` 或 `css/sub/theme.css` 的资源。
 
 `loaders`
 :   （`map`）文件扩展名到[加载器类型](https://esbuild.github.io/api/#loader)的映射。加载器类型决定 Hugo 在打包时如何处理具有该扩展名的文件。此映射中的值会覆盖默认值，默认为：
@@ -343,9 +343,9 @@ params:
 {{ $r := resources.Get "css/main.css" | css.Build $opts }}
 ```
 
-用 [`css.Quoted`](https://gohugo.io/functions/css/quoted/) 函数可把某个值当作带引号的字符串，最常用于 `font-family` 名称或 `content` 属性。
+用 [`css.Quoted`](/docs/hugo/functions/css/quoted/) 函数可把某个值当作带引号的字符串，最常用于 `font-family` 名称或 `content` 属性。
 
-也可以用 `vars` 选项把 [CSS 变量注入](https://gohugo.io/functions/css/tailwindcss/#inject-css-variables)到由 Tailwind CSS 处理的样式表中。
+也可以用 `vars` 选项把 [CSS 变量注入](/docs/hugo/functions/css/tailwindcss/#inject-css-variables)到由 Tailwind CSS 处理的样式表中。
 
 ## 示例
 
@@ -438,11 +438,11 @@ public/css/main.css
 }
 ```
 
-除非把 [`minify`](https://gohugo.io/functions/css/build/#minify) 选项设为 `true`，否则生成的 CSS 代码会在每个源文件内容前加一段注释。被导入文件的注释中含有它在构建机器上的绝对路径。生产环境中，`fingerprint` 函数会给文件名加上哈希，例如 `main.5913efb7…841b.css`。
+除非把 [`minify`](/docs/hugo/functions/css/build/#minify) 选项设为 `true`，否则生成的 CSS 代码会在每个源文件内容前加一段注释。被导入文件的注释中含有它在构建机器上的绝对路径。生产环境中，`fingerprint` 函数会给文件名加上哈希，例如 `main.5913efb7…841b.css`。
 
 ### 打包、转换与压缩
 
-本示例用若干[选项](https://gohugo.io/functions/css/build/#options)打包、转换并压缩 CSS 代码：
+本示例用若干[选项](/docs/hugo/functions/css/build/#options)打包、转换并压缩 CSS 代码：
 
 layouts/_partials/css.html
 
@@ -479,7 +479,7 @@ layouts/_partials/css.html
 
 ### 为字体渲染 preload 链接
 
-本示例为构建发布的每个字体文件渲染 preload 链接，用到了返回资源的[产物](https://gohugo.io/functions/css/build/#artifacts)：
+本示例为构建发布的每个字体文件渲染 preload 链接，用到了返回资源的[产物](/docs/hugo/functions/css/build/#artifacts)：
 
 layouts/_partials/css.html
 

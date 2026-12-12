@@ -15,7 +15,7 @@ weight: 16
 
 ## 用法
 
-`hugo.Store` 函数返回一个全局作用域的持久数据结构，用于存储和操作键值。要创建其他[作用域](https://gohugo.io/functions/hugo/store/#scope)的数据结构，请改用相应的函数或方法。
+`hugo.Store` 函数返回一个全局作用域的持久数据结构，用于存储和操作键值。要创建其他[作用域](/docs/hugo/functions/hugo/store/#scope)的数据结构，请改用相应的函数或方法。
 
 ### 方法
 
@@ -44,21 +44,21 @@ weight: 16
 
 ### 作用域
 
-数据结构的[作用域](https://gohugo.io/quick-reference/glossary/#scope)由创建它的方法或函数决定。例如，在 `Page` 对象上使用 `Store` 方法，得到的就是作用域为该页面的数据结构。
+数据结构的[作用域](/docs/hugo/quick-reference/05-glossary/#scope)由创建它的方法或函数决定。例如，在 `Page` 对象上使用 `Store` 方法，得到的就是作用域为该页面的数据结构。
 
 | 作用域 | 方法或函数 |
 | --- | --- |
-| page | [`PAGE.Store`](https://gohugo.io/methods/page/store/) |
-| site | [`SITE.Store`](https://gohugo.io/methods/site/store/) |
-| global | [`hugo.Store`](https://gohugo.io/functions/hugo/store/) |
-| local | [`collections.NewScratch`](https://gohugo.io/functions/collections/newscratch/) |
-| shortcode | [`SHORTCODE.Store`](https://gohugo.io/methods/shortcode/store/) |
+| page | [`PAGE.Store`](/docs/hugo/methods/page/store/) |
+| site | [`SITE.Store`](/docs/hugo/methods/site/store/) |
+| global | [`hugo.Store`](/docs/hugo/functions/hugo/store/) |
+| local | [`collections.NewScratch`](/docs/hugo/functions/collections/newscratch/) |
+| shortcode | [`SHORTCODE.Store`](/docs/hugo/methods/shortcode/store/) |
 
 ### 确定值
 
 你经常会在*短代码*模板、*短代码*模板调用的*局部*模板或*渲染钩子*模板中写入存储值。这三种情况下，在 Hugo 渲染页面内容之前，存储值都是不确定的。
 
-若要在父模板渲染页面内容之前读取存储值，先触发内容渲染：把 `Content` 方法返回的值赋给一个 [noop](https://gohugo.io/quick-reference/glossary/#noop) 变量。
+若要在父模板渲染页面内容之前读取存储值，先触发内容渲染：把 `Content` 方法返回的值赋给一个 [noop](/docs/hugo/quick-reference/05-glossary/#noop) 变量。
 
 ```
 {{ $noop := .Content }}

@@ -18,7 +18,7 @@ weight: 2
 
 ## 用法
 
-`time.Duration` 函数用给定的时间单位与数量返回 [`time.Duration`](https://pkg.go.dev/time#Duration) 值。返回值可以使用任意 `Duration` [方法](https://gohugo.io/methods/duration/)。
+`time.Duration` 函数用给定的时间单位与数量返回 [`time.Duration`](https://pkg.go.dev/time#Duration) 值。返回值可以使用任意 `Duration` [方法](/docs/hugo/methods/duration/)。
 
 ## 参数
 

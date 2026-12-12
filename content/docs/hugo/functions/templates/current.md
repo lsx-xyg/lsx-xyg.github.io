@@ -26,7 +26,7 @@ weight: 1
 :   （`tpl.CurrentTemplateInfoCommonOps`）返回表示应用于当前模板的基模板的对象；没有基模板时返回 `nil`。
 
 `Filename`
-:   （`string`）返回当前模板的绝对路径。对于[内嵌模板](https://gohugo.io/quick-reference/glossary/#embedded-template)，该值为空。
+:   （`string`）返回当前模板的绝对路径。对于[内嵌模板](/docs/hugo/quick-reference/05-glossary/#embedded-template)，该值为空。
 
 `Name`
 :   （`string`）返回当前模板的名称，通常是相对于 `layouts` 目录的路径。

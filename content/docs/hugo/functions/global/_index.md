@@ -8,7 +8,7 @@ weight: 19
 
 在任意上下文中访问当前页面与当前站点。
 
-本组共 2 个函数。官方同组函数另见 [Hugo 文档 functions/global](https://gohugo.io/functions/global/)。
+本组共 2 个函数。官方同组函数另见 [Hugo 文档 functions/global](/docs/hugo/functions/global/)。
 
 | 函数 |
 | --- |

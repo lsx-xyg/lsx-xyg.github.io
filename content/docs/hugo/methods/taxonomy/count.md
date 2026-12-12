@@ -12,7 +12,7 @@ title: "Count"
 返回值
 :   int
 
-`Taxonomy` 对象上的 `Count` 方法返回被分配给定[术语](https://gohugo.io/quick-reference/glossary/#term)的[加权页面](https://gohugo.io/quick-reference/glossary/#weighted-page)数量。
+`Taxonomy` 对象上的 `Count` 方法返回被分配给定[术语](/docs/hugo/quick-reference/05-glossary/#term)的[加权页面](/docs/hugo/quick-reference/05-glossary/#weighted-page)数量。
 
 在使用 `Taxonomy` 方法之前，我们需要先捕获一个 `Taxonomy` 对象。
 
@@ -61,13 +61,13 @@ content/
 └── _index.md
 ```
 
-要在任意模板中捕获“genres” `Taxonomy` 对象，请使用 `Site` 对象上的 [`Taxonomies`](https://gohugo.io/methods/site/taxonomies/) 方法。
+要在任意模板中捕获“genres” `Taxonomy` 对象，请使用 `Site` 对象上的 [`Taxonomies`](/docs/hugo/methods/site/taxonomies/) 方法。
 
 ```
 {{ $taxonomyObject := site.Taxonomies.genres }}
 ```
 
-要用*分类法*模板渲染“genres” `Taxonomy` 对象的页面时捕获它，请在页面的 [`Data`](https://gohugo.io/methods/page/data/) 对象上使用 [`Terms`](https://gohugo.io/methods/page/data/#in-a-taxonomy-template) 方法：
+要用*分类法*模板渲染“genres” `Taxonomy` 对象的页面时捕获它，请在页面的 [`Data`](/docs/hugo/methods/page/data/) 对象上使用 [`Terms`](/docs/hugo/methods/page/data/#in-a-taxonomy-template) 方法：
 
 layouts/taxonomy.html
 
@@ -81,7 +81,7 @@ layouts/taxonomy.html
 <pre>{{ debug.Dump $taxonomyObject }}</pre>
 ```
 
-虽然 [`Alphabetical`](https://gohugo.io/methods/taxonomy/alphabetical/) 和 [`ByCount`](https://gohugo.io/methods/taxonomy/bycount/) 方法为遍历分类法提供了更好的数据结构，但你也可以直接从 `Taxonomy` 对象按术语渲染加权页面：
+虽然 [`Alphabetical`](/docs/hugo/methods/taxonomy/alphabetical/) 和 [`ByCount`](/docs/hugo/methods/taxonomy/bycount/) 方法为遍历分类法提供了更好的数据结构，但你也可以直接从 `Taxonomy` 对象按术语渲染加权页面：
 
 ```
 {{ range $term, $weightedPages := $taxonomyObject }}
