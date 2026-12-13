@@ -26,3 +26,15 @@ desktop.ini
 
 # 日志
 *.log
+
+# Obsidian
+# 工作区布局、移动端布局与缓存：随设备/个人习惯变化，不纳入版本控制
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.obsidian/*.log
+# 插件本地数据与设置（常含个人路径/密钥）；manifest.json 与 main.js 保留以便同步插件本身
+.obsidian/plugins/*/data.json
+# 同步冲突文件与 Obsidian 回收站
+**/*.sync-conflict*
+**/.trash/
